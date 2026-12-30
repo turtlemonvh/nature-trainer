@@ -3,7 +3,7 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup } from './store.js';
 import { head, plant, butterfly } from './cartoon.js';
 
-const VERSION = '0.2.0', BASE = 'packs/flowers/';
+const VERSION = '0.2.1', BASE = 'packs/flowers/';
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, pack, photos, back = null;
 const now = () => Date.now();
@@ -327,9 +327,15 @@ async function goOffline() {
     await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready;
     if (!navigator.serviceWorker.controller) await Promise.race([new Promise(r => navigator.serviceWorker.addEventListener('controllerchange', r, { once: true })), wait(4000)]);
     const code = ['./', 'css/style.css', 'js/main.js', 'js/engine.js', 'js/audio.js', 'js/store.js', 'js/cartoon.js', 'manifest.webmanifest', 'credits.html', BASE + 'pack.json', BASE + 'photos.json', BASE + 'audio/index.json', 'audio/index.json', 'icons/icon.svg'];
-    const all = [...code, ...['Grandstander-700', 'AtkinsonHyperlegible-400', 'AtkinsonHyperlegible-700'].map(f => `fonts/${f}.woff2`), ...A.urls(), ...Object.values(photos).flat().map(src)]; let n = 0, bad = 0;
-    const work = [...all]; await Promise.all(Array.from({ length: 4 }, async () => { for (let u; (u = work.shift());) { try { const r = await fetch(u); if (!r.ok) bad++; else await r.arrayBuffer(); } catch { bad++; } if (++n % 20 === 0) set(`Saving for offline: ${Math.round(n / all.length * 100)}%`); } }));
-    set(bad ? 'Some pictures are not saved for offline yet' : 'Ready to play offline');
+    const all = [...code, ...['Grandstander-700', 'AtkinsonHyperlegible-400', 'AtkinsonHyperlegible-700'].map(f => `fonts/${f}.woff2`), ...A.urls(), ...Object.values(photos).flat().map(src)], total = all.length; let n = 0;
+    // Four at a time. A file that fails goes round again, up to three tries: one hiccup shouldn't spoil the whole copy.
+    const get = async u => { try { const r = await fetch(u); if (!r.ok) return false; await r.arrayBuffer(); return true; } catch { return false; } };
+    let work = all;
+    for (let t = 0; t < 3 && work.length; t++) {
+      if (t) await wait(2000 * t);
+      const again = []; await Promise.all(Array.from({ length: 4 }, async () => { for (let u; (u = work.shift());) { if (!await get(u)) again.push(u); else if (++n % 20 === 0) set(`Saving for offline: ${Math.round(n / total * 100)}%`); } })); work = again;
+    }
+    set(work.length ? 'Some pictures are not saved for offline yet' : 'Ready to play offline');
     navigator.storage?.persist?.();
   } catch { set('Offline play could not be set up'); }
 }

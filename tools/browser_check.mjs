@@ -121,7 +121,8 @@ const pack = await res.json(), browser = await chromium.launch({ args: ['--autop
 await Promise.all(Array.from({ length: 4 }, async () => {
   for (let n; (n = todo.shift());) {
     const c = checks[n], t = Date.now(), errors = [], ctx = await browser.newContext({ viewport: c.view, hasTouch: true, serviceWorkers: c.worker ? 'allow' : 'block' }), p = await ctx.newPage(); p.setDefaultTimeout(15000);
-    p.on('pageerror', e => errors.push(e.message)); p.on('response', r => r.status() >= 400 && errors.push(`${r.status()} ${r.url()}`));
+    // Offline saving retries brief server errors, and that check looks at the end result.
+    p.on('pageerror', e => errors.push(e.message)); p.on('response', r => r.status() >= 400 && !(c.worker && r.status() >= 500) && errors.push(`${r.status()} ${r.url()}`));
     if (c.before) await p.addInitScript(c.before);
     let note = ''; try { await p.goto(url); note = await c.run(p, pack) || ''; } catch (e) { errors.unshift(e.message); if (shots) await p.screenshot({ path: path.join(shots, n + '-FAILED.png') }).catch(() => {}); }
     if (errors.length) failed++; console.log(`${errors.length ? 'FAIL' : 'ok  '} ${n} (${((Date.now() - t) / 1000).toFixed(0)}s) ${note}${errors.slice(0, 5).map(e => '\n     ' + e).join('')}`); await ctx.close();
