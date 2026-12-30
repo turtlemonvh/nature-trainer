@@ -3,7 +3,7 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup } from './store.js';
 import { head, plant, butterfly } from './cartoon.js';
 
-const VERSION = '0.1.0', BASE = 'packs/flowers/';
+const VERSION = '0.1.1', BASE = 'packs/flowers/';
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, pack, photos, back = null;
 const now = () => Date.now();
@@ -73,12 +73,16 @@ function people() {
       h('button', { class: 'gardener add', onclick: addPerson }, h('span', { class: 'plus' }, '+'), h('b', null, 'New gardener'))),
     h('p', { class: 'foot' }, 'Progress stays on this device. ', h('a', { href: 'credits.html' }, 'Photo and voice credits')));
 }
+const pickOne = (box, b) => [...box.children].forEach(x => x.setAttribute('aria-pressed', x === b));
+function badgePicker(current, onpick) {
+  const box = h('div', { class: 'badges' }, BADGES.map(b => h('button', { type: 'button', 'aria-label': cap(item(b).name), 'aria-pressed': String(b === current), html: head(b), onclick: e => { pickOne(box, e.currentTarget); onpick(b); } })));
+  return box;
+}
 function addPerson() {
   back = people; let badge = BADGES[db.profiles.length % BADGES.length], reads = true;
   const name = h('input', { type: 'text', maxlength: 16, id: 'nm', autocomplete: 'off', placeholder: 'Name' });
   const go = h('button', { class: 'btn big', type: 'submit' }, 'Plant my garden');
-  const pickOne = (box, b) => [...box.children].forEach(x => x.setAttribute('aria-pressed', x === b));
-  const bad = h('div', { class: 'badges' }, BADGES.map(b => h('button', { type: 'button', 'aria-label': cap(item(b).name), 'aria-pressed': String(b === badge), html: head(b), onclick: e => { badge = b; pickOne(bad, e.currentTarget); } })));
+  const bad = badgePicker(badge, b => { badge = b; });
   const rd = h('div', { class: 'seg' }, h('button', { type: 'button', 'aria-pressed': 'true', onclick: e => { reads = true; pickOne(rd, e.currentTarget); } }, 'Reads on their own'), h('button', { type: 'button', 'aria-pressed': 'false', onclick: e => { reads = false; pickOne(rd, e.currentTarget); } }, 'Not reading yet'));
   show('form', topbar('New gardener', people), h('form', { class: 'card', onsubmit: e => { e.preventDefault(); const n = name.value.trim(); if (!n) { name.focus(); return; } const p = newProfile(n, badge, reads); db.profiles.push(p); persist(); enter(p); } },
     h('label', { for: 'nm' }, 'Name'), name, h('span', { class: 'lab' }, 'Pick a flower badge'), bad, h('span', { class: 'lab' }, 'Reading'), rd, go));
@@ -227,16 +231,26 @@ function twins(given) {
     E.meet(me, a); E.meet(me, b);
     (function step() {
       if (i >= deck.length) { persist(); return done(); }
-      const [id, file] = deck[i]; let over = false; const msg = h('div', { class: 'after' });
+      const [id, file] = deck[i]; let over = false, hinted = false;
+      const hintB = h('button', { class: 'btn ghost', onclick: hint }, icon('look'), 'Hint'), msg = h('div', { class: 'after' }, hintB);
       const pic = img(file, 'Which flower is this?', 'mystery');
-      const bin = o => h('button', { class: 'bin', 'data-id': o, onclick: () => put(o) }, h('span', { html: head(o) }), h('b', null, cap(item(o).name)));
+      // The cartoons give the answer away, so they stay hidden until a hint or a miss.
+      const bin = o => h('div', { class: 'binwrap' }, h('button', { class: 'bin', 'data-id': o, onclick: () => put(o) }, h('span', { class: 'toon', hidden: true, html: head(o) }), h('b', null, cap(item(o).name))), speaker(o + '.name0', 'Hear ' + item(o).name));
       const bins = h('div', { class: 'bins' }, bin(a), bin(b));
-      const sid = show('twins sort', h('header', { class: 'bar' }, h('button', { class: 'round', 'aria-label': 'Back', onclick: () => back() }, icon('back')), h('div', { class: 'dots' }, deck.map((_, k) => h('i', { class: k < i ? 'done' : k === i ? 'here' : '' }))), speaker(tipKeys, 'Hear the difference')), h('h2', { class: 'ask' }, 'Which one is it?'), pic, bins, msg);
-      if (!i) A.say('ui.which');
+      const sid = show('twins sort', h('header', { class: 'bar' }, h('button', { class: 'round', 'aria-label': 'Back', onclick: () => back() }, icon('back')), h('div', { class: 'dots' }, deck.map((_, k) => h('i', { class: k < i ? 'done' : k === i ? 'here' : '' }))), h('span', { class: 'round none' })), h('h2', { class: 'ask' }, 'Which one is it?'), pic, bins, msg);
+      // A child who can't read hears both names every time, left then right.
+      if (!me.reads) A.say([...(i ? [] : ['ui.which']), a + '.name0', b + '.name0']); else if (!i) A.say('ui.which');
+      function reveal() { bins.querySelectorAll('.toon').forEach(t => { t.hidden = false; }); }
+      function hint() {
+        hinted = true; reveal(); A.unlock(); A.say(tipKeys, true);
+        msg.replaceChildren(h('p', { class: 'hint' }, speaker(tipKeys, 'Hear the hint again'), h('span', null, tip)));
+      }
       async function put(o) {
-        if (over) return; over = true; const r = E.answer(me, id, o, file, now()); persist(); if (r.grew || r.butterfly) grew.push(id);
+        if (over) return; over = true; hintB.remove();
+        // With a hint it is practice: it neither grows the flower nor counts as a mix-up.
+        const r = hinted ? { ok: o === id } : E.answer(me, id, o, file, now()); persist(); if (r.grew || r.butterfly) grew.push(id);
         bins.querySelector(`[data-id="${id}"]`).classList.add('yes'); if (o !== id) bins.querySelector(`[data-id="${o}"]`).classList.add('no');
-        if (r.ok) { right++; A.fx(r.bloomed ? 'bloom' : 'yes'); if (r.bloomed || r.butterfly) petals(); } else { A.fx('miss'); msg.replaceChildren(h('p', { class: 'hint' }, h('span', null, `This one is ${the(id)}. ${tip}`))); }
+        if (r.ok) { right++; A.fx(r.bloomed ? 'bloom' : 'yes'); if (r.bloomed || r.butterfly) petals(); } else { A.fx('miss'); reveal(); msg.replaceChildren(h('p', { class: 'hint' }, h('span', null, `This one is ${the(id)}. ${tip}`))); }
         live.textContent = r.ok ? 'Correct' : 'This one is ' + item(id).name;
         i++;
         if (r.ok) { await Promise.all([A.say(r.bloomed ? 'ui.bloom' : id + '.name0'), wait(900)]); if (sid === screenId) step(); }
@@ -294,7 +308,7 @@ function grownups() {
   const del = h('input', { type: 'text', 'aria-label': 'Type the name to delete', placeholder: `Type ${me.name} to delete`, autocomplete: 'off', oninput: () => { delB.disabled = del.value.trim().toLowerCase() !== me.name.trim().toLowerCase(); } });
   const delB = h('button', { class: 'btn small danger', disabled: true, onclick: () => { db.profiles = db.profiles.filter(p => p !== me); persist(); people(); } }, 'Delete');
   show('grown', topbar('For grown-ups', back), h('div', { class: 'cols' },
-    h('section', { class: 'card' }, h('h2', null, me.name + "'s settings"), toggle('voice', 'Voice', 'Says each question. Speaker buttons still work when off.'), voicePick, toggle('sounds', 'Sound effects', 'Chimes for right answers and blooms'), toggle('reads', 'Reads on their own', 'Off: shorter rounds, every screen is read aloud'),
+    h('section', { class: 'card' }, h('h2', null, me.name + "'s settings"), h('span', { class: 'lab' }, 'Flower badge'), badgePicker(me.badge, b => { me.badge = b; persist(); A.fx('tap'); }), toggle('voice', 'Voice', 'Says each question. Speaker buttons still work when off.'), voicePick, toggle('sounds', 'Sound effects', 'Chimes for right answers and blooms'), toggle('reads', 'Reads on their own', 'Off: shorter rounds, every screen is read aloud'),
       h('div', { class: 'two' }, h('label', null, 'Goal', h('input', { type: 'number', min: 1, max: 200, value: me.goal.n, onchange: e => { me.goal.n = Math.max(1, Math.min(200, +e.target.value || 50)); e.target.value = me.goal.n; persist(); } })), h('label', null, 'By', h('input', { type: 'date', value: me.goal.by, onchange: e => { if (e.target.value) { me.goal.by = e.target.value; persist(); } } }))),
       me.goal.n > pack.items.length ? h('p', { class: 'small' }, `This version has ${pack.items.length} flowers. More are on the way.`) : null),
     h('section', { class: 'card' }, h('h2', null, 'Progress'), h('div', { class: 'stats' }, stat(pc.have, 'in bloom'), stat(kept, 'remembered later'), stat(answers, 'answers'), stat(days.length, days.length === 1 ? 'day played' : 'days played')),

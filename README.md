@@ -10,14 +10,15 @@ Works on tablets, phones and computers. Add it to the home screen to install it;
 
 - **Find It**: hear a name, tap the right photo. **Name It**: see a photo, pick the name.
 - **Match Up**: pair two different pictures of the same flower, photos and cartoons mixed.
-- **Tricky Twins**: sort two lookalikes, starting with the pairs each child mixes up.
+- **Tricky Twins**: sort two lookalikes, starting with the pairs each child mixes up. A hint shows
+  the cartoons and says how they differ; hinted answers are practice and don't grow the flower.
 - **Field Guide**: photos, every common name, how to spot it, and how it differs from its lookalikes. All of it is read aloud.
 
 Every flower grows from seed to sprout to bud to bloom. A bloom takes four right first tries on at least three
 different photos, and is never lost. A bloom that needs review shows a water drop. Remembering it on a later day
 brings a butterfly.
 
-The gear opens the grown-up screen for that child: voice, sounds, reading level, goal and date, most common
+The gear opens the grown-up screen for that child: flower badge, voice, sounds, reading level, goal and date, most common
 mix-ups, results for every flower, and backups. The voice can be the recorded one or any voice the device offers.
 
 Progress is saved in the browser on each device. Nothing is sent anywhere.

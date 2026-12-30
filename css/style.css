@@ -116,6 +116,7 @@ input[type=text], input[type=search], input[type=number], input[type=date], sele
 /* twins */
 .versus { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: 100%; } .versus figure { margin: 0; } .versus img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 20px; } .versus figcaption { font: 700 1.15rem/1.1 var(--display); display: flex; flex-direction: column; align-items: center; gap: 6px; padding-top: 8px; }
 .ask { text-align: center; } .bins { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: min(100%, 560px); margin: 0 auto; }
+.binwrap { display: flex; flex-direction: column; align-items: center; gap: 8px; } .binwrap .bin { width: 100%; flex: 1; min-height: 72px; justify-content: center; }
 .bin { background: var(--paper); border-radius: 22px; border: 5px solid var(--paper); padding: 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; } .bin span { width: 84px; height: 84px; } .bin b { font: 700 1.1rem/1.1 var(--display); } .bin.no { opacity: .5; }
 
 /* field guide */
