@@ -52,7 +52,7 @@ export function mixups(p) {
   return Object.entries(w).map(([k, v]) => { const [a, b] = k.split('|'); return { a, b, w: v }; }).sort((x, y) => y.w - x.w);
 }
 
-// Which flowers to practise this round.
+// Which flowers to practice this round.
 export function chooseRound(p, pack, now, size = 10, rnd = Math.random) {
   const ids = pack.items.map(x => x.id), F = id => fact(p, id);
   const due = shuffle(ids.filter(id => thirsty(F(id), now)), rnd).sort((a, b) => F(a).due - F(b).due);
@@ -76,7 +76,8 @@ export function chooseRound(p, pack, now, size = 10, rnd = Math.random) {
 export function choices(p, pack, id, rnd = Math.random) {
   const box = fact(p, id).box, n = box === 0 ? 3 : 4, looks = lookalikes(pack, id), mix = p.mix[id] || {};
   const pool = pack.items.map(x => x.id).filter(x => x !== id);
-  const weight = x => (looks.includes(x) ? [.05, .6, 3, 6][Math.min(box, 3)] : 1) + (box ? 12 * (mix[x] || 0) : 0) + (fact(p, x).met ? .8 : 0);
+  const k = pool.length / 25; // keep lookalikes and mix-ups as likely in a big pack as in a small one
+  const weight = x => (looks.includes(x) ? k * [.05, .6, 3, 6][Math.min(box, 3)] : 1) + (box ? k * 12 * (mix[x] || 0) : 0) + (fact(p, x).met ? .8 : 0);
   const scored = pool.map(x => [Math.pow(rnd(), 1 / weight(x)), x]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
   return shuffle([id, ...scored.slice(0, n - 1)], rnd);
 }

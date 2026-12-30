@@ -12,7 +12,7 @@ import onnxruntime
 from piper_tts import PiperVoice, SynthesisConfig
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SAY = {"echinacea": "[[ ˌɛkɪnˈeɪʃə ]]"}  # sounds for words the voice gets wrong
+SAY = {"echinacea": "[[ ˌɛkɪnˈeɪʃə ]]", "dahlia": "[[ dˈæljə ]]", "portulaca": "[[ pˌɔːɹtʃəlˈækə ]]"}  # sounds for words the voice gets wrong
 
 
 def lines(pack):
@@ -22,18 +22,19 @@ def lines(pack):
             the = "the"
             yield f"{i['id']}.find{n}", f"Find {the} {name}."
             yield f"{i['id']}.name{n}", f"{name[0].upper()}{name[1:]}."
-        art = "" if i["id"] == "impatiens" else ("an " if i["name"][0] in "aeiou" else "a ")
+        art = i.get("article", "an " if i["name"][0] in "aeiou" else "a ")
         yield f"{i['id']}.is", f"That's {art}{i['name']}."
         yield f"{i['id']}.meet", f"Meet the {i['name']}!"
         yield f"{i['id']}.spot", i["spot"]
         aka = f" Some people call it {' or '.join(i['aka'])}." if i["aka"] else ""
-        yield f"{i['id']}.guide", f"{i['name'][0].upper()}{i['name'][1:]}.{aka} {i['spot']} {i['fact']}"
+        yield f"{i['id']}.intro", f"{i['name'][0].upper()}{i['name'][1:]}.{aka}"  # the guide page says intro, spot, fact
+        yield f"{i['id']}.fact", i["fact"]
         for t, tip in i["twins"].items():
             yield f"{i['id']}.vs.{t}", tip
 
 
 def spoken(text):
-    return re.sub(r"\b(" + "|".join(SAY) + r")\b", lambda m: SAY[m[0]], text)
+    return re.sub(r"\b(" + "|".join(SAY) + r")\b", lambda m: SAY[m[0].lower()], text, flags=re.I)
 
 
 def start(path):
@@ -46,7 +47,7 @@ def start(path):
 
 def record(job):
     f, text = job
-    enc = lameenc.Encoder(); enc.set_bit_rate(48); enc.set_in_sample_rate(voice.config.sample_rate); enc.set_channels(1); enc.set_quality(2)
+    enc = lameenc.Encoder(); enc.set_bit_rate(32); enc.set_in_sample_rate(voice.config.sample_rate); enc.set_channels(1); enc.set_quality(2)
     data = b"".join(bytes(enc.encode(c.audio_int16_bytes)) for c in voice.synthesize(text, SynthesisConfig(length_scale=1.12)))
     f.write_bytes(data + bytes(enc.flush()))
 

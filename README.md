@@ -39,15 +39,17 @@ No build step and no dependencies.
 ### Adding a flower
 
 1. Add its scientific names to `tools/species.json`, then get a numbered sheet of freely licensed photos:
-   `python3 tools/fetch_candidates.py WORKDIR new-id` (`--random` gives more variety).
+   `python3 tools/fetch_candidates.py WORKDIR new-id` (`--random` gives more variety);
+   `tools/fetch_commons.py` searches Wikimedia Commons, which is better for garden varieties).
 2. Look at `WORKDIR/new-id.jpg`. List six to eight good, varied ones in `tools/picks.json`, best first. Numbers refer
    to that sheet, so pick and build from the same WORKDIR: `python3 tools/build_photos.py WORKDIR new-id`.
 3. Describe it in `packs/flowers/pack.json` and draw it in `js/cartoon.js`.
-4. Record its lines: `pip install piper-tts lameenc`, download the `en_US-ljspeech-high` Piper voice, then
-   `python tools/build_audio.py en_US-ljspeech-high.onnx`.
+4. Record its lines: `pip install piper-tts lameenc`, download the `en_US-kathleen-medium` Piper voice, then
+   `python tools/build_audio.py en_US-kathleen-medium.onnx`.
 5. `npm test`.
 
 ## Credits and license
 
-Code is [MIT](LICENSE). Photos are CC0 or CC BY 4.0 from iNaturalist, each credited on the
+Code is [MIT](LICENSE). Photos are public domain, CC0, CC BY or CC BY-SA, from iNaturalist and Wikimedia Commons; our crops of
+them keep the same license. Each is credited on the
 [credits page](https://turtlemonvh.github.io/nature-trainer/credits.html) and in `packs/flowers/photos.json`.

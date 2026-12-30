@@ -82,7 +82,7 @@ test('pack: every flower has text, a cartoon, enough credited photos and every s
     for (const k of ['name', 'sci', 'when', 'where', 'spot', 'fact']) assert.ok(x[k], x.id + ' ' + k);
     assert.ok(hasCartoon(x.id), x.id); assert.ok(photos[x.id]?.length >= 6, x.id + ' photos');
     for (const ph of photos[x.id]) assert.ok(ph.by && ph.license && ph.source && exists('packs/flowers/' + ph.file), ph.file);
-    const keys = ['is', 'meet', 'spot', 'guide', ...[x.name, ...x.aka].flatMap((_, i) => ['find' + i, 'name' + i]), ...Object.keys(x.twins).map(t => 'vs.' + t)];
+    const keys = ['is', 'meet', 'spot', 'intro', 'fact', ...[x.name, ...x.aka].flatMap((_, i) => ['find' + i, 'name' + i]), ...Object.keys(x.twins).map(t => 'vs.' + t)];
     for (const k of keys) assert.ok(exists('packs/flowers/audio/' + audio[x.id + '.' + k]?.[0]), x.id + '.' + k);
     for (const t in x.twins) assert.ok(pack.byId[t], t);
   }

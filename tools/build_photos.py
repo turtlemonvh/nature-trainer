@@ -39,8 +39,8 @@ def one(sid, m):
         im = ImageOps.exif_transpose(Image.open(BytesIO(urllib.request.urlopen(req, timeout=60).read()))).convert("RGB")
         f.parent.mkdir(parents=True, exist_ok=True)
         square(im).save(f, quality=76, method=6)
-    return {"file": f"photos/{sid}/{f.name}", "by": m["by"], "license": {"cc0": "CC0", "cc-by": "CC BY 4.0"}[m["license"]],
-            "source": f"https://www.inaturalist.org/observations/{m['obs']}"}
+    return {"file": f"photos/{sid}/{f.name}", "by": m["by"], "license": {"cc0": "CC0", "cc-by": "CC BY 4.0"}.get(m["license"], m["license"]),
+            "source": m.get("source") or f"https://www.inaturalist.org/observations/{m['obs']}"}
 
 
 work = pathlib.Path(sys.argv[1]); picks = json.loads((ROOT / "tools/picks.json").read_text())

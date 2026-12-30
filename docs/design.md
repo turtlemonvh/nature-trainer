@@ -1,11 +1,11 @@
 # Nature Trainer: design
 
 **Why.** Three girls want to learn to identify about 50 flowers in the first months of 2027. One
-of them can't read yet. The point is recognising real flowers, in a yard or a store, not memorising
+of them can't read yet. The point is recognizing real flowers, in a yard or a store, not memorizing
 particular pictures.
 
 ## Goals
-- See each flower many ways: several colours, close up and in the garden, plus a cartoon.
+- See each flower many ways: several colors, close up and in the garden, plus a cartoon.
 - Everything a non-reader needs is spoken, with a button to hear it again. Voice and sounds can each be turned off per child.
 - Several children on one device, each with their own progress, goal and goal date.
 - Extra practice on the flowers each child mixes up.
@@ -32,6 +32,6 @@ Accounts, syncing between devices, timers, lives or losing progress.
 - **Field guide**: photos, names, how to spot it, how it differs from its lookalikes, a fact, read aloud.
 
 ## Media
-Photos are CC0 or CC BY from iNaturalist, picked by eye from contact sheets. Speech is made ahead
-of time with Piper and a voice trained on public-domain recordings. Both are committed, so the game
+Photos are openly licensed, from iNaturalist and (for garden varieties) Wikimedia Commons, picked by eye from contact sheets. Speech is made ahead
+of time with Piper and an American voice whose recordings are CC0. Both are committed, so the game
 never depends on another site. File names change when content changes, so caches stay correct.

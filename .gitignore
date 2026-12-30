@@ -1,3 +1,6 @@
 node_modules/
 __pycache__/
 .claude/
+# Personal photos: reference only, never published
+*.zip
+*Zone.Identifier

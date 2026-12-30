@@ -3,7 +3,7 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup } from './store.js';
 import { head, plant, butterfly } from './cartoon.js';
 
-const VERSION = '0.1.1', BASE = 'packs/flowers/';
+const VERSION = '0.2.0', BASE = 'packs/flowers/';
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, pack, photos, back = null;
 const now = () => Date.now();
@@ -20,7 +20,7 @@ function h(tag, a, ...kids) {
 }
 const cap = s => s[0].toUpperCase() + s.slice(1);
 const item = id => pack.byId[id];
-const the = id => (id === 'impatiens' ? '' : /^[aeiou]/.test(item(id).name) ? 'an ' : 'a ') + item(id).name;
+const the = id => (item(id).article ?? (/^[aeiou]/.test(item(id).name) ? 'an ' : 'a ')) + item(id).name; // "article": "" for names like lavender
 const F = id => E.fact(me, id);
 const src = p => BASE + p.file;
 const files = id => photos[id].map(p => p.file);
@@ -274,19 +274,19 @@ function guide() {
   if (!me.reads) A.say('ui.guide');
 }
 function page(id, from) {
-  back = from; const x = item(id), f = F(id), all = files(id); let k = 0;
+  back = from; const x = item(id), f = F(id), all = files(id), readAll = [id + '.intro', id + '.spot', id + '.fact']; let k = 0;
   const main = h('div', { class: 'stagepic' }, img(all[0], x.name)), credit = h('small', { class: 'credit' });
   const set = i => { k = i; main.replaceChildren(i < all.length ? img(all[i], x.name) : h('span', { class: 'toon', html: head(id) })); credit.textContent = i < all.length ? `Photo: ${photos[id][i].by}, ${photos[id][i].license}` : 'Cartoon'; [...strip.children].forEach((b, j) => b.setAttribute('aria-pressed', j === i)); };
   const strip = h('div', { class: 'strip' }, [...all, null].map((p, i) => h('button', { 'aria-label': p ? 'Photo ' + (i + 1) : 'Cartoon', onclick: () => { A.fx('tap'); set(i); } }, p ? img(p) : h('span', { html: head(id) }))));
   const tws = E.lookalikes(pack, id), order = [...pack.items].sort((a, b) => a.name.localeCompare(b.name)), at = order.indexOf(x);
-  show('page', topbar(cap(x.name), from, speaker(id + '.guide', 'Read this page to me', 'on')), h('div', { class: 'spread' }, h('div', null, main, credit, strip),
+  show('page', topbar(cap(x.name), from, speaker(readAll, 'Read this page to me', 'on')), h('div', { class: 'spread' }, h('div', null, main, credit, strip),
     h('div', { class: 'text' }, h('p', { class: 'aka' }, x.aka.length ? ['Also called ', h('b', null, x.aka.join(', ')), ' · '] : null, h('i', null, x.sci)),
       h('h2', null, 'How to spot it'), h('p', { class: 'line' }, speaker(id + '.spot', 'Hear how to spot it'), h('span', null, x.spot)),
-      h('dl', null, h('dt', null, 'When'), h('dd', null, x.when), h('dt', null, 'Where'), h('dd', null, x.where)), h('p', { class: 'fact' }, x.fact),
+      h('dl', null, h('dt', null, 'When'), h('dd', null, x.when), h('dt', null, 'Where'), h('dd', null, x.where)), h('p', { class: 'fact line' }, speaker(id + '.fact', 'Hear a fact'), h('span', null, x.fact)),
       tws.length ? [h('h2', null, 'Looks a bit like'), tws.map(t => { const mine = x.twins[t], key = mine ? `${id}.vs.${t}` : `${t}.vs.${id}`; return h('div', { class: 'like' }, h('button', { class: 'likepic', 'aria-label': 'See ' + item(t).name, onclick: () => page(t, from) }, img(files(t)[0]), h('b', null, cap(item(t).name))), h('p', { class: 'line' }, speaker(key, 'Hear the difference'), h('span', null, mine || item(t).twins[id])), h('button', { class: 'btn small', onclick: () => twins([id, t]) }, 'Sort them')); })] : null,
-      h('p', { class: 'mine' }, h('span', { html: plant(id, E.stage(f)) }), f.n ? `${f.c} right out of ${f.n} first tries` : 'Not practised yet'))),
+      h('p', { class: 'mine' }, h('span', { html: plant(id, E.stage(f)) }), f.n ? `${f.c} right out of ${f.n} first tries` : 'Not practiced yet'))),
     h('nav', { class: 'pager' }, h('button', { class: 'btn ghost', onclick: () => page(order[(at + order.length - 1) % order.length].id, from) }, 'Previous'), h('button', { class: 'btn ghost', onclick: () => page(order[(at + 1) % order.length].id, from) }, 'Next')));
-  set(0); if (!me.reads) A.say(id + '.guide');
+  set(0); if (!me.reads) A.say(readAll);
 }
 
 // ---- grown-ups
@@ -312,7 +312,7 @@ function grownups() {
       h('div', { class: 'two' }, h('label', null, 'Goal', h('input', { type: 'number', min: 1, max: 200, value: me.goal.n, onchange: e => { me.goal.n = Math.max(1, Math.min(200, +e.target.value || 50)); e.target.value = me.goal.n; persist(); } })), h('label', null, 'By', h('input', { type: 'date', value: me.goal.by, onchange: e => { if (e.target.value) { me.goal.by = e.target.value; persist(); } } }))),
       me.goal.n > pack.items.length ? h('p', { class: 'small' }, `This version has ${pack.items.length} flowers. More are on the way.`) : null),
     h('section', { class: 'card' }, h('h2', null, 'Progress'), h('div', { class: 'stats' }, stat(pc.have, 'in bloom'), stat(kept, 'remembered later'), stat(answers, 'answers'), stat(days.length, days.length === 1 ? 'day played' : 'days played')),
-      h('h3', null, 'Mixes up most'), mx.length ? h('ul', { class: 'mix' }, mx.map(m => h('li', null, h('span', null, `${cap(item(m.a).name)} and ${item(m.b).name}`), h('button', { class: 'btn small', onclick: () => twins([m.a, m.b]) }, 'Practise')))) : h('p', { class: 'small' }, 'No mix-ups yet.')),
+      h('h3', null, 'Mixes up most'), mx.length ? h('ul', { class: 'mix' }, mx.map(m => h('li', null, h('span', null, `${cap(item(m.a).name)} and ${item(m.b).name}`), h('button', { class: 'btn small', onclick: () => twins([m.a, m.b]) }, 'Practice')))) : h('p', { class: 'small' }, 'No mix-ups yet.')),
     h('section', { class: 'card wide' }, h('h2', null, 'Every flower, hardest first'), rows.length ? h('div', { class: 'scroll' }, h('table', null, h('thead', null, h('tr', null, ['Flower', 'Stage', 'First tries right', 'Next review'].map(t => h('th', null, t)))), h('tbody', null, rows.map(x => { const f = F(x.id); return h('tr', null, h('td', null, cap(x.name)), h('td', null, ['Seed', 'Sprout', 'Bud', 'Bloom'][E.stage(f)]), h('td', null, `${f.c} of ${f.n}`), h('td', null, !f.bloomed || f.due <= now() ? 'Now' : new Date(f.due).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }))); })))) : h('p', { class: 'small' }, 'Play a round and results show up here.')),
     h('section', { class: 'card wide' }, h('h2', null, 'Move or remove'), h('p', { class: 'small' }, 'Progress lives only in this browser. Save a backup to keep it safe or move it to another device.'), h('div', { class: 'row left' }, h('button', { class: 'btn small', onclick: () => { const u = URL.createObjectURL(new Blob([JSON.stringify({ app: 'nature-trainer', version: VERSION, saved: new Date().toISOString(), profile: me })], { type: 'application/json' })); h('a', { href: u, download: `nature-trainer-${me.name.replace(/\W+/g, '-').toLowerCase()}.json` }).click(); setTimeout(() => URL.revokeObjectURL(u), 5000); } }, 'Save a backup'), h('button', { class: 'btn small', onclick: () => file.click() }, 'Open a backup'), file), msg, h('div', { class: 'row left' }, del, delB),
       h('p', { class: 'small' }, h('span', { id: 'offline' }, offlineText), ` · Version ${VERSION} · `, h('a', { href: 'credits.html' }, 'Credits')))));

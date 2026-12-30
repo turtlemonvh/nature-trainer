@@ -15,7 +15,7 @@ API = "https://api.inaturalist.org/v1/"
 UA = {"User-Agent": "nature-trainer-build/0.1"}
 ROOT = pathlib.Path(__file__).parent
 WANT, COLS, CELL = 30, 6, 230
-# Pass --random to sample at random instead of most-liked first, for more colours and settings.
+# Pass --random to sample at random instead of most-liked first, for more colors and settings.
 ORDER = "random" if "--random" in sys.argv else "votes"
 sys.argv = [a for a in sys.argv if a != "--random"]
 

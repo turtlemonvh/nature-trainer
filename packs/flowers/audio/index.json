@@ -1,982 +1,2046 @@
 {
 "marigold.find0": [
-"marigold.find0-9783f479.mp3",
+"marigold.find0-858ad737.mp3",
 "Find the marigold."
 ],
 "marigold.name0": [
-"marigold.name0-8f100f3a.mp3",
+"marigold.name0-bc737a3c.mp3",
 "Marigold."
 ],
 "marigold.find1": [
-"marigold.find1-03d6082a.mp3",
+"marigold.find1-a936e842.mp3",
 "Find the French marigold."
 ],
 "marigold.name1": [
-"marigold.name1-83f24d09.mp3",
+"marigold.name1-1765c01d.mp3",
 "French marigold."
 ],
 "marigold.is": [
-"marigold.is-dda6a1b9.mp3",
+"marigold.is-64c2adae.mp3",
 "That's a marigold."
 ],
 "marigold.meet": [
-"marigold.meet-fb6e54af.mp3",
+"marigold.meet-804288ab.mp3",
 "Meet the marigold!"
 ],
 "marigold.spot": [
-"marigold.spot-3bee0dcf.mp3",
+"marigold.spot-cd2ccb16.mp3",
 "Look for ruffly pom-poms in orange, yellow, or dark red. The leaves are feathery, like little ferns."
 ],
-"marigold.guide": [
-"marigold.guide-d8f27fb5.mp3",
-"Marigold. Some people call it French marigold. Look for ruffly pom-poms in orange, yellow, or dark red. The leaves are feathery, like little ferns. Marigold leaves have a strong smell. Rub one gently and sniff your fingers!"
+"marigold.intro": [
+"marigold.intro-8cc4c001.mp3",
+"Marigold. Some people call it French marigold."
+],
+"marigold.fact": [
+"marigold.fact-1c897d2f.mp3",
+"Marigold leaves have a strong smell. Rub one gently and sniff your fingers!"
 ],
 "marigold.vs.mum": [
-"marigold.vs.mum-74a14f5e.mp3",
+"marigold.vs.mum-3fa28b2a.mp3",
 "Marigold leaves are feathery, like ferns. Mum leaves are wide, with rounded bumps."
 ],
 "marigold.vs.zinnia": [
-"marigold.vs.zinnia-c68948cc.mp3",
+"marigold.vs.zinnia-705e9647.mp3",
 "Marigold leaves are feathery. Zinnia leaves are plain ovals, in pairs on the stem."
 ],
 "petunia.find0": [
-"petunia.find0-b9d18039.mp3",
+"petunia.find0-bc90a284.mp3",
 "Find the petunia."
 ],
 "petunia.name0": [
-"petunia.name0-3779b12d.mp3",
+"petunia.name0-d8d22ba2.mp3",
 "Petunia."
 ],
 "petunia.is": [
-"petunia.is-12d8e1d9.mp3",
+"petunia.is-d0487e95.mp3",
 "That's a petunia."
 ],
 "petunia.meet": [
-"petunia.meet-66fc01e5.mp3",
+"petunia.meet-9a8b088e.mp3",
 "Meet the petunia!"
 ],
 "petunia.spot": [
-"petunia.spot-4d3dd806.mp3",
+"petunia.spot-646db0a2.mp3",
 "Look for a wide, soft funnel, like a trumpet. The leaves feel fuzzy and a little sticky."
 ],
-"petunia.guide": [
-"petunia.guide-f85eaf12.mp3",
-"Petunia. Look for a wide, soft funnel, like a trumpet. The leaves feel fuzzy and a little sticky. Petunias are cousins of tomatoes and potatoes."
+"petunia.intro": [
+"petunia.intro-d8d22ba2.mp3",
+"Petunia."
+],
+"petunia.fact": [
+"petunia.fact-5a4a7c21.mp3",
+"Petunias are cousins of tomatoes and potatoes."
 ],
 "petunia.vs.vinca": [
-"petunia.vs.vinca-f4ed8ee1.mp3",
+"petunia.vs.vinca-67acb0a0.mp3",
 "A petunia is a deep, floppy funnel. A vinca is flat, like a pinwheel, with a tiny eye in the middle."
 ],
 "petunia.vs.hibiscus": [
-"petunia.vs.hibiscus-6eced4ef.mp3",
+"petunia.vs.hibiscus-0fa6f812.mp3",
 "A hibiscus is much bigger, with a long pole sticking out of the middle. A petunia has no pole."
 ],
 "mum.find0": [
-"mum.find0-9794fd8d.mp3",
+"mum.find0-4624fe35.mp3",
 "Find the chrysanthemum."
 ],
 "mum.name0": [
-"mum.name0-1bfe7597.mp3",
+"mum.name0-63149519.mp3",
 "Chrysanthemum."
 ],
 "mum.find1": [
-"mum.find1-a419055f.mp3",
+"mum.find1-041e13fc.mp3",
 "Find the mum."
 ],
 "mum.name1": [
-"mum.name1-f3155bd0.mp3",
+"mum.name1-ada86256.mp3",
 "Mum."
 ],
 "mum.is": [
-"mum.is-0d292266.mp3",
+"mum.is-d1ca688b.mp3",
 "That's a chrysanthemum."
 ],
 "mum.meet": [
-"mum.meet-0d7c5b01.mp3",
+"mum.meet-e1146d5c.mp3",
 "Meet the chrysanthemum!"
 ],
 "mum.spot": [
-"mum.spot-36104f4c.mp3",
+"mum.spot-0f443a58.mp3",
 "Look for a round mound covered in flowers with lots and lots of skinny petals. The leaves have rounded bumps along the edges."
 ],
-"mum.guide": [
-"mum.guide-6ad816ee.mp3",
-"Chrysanthemum. Some people call it mum. Look for a round mound covered in flowers with lots and lots of skinny petals. The leaves have rounded bumps along the edges. Chrysanthemum is a long name, so most people just say mum. Both names are right!"
+"mum.intro": [
+"mum.intro-1a9db8c5.mp3",
+"Chrysanthemum. Some people call it mum."
+],
+"mum.fact": [
+"mum.fact-9acb3382.mp3",
+"Chrysanthemum is a long name, so most people just say mum. Both names are right!"
 ],
 "mum.vs.marigold": [
-"mum.vs.marigold-92342f66.mp3",
+"mum.vs.marigold-db45b776.mp3",
 "Mum leaves are wide, with rounded bumps. Marigold leaves are feathery, like ferns."
 ],
 "mum.vs.daisy": [
-"mum.vs.daisy-0ee18132.mp3",
+"mum.vs.daisy-cb59161a.mp3",
 "A mum plant is a round mound, often in fall colors. A daisy is white with a yellow button, on a tall stem."
 ],
 "mum.vs.zinnia": [
-"mum.vs.zinnia-cb8f1dc4.mp3",
+"mum.vs.zinnia-a230aca9.mp3",
 "Mum petals are skinny, and leaves have bumpy edges. Zinnia petals are wider, and leaves are smooth ovals."
 ],
 "pansy.find0": [
-"pansy.find0-88849215.mp3",
+"pansy.find0-7e1141d9.mp3",
 "Find the pansy."
 ],
 "pansy.name0": [
-"pansy.name0-2b0a7b93.mp3",
+"pansy.name0-0c9dd308.mp3",
 "Pansy."
 ],
 "pansy.is": [
-"pansy.is-888eebf6.mp3",
+"pansy.is-3338c066.mp3",
 "That's a pansy."
 ],
 "pansy.meet": [
-"pansy.meet-2c8847d2.mp3",
+"pansy.meet-cfc88aad.mp3",
 "Meet the pansy!"
 ],
 "pansy.spot": [
-"pansy.spot-a44f9bc9.mp3",
+"pansy.spot-a39d8e7b.mp3",
 "Look for a little face! Pansies have flat, round petals, and many have dark patches that look like a face."
 ],
-"pansy.guide": [
-"pansy.guide-11d9c685.mp3",
-"Pansy. Look for a little face! Pansies have flat, round petals, and many have dark patches that look like a face. Pansies like the cold. In the South they can bloom all winter."
+"pansy.intro": [
+"pansy.intro-0c9dd308.mp3",
+"Pansy."
+],
+"pansy.fact": [
+"pansy.fact-80b48f55.mp3",
+"Pansies like the cold. In the South they can bloom all winter."
 ],
 "pansy.vs.petunia": [
-"pansy.vs.petunia-d4b93340.mp3",
+"pansy.vs.petunia-f0e8a0d2.mp3",
 "A pansy is flat with a face. A petunia is a funnel you can look down into."
 ],
 "geranium.find0": [
-"geranium.find0-a3466d53.mp3",
+"geranium.find0-e6d059f6.mp3",
 "Find the geranium."
 ],
 "geranium.name0": [
-"geranium.name0-73a463e8.mp3",
+"geranium.name0-4c167e9e.mp3",
 "Geranium."
 ],
 "geranium.is": [
-"geranium.is-da8e00c3.mp3",
+"geranium.is-9696b0b1.mp3",
 "That's a geranium."
 ],
 "geranium.meet": [
-"geranium.meet-47b1eba6.mp3",
+"geranium.meet-79dbc39e.mp3",
 "Meet the geranium!"
 ],
 "geranium.spot": [
-"geranium.spot-934d55f9.mp3",
+"geranium.spot-6ab7e856.mp3",
 "Look for a ball of flowers on top of a tall bare stem. The leaves are round and ruffled, often with a dark ring."
 ],
-"geranium.guide": [
-"geranium.guide-07dd6a82.mp3",
-"Geranium. Look for a ball of flowers on top of a tall bare stem. The leaves are round and ruffled, often with a dark ring. Geranium leaves smell strong when you rub them. Some kinds smell like lemon or roses."
+"geranium.intro": [
+"geranium.intro-4c167e9e.mp3",
+"Geranium."
+],
+"geranium.fact": [
+"geranium.fact-ee5bcccd.mp3",
+"Geranium leaves smell strong when you rub them. Some kinds smell like lemon or roses."
 ],
 "geranium.vs.hydrangea": [
-"geranium.vs.hydrangea-2350fde8.mp3",
+"geranium.vs.hydrangea-06a11872.mp3",
 "A geranium is a small ball on a thin stem. A hydrangea is a big ball on a woody bush."
 ],
 "geranium.vs.lantana": [
-"geranium.vs.lantana-93f8e822.mp3",
+"geranium.vs.lantana-a176afa1.mp3",
 "Lantana balls are tiny and often mix two or three colors. Geranium balls are bigger, and all one color."
 ],
 "geranium.vs.begonia": [
-"geranium.vs.begonia-4c460c6b.mp3",
+"geranium.vs.begonia-dddd9f48.mp3",
 "Geranium leaves are fuzzy with ruffled edges. Begonia leaves are shiny and waxy."
 ],
 "impatiens.find0": [
-"impatiens.find0-ee87d7f9.mp3",
+"impatiens.find0-5eac4ce2.mp3",
 "Find the impatiens."
 ],
 "impatiens.name0": [
-"impatiens.name0-3d928c08.mp3",
+"impatiens.name0-3dc18537.mp3",
 "Impatiens."
 ],
 "impatiens.find1": [
-"impatiens.find1-a31b645e.mp3",
+"impatiens.find1-62e4f98b.mp3",
 "Find the busy Lizzie."
 ],
 "impatiens.name1": [
-"impatiens.name1-7a01d199.mp3",
+"impatiens.name1-cedad530.mp3",
 "Busy Lizzie."
 ],
 "impatiens.is": [
-"impatiens.is-1aa3c708.mp3",
+"impatiens.is-cd7ef5ff.mp3",
 "That's impatiens."
 ],
 "impatiens.meet": [
-"impatiens.meet-4fb62be7.mp3",
+"impatiens.meet-7c7fe370.mp3",
 "Meet the impatiens!"
 ],
 "impatiens.spot": [
-"impatiens.spot-f28f5351.mp3",
+"impatiens.spot-2245d009.mp3",
 "Look for flat flowers with five soft petals, growing in the shade. A thin tail curls out behind each flower."
 ],
-"impatiens.guide": [
-"impatiens.guide-0ef88f8c.mp3",
-"Impatiens. Some people call it busy Lizzie. Look for flat flowers with five soft petals, growing in the shade. A thin tail curls out behind each flower. When the seed pods are ripe, one touch makes them pop!"
+"impatiens.intro": [
+"impatiens.intro-8469200f.mp3",
+"Impatiens. Some people call it busy Lizzie."
+],
+"impatiens.fact": [
+"impatiens.fact-1bfe143b.mp3",
+"When the seed pods are ripe, one touch makes them pop!"
 ],
 "impatiens.vs.vinca": [
-"impatiens.vs.vinca-c339e399.mp3",
+"impatiens.vs.vinca-2f9bc1c4.mp3",
 "Impatiens love shade and have a thin tail behind the flower. Vincas love sun and have shiny leaves with a pale stripe."
 ],
 "impatiens.vs.begonia": [
-"impatiens.vs.begonia-4d9fddf5.mp3",
+"impatiens.vs.begonia-afd5667c.mp3",
 "Impatiens flowers are flat with five petals. Begonia flowers are smaller, with a yellow puff and waxy leaves."
 ],
 "vinca.find0": [
-"vinca.find0-e58b61d5.mp3",
+"vinca.find0-2207ab81.mp3",
 "Find the vinca."
 ],
 "vinca.name0": [
-"vinca.name0-856b2988.mp3",
+"vinca.name0-6736d2d6.mp3",
 "Vinca."
 ],
 "vinca.find1": [
-"vinca.find1-2af7f2bb.mp3",
+"vinca.find1-885304a6.mp3",
 "Find the periwinkle."
 ],
 "vinca.name1": [
-"vinca.name1-a87c0a96.mp3",
+"vinca.name1-42e5765b.mp3",
 "Periwinkle."
 ],
 "vinca.is": [
-"vinca.is-950b1d6e.mp3",
+"vinca.is-b626da23.mp3",
 "That's a vinca."
 ],
 "vinca.meet": [
-"vinca.meet-43c35e27.mp3",
+"vinca.meet-73fc9c44.mp3",
 "Meet the vinca!"
 ],
 "vinca.spot": [
-"vinca.spot-c0bb377b.mp3",
+"vinca.spot-bd83fb10.mp3",
 "Look for a flat pinwheel with five petals and a tiny eye in the middle. The leaves are shiny with a pale stripe."
 ],
-"vinca.guide": [
-"vinca.guide-741463cc.mp3",
-"Vinca. Some people call it periwinkle. Look for a flat pinwheel with five petals and a tiny eye in the middle. The leaves are shiny with a pale stripe. Vincas keep blooming even on the hottest summer days."
+"vinca.intro": [
+"vinca.intro-b431c214.mp3",
+"Vinca. Some people call it periwinkle."
+],
+"vinca.fact": [
+"vinca.fact-435fbcb3.mp3",
+"Vincas keep blooming even on the hottest summer days."
 ],
 "vinca.vs.impatiens": [
-"vinca.vs.impatiens-22530133.mp3",
+"vinca.vs.impatiens-6397100e.mp3",
 "Vincas love sun and have shiny leaves with a pale stripe. Impatiens love shade and have a thin tail behind the flower."
 ],
 "vinca.vs.petunia": [
-"vinca.vs.petunia-56c38b96.mp3",
+"vinca.vs.petunia-86ad8f60.mp3",
 "A vinca is flat, like a pinwheel. A petunia is a deep, floppy funnel."
 ],
 "begonia.find0": [
-"begonia.find0-310337e3.mp3",
+"begonia.find0-6095929e.mp3",
 "Find the begonia."
 ],
 "begonia.name0": [
-"begonia.name0-63462079.mp3",
+"begonia.name0-fb9d1e92.mp3",
 "Begonia."
 ],
 "begonia.find1": [
-"begonia.find1-4a297bb2.mp3",
+"begonia.find1-31cec1db.mp3",
 "Find the wax begonia."
 ],
 "begonia.name1": [
-"begonia.name1-f9dcbf29.mp3",
+"begonia.name1-54450024.mp3",
 "Wax begonia."
 ],
 "begonia.is": [
-"begonia.is-f2ae78ed.mp3",
+"begonia.is-1a7f2b55.mp3",
 "That's a begonia."
 ],
 "begonia.meet": [
-"begonia.meet-50944766.mp3",
+"begonia.meet-7a1f9e87.mp3",
 "Meet the begonia!"
 ],
 "begonia.spot": [
-"begonia.spot-d17b9f2c.mp3",
+"begonia.spot-84f1efea.mp3",
 "Look for shiny, waxy, rounded leaves, green or dark red. The small flowers have a yellow puff in the middle."
 ],
-"begonia.guide": [
-"begonia.guide-5664f577.mp3",
-"Begonia. Some people call it wax begonia. Look for shiny, waxy, rounded leaves, green or dark red. The small flowers have a yellow puff in the middle. Begonia leaves are lopsided. One side is bigger than the other."
+"begonia.intro": [
+"begonia.intro-498ef94d.mp3",
+"Begonia. Some people call it wax begonia."
+],
+"begonia.fact": [
+"begonia.fact-5bf35c5d.mp3",
+"Begonia leaves are lopsided. One side is bigger than the other."
 ],
 "begonia.vs.impatiens": [
-"begonia.vs.impatiens-862e9531.mp3",
+"begonia.vs.impatiens-cf9ebe84.mp3",
 "Begonia leaves are thick and waxy, and the flowers have a yellow puff. Impatiens flowers are flat and wide open."
 ],
 "begonia.vs.geranium": [
-"begonia.vs.geranium-7d61682d.mp3",
+"begonia.vs.geranium-2f9835f0.mp3",
 "Begonia leaves are shiny and waxy. Geranium leaves are fuzzy with ruffled edges."
 ],
 "zinnia.find0": [
-"zinnia.find0-086a36af.mp3",
+"zinnia.find0-47543aa3.mp3",
 "Find the zinnia."
 ],
 "zinnia.name0": [
-"zinnia.name0-a45f5c00.mp3",
+"zinnia.name0-b742994e.mp3",
 "Zinnia."
 ],
 "zinnia.is": [
-"zinnia.is-cb5ddd3e.mp3",
+"zinnia.is-8e50bc2b.mp3",
 "That's a zinnia."
 ],
 "zinnia.meet": [
-"zinnia.meet-e9271675.mp3",
+"zinnia.meet-dc3a621b.mp3",
 "Meet the zinnia!"
 ],
 "zinnia.spot": [
-"zinnia.spot-29febc99.mp3",
+"zinnia.spot-34bc9f9f.mp3",
 "Look for neat layers of bright petals. Many have a ring of tiny yellow stars in the middle. The leaves are ovals, in pairs."
 ],
-"zinnia.guide": [
-"zinnia.guide-dc1e48a7.mp3",
-"Zinnia. Look for neat layers of bright petals. Many have a ring of tiny yellow stars in the middle. The leaves are ovals, in pairs. Astronauts grew zinnias on the space station!"
+"zinnia.intro": [
+"zinnia.intro-b742994e.mp3",
+"Zinnia."
+],
+"zinnia.fact": [
+"zinnia.fact-8c592cfa.mp3",
+"Astronauts grew zinnias on the space station!"
 ],
 "zinnia.vs.marigold": [
-"zinnia.vs.marigold-74183495.mp3",
+"zinnia.vs.marigold-6969ecbe.mp3",
 "Zinnia leaves are plain ovals in pairs. Marigold leaves are feathery, like ferns."
 ],
 "zinnia.vs.mum": [
-"zinnia.vs.mum-68b54d31.mp3",
+"zinnia.vs.mum-94a3a15d.mp3",
 "Zinnia petals are wider, and leaves are smooth ovals. Mum petals are skinny, and leaves have bumpy edges."
 ],
 "zinnia.vs.coneflower": [
-"zinnia.vs.coneflower-e898fc64.mp3",
+"zinnia.vs.coneflower-a63050d9.mp3",
 "Zinnia petals stick out flat in layers. Coneflower petals droop down around a spiky cone."
 ],
 "sunflower.find0": [
-"sunflower.find0-d9d0f7b9.mp3",
+"sunflower.find0-57ce238a.mp3",
 "Find the sunflower."
 ],
 "sunflower.name0": [
-"sunflower.name0-c13bd03e.mp3",
+"sunflower.name0-53f57194.mp3",
 "Sunflower."
 ],
 "sunflower.is": [
-"sunflower.is-d2991c2d.mp3",
+"sunflower.is-e0b0775f.mp3",
 "That's a sunflower."
 ],
 "sunflower.meet": [
-"sunflower.meet-d14678a3.mp3",
+"sunflower.meet-1ed751b2.mp3",
 "Meet the sunflower!"
 ],
 "sunflower.spot": [
-"sunflower.spot-55e773f7.mp3",
+"sunflower.spot-07275b15.mp3",
 "Look for a very tall plant with a giant flower. It has yellow petals around a big, flat, round middle."
 ],
-"sunflower.guide": [
-"sunflower.guide-a8701651.mp3",
-"Sunflower. Look for a very tall plant with a giant flower. It has yellow petals around a big, flat, round middle. Young sunflowers turn to follow the sun across the sky."
+"sunflower.intro": [
+"sunflower.intro-53f57194.mp3",
+"Sunflower."
+],
+"sunflower.fact": [
+"sunflower.fact-f6ef0fec.mp3",
+"Young sunflowers turn to follow the sun across the sky."
 ],
 "sunflower.vs.black-eyed-susan": [
-"sunflower.vs.black-eyed-susan-d518c389.mp3",
+"sunflower.vs.black-eyed-susan-73032000.mp3",
 "A sunflower is giant, with a big flat middle. A black-eyed Susan is small, with a dark bump in the middle."
 ],
 "black-eyed-susan.find0": [
-"black-eyed-susan.find0-31b33110.mp3",
+"black-eyed-susan.find0-58e232b2.mp3",
 "Find the black-eyed Susan."
 ],
 "black-eyed-susan.name0": [
-"black-eyed-susan.name0-90049194.mp3",
+"black-eyed-susan.name0-2b0ead35.mp3",
 "Black-eyed Susan."
 ],
 "black-eyed-susan.find1": [
-"black-eyed-susan.find1-3f4d05cc.mp3",
+"black-eyed-susan.find1-9ce4c704.mp3",
 "Find the rudbeckia."
 ],
 "black-eyed-susan.name1": [
-"black-eyed-susan.name1-5392f77f.mp3",
+"black-eyed-susan.name1-7d236ea8.mp3",
 "Rudbeckia."
 ],
 "black-eyed-susan.is": [
-"black-eyed-susan.is-97295b78.mp3",
+"black-eyed-susan.is-0b41f6dd.mp3",
 "That's a black-eyed Susan."
 ],
 "black-eyed-susan.meet": [
-"black-eyed-susan.meet-390298ad.mp3",
+"black-eyed-susan.meet-755106b0.mp3",
 "Meet the black-eyed Susan!"
 ],
 "black-eyed-susan.spot": [
-"black-eyed-susan.spot-c931710f.mp3",
+"black-eyed-susan.spot-166a0b59.mp3",
 "Look for golden yellow petals around a dark brown bump, like a button. The leaves are fuzzy."
 ],
-"black-eyed-susan.guide": [
-"black-eyed-susan.guide-19949946.mp3",
-"Black-eyed Susan. Some people call it rudbeckia. Look for golden yellow petals around a dark brown bump, like a button. The leaves are fuzzy. It is the state flower of Maryland, and it grows wild all over the South."
+"black-eyed-susan.intro": [
+"black-eyed-susan.intro-e7312c4f.mp3",
+"Black-eyed Susan. Some people call it rudbeckia."
+],
+"black-eyed-susan.fact": [
+"black-eyed-susan.fact-a27970f7.mp3",
+"It is the state flower of Maryland, and it grows wild all over the South."
 ],
 "black-eyed-susan.vs.sunflower": [
-"black-eyed-susan.vs.sunflower-38b12beb.mp3",
+"black-eyed-susan.vs.sunflower-c9643c60.mp3",
 "A black-eyed Susan is small, with a dark bump in the middle. A sunflower is giant, with a big flat middle."
 ],
 "black-eyed-susan.vs.coneflower": [
-"black-eyed-susan.vs.coneflower-304bfe41.mp3",
+"black-eyed-susan.vs.coneflower-eb160fa3.mp3",
 "A black-eyed Susan is golden yellow. A purple coneflower is pink, with a spiky orange cone."
 ],
 "black-eyed-susan.vs.daisy": [
-"black-eyed-susan.vs.daisy-23728781.mp3",
+"black-eyed-susan.vs.daisy-d739d694.mp3",
 "A daisy is white with a yellow middle. A black-eyed Susan is yellow with a dark middle."
 ],
 "coneflower.find0": [
-"coneflower.find0-d0d95182.mp3",
+"coneflower.find0-0b33e626.mp3",
 "Find the purple coneflower."
 ],
 "coneflower.name0": [
-"coneflower.name0-f07ba04d.mp3",
+"coneflower.name0-131add35.mp3",
 "Purple coneflower."
 ],
 "coneflower.find1": [
-"coneflower.find1-49071a03.mp3",
+"coneflower.find1-9d032977.mp3",
 "Find the echinacea."
 ],
 "coneflower.name1": [
-"coneflower.name1-5fe51e92.mp3",
+"coneflower.name1-94ee9aa1.mp3",
 "Echinacea."
 ],
 "coneflower.is": [
-"coneflower.is-36a90d24.mp3",
+"coneflower.is-f4213307.mp3",
 "That's a purple coneflower."
 ],
 "coneflower.meet": [
-"coneflower.meet-a93e8a1f.mp3",
+"coneflower.meet-6abdf702.mp3",
 "Meet the purple coneflower!"
 ],
 "coneflower.spot": [
-"coneflower.spot-d43e9229.mp3",
+"coneflower.spot-efe0c4bd.mp3",
 "Look for a spiky orange cone in the middle, with pink petals that droop down like a skirt."
 ],
-"coneflower.guide": [
-"coneflower.guide-6c1edb57.mp3",
-"Purple coneflower. Some people call it echinacea. Look for a spiky orange cone in the middle, with pink petals that droop down like a skirt. Goldfinches love to eat the seeds out of the cone."
+"coneflower.intro": [
+"coneflower.intro-66c6be44.mp3",
+"Purple coneflower. Some people call it echinacea."
+],
+"coneflower.fact": [
+"coneflower.fact-01f0ec31.mp3",
+"Goldfinches love to eat the seeds out of the cone."
 ],
 "coneflower.vs.zinnia": [
-"coneflower.vs.zinnia-fe8c8cd6.mp3",
+"coneflower.vs.zinnia-c2bd855d.mp3",
 "Coneflower petals droop around a spiky cone. Zinnia petals stick out flat in layers."
 ],
 "coneflower.vs.black-eyed-susan": [
-"coneflower.vs.black-eyed-susan-1102bb93.mp3",
+"coneflower.vs.black-eyed-susan-f0833005.mp3",
 "A purple coneflower is pink, with a spiky orange cone. A black-eyed Susan is golden yellow."
 ],
 "coneflower.vs.daisy": [
-"coneflower.vs.daisy-f76fb771.mp3",
+"coneflower.vs.daisy-1d6e163f.mp3",
 "Coneflower petals are pink and droop down. Daisy petals are white and stick out flat."
 ],
 "daisy.find0": [
-"daisy.find0-2ee140ab.mp3",
+"daisy.find0-942c9ae4.mp3",
 "Find the daisy."
 ],
 "daisy.name0": [
-"daisy.name0-e7292254.mp3",
+"daisy.name0-b5d8bfe3.mp3",
 "Daisy."
 ],
 "daisy.find1": [
-"daisy.find1-4baf34a7.mp3",
+"daisy.find1-b5a4ca10.mp3",
 "Find the Shasta daisy."
 ],
 "daisy.name1": [
-"daisy.name1-dd97d845.mp3",
+"daisy.name1-ae569c41.mp3",
 "Shasta daisy."
 ],
 "daisy.is": [
-"daisy.is-bcbf1398.mp3",
+"daisy.is-8f4c0af6.mp3",
 "That's a daisy."
 ],
 "daisy.meet": [
-"daisy.meet-5eeae8e2.mp3",
+"daisy.meet-2b0f1bb3.mp3",
 "Meet the daisy!"
 ],
 "daisy.spot": [
-"daisy.spot-b363edb4.mp3",
+"daisy.spot-52e8dd91.mp3",
 "Look for white petals around a flat yellow button."
 ],
-"daisy.guide": [
-"daisy.guide-5eca7cdc.mp3",
-"Daisy. Some people call it Shasta daisy. Look for white petals around a flat yellow button. The yellow button is really hundreds of tiny flowers packed together."
+"daisy.intro": [
+"daisy.intro-9f4862c0.mp3",
+"Daisy. Some people call it Shasta daisy."
+],
+"daisy.fact": [
+"daisy.fact-e1f6aec8.mp3",
+"The yellow button is really hundreds of tiny flowers packed together."
 ],
 "daisy.vs.mum": [
-"daisy.vs.mum-fb9b7fd1.mp3",
+"daisy.vs.mum-4d6767b3.mp3",
 "A daisy is white with a yellow button, on a tall stem. A mum plant is a round mound, often in fall colors."
 ],
 "daisy.vs.coneflower": [
-"daisy.vs.coneflower-580de945.mp3",
+"daisy.vs.coneflower-1fa587ec.mp3",
 "Daisy petals are white and stick out flat. Coneflower petals are pink and droop down."
 ],
 "daisy.vs.black-eyed-susan": [
-"daisy.vs.black-eyed-susan-23728781.mp3",
+"daisy.vs.black-eyed-susan-d739d694.mp3",
 "A daisy is white with a yellow middle. A black-eyed Susan is yellow with a dark middle."
 ],
 "daylily.find0": [
-"daylily.find0-9559ce40.mp3",
+"daylily.find0-d1758633.mp3",
 "Find the daylily."
 ],
 "daylily.name0": [
-"daylily.name0-cdf1fa7a.mp3",
+"daylily.name0-98af6f22.mp3",
 "Daylily."
 ],
 "daylily.is": [
-"daylily.is-60e3813e.mp3",
+"daylily.is-2a859d7b.mp3",
 "That's a daylily."
 ],
 "daylily.meet": [
-"daylily.meet-ee5a4200.mp3",
+"daylily.meet-91850f89.mp3",
 "Meet the daylily!"
 ],
 "daylily.spot": [
-"daylily.spot-0abcb005.mp3",
+"daylily.spot-0d3b7e3c.mp3",
 "Look for a big star-shaped trumpet with six petals on a tall stem. The leaves look like long grass."
 ],
-"daylily.guide": [
-"daylily.guide-15eb3d38.mp3",
-"Daylily. Look for a big star-shaped trumpet with six petals on a tall stem. The leaves look like long grass. Each flower opens for only one day. That is why it is called a daylily."
+"daylily.intro": [
+"daylily.intro-98af6f22.mp3",
+"Daylily."
+],
+"daylily.fact": [
+"daylily.fact-e65dc749.mp3",
+"Each flower opens for only one day. That is why it is called a daylily."
 ],
 "daylily.vs.hibiscus": [
-"daylily.vs.hibiscus-35fcf720.mp3",
+"daylily.vs.hibiscus-6eee38d6.mp3",
 "A daylily has six pointed petals and grassy leaves. A hibiscus has five round petals and a long pole in the middle."
 ],
 "daylily.vs.iris": [
-"daylily.vs.iris-433e85f3.mp3",
+"daylily.vs.iris-1cde3a8b.mp3",
 "Daylily petals all open out like a star. An iris has three petals up and three petals down."
 ],
 "daylily.vs.daffodil": [
-"daylily.vs.daffodil-d757e07e.mp3",
+"daylily.vs.daffodil-4bcfe32c.mp3",
 "A daffodil has a cup in the middle and blooms in early spring. A daylily has no cup, and blooms in summer."
 ],
 "iris.find0": [
-"iris.find0-e792e077.mp3",
+"iris.find0-d447f94f.mp3",
 "Find the iris."
 ],
 "iris.name0": [
-"iris.name0-b5bfb6c7.mp3",
+"iris.name0-61af0b33.mp3",
 "Iris."
 ],
 "iris.find1": [
-"iris.find1-d27338a2.mp3",
+"iris.find1-5edf8674.mp3",
 "Find the bearded iris."
 ],
 "iris.name1": [
-"iris.name1-281fe403.mp3",
+"iris.name1-4d30c6ae.mp3",
 "Bearded iris."
 ],
 "iris.is": [
-"iris.is-ac3eb659.mp3",
+"iris.is-25980838.mp3",
 "That's an iris."
 ],
 "iris.meet": [
-"iris.meet-96dfbd4e.mp3",
+"iris.meet-291e8fb4.mp3",
 "Meet the iris!"
 ],
 "iris.spot": [
-"iris.spot-aea4a3ef.mp3",
+"iris.spot-cae55ba3.mp3",
 "Look for three petals standing up and three petals hanging down. The hanging petals have a fuzzy stripe called a beard."
 ],
-"iris.guide": [
-"iris.guide-de3ca9c1.mp3",
-"Iris. Some people call it bearded iris. Look for three petals standing up and three petals hanging down. The hanging petals have a fuzzy stripe called a beard. Iris was the Greek goddess of the rainbow, and irises come in almost every color."
+"iris.intro": [
+"iris.intro-7a28fb4b.mp3",
+"Iris. Some people call it bearded iris."
+],
+"iris.fact": [
+"iris.fact-bbd10457.mp3",
+"Iris was the Greek goddess of the rainbow, and irises come in almost every color."
 ],
 "iris.vs.daylily": [
-"iris.vs.daylily-27f18dff.mp3",
+"iris.vs.daylily-2046ccc0.mp3",
 "An iris has three petals up and three petals down. Daylily petals all open out like a star."
 ],
 "iris.vs.tulip": [
-"iris.vs.tulip-683e4716.mp3",
+"iris.vs.tulip-c7f7ea04.mp3",
 "A tulip is a neat cup. An iris is ruffly, with petals going up and down."
 ],
 "hydrangea.find0": [
-"hydrangea.find0-288c497f.mp3",
+"hydrangea.find0-3a70b8e8.mp3",
 "Find the hydrangea."
 ],
 "hydrangea.name0": [
-"hydrangea.name0-09ece6d8.mp3",
+"hydrangea.name0-71df8a4d.mp3",
 "Hydrangea."
 ],
 "hydrangea.find1": [
-"hydrangea.find1-7edaa2ea.mp3",
+"hydrangea.find1-eecd35a7.mp3",
 "Find the mophead hydrangea."
 ],
 "hydrangea.name1": [
-"hydrangea.name1-b1aa79b1.mp3",
+"hydrangea.name1-1a77750e.mp3",
 "Mophead hydrangea."
 ],
 "hydrangea.is": [
-"hydrangea.is-743f15b7.mp3",
+"hydrangea.is-51ec1953.mp3",
 "That's a hydrangea."
 ],
 "hydrangea.meet": [
-"hydrangea.meet-dd52407a.mp3",
+"hydrangea.meet-a66e83dd.mp3",
 "Meet the hydrangea!"
 ],
 "hydrangea.spot": [
-"hydrangea.spot-b9e1142f.mp3",
+"hydrangea.spot-a29fbb14.mp3",
 "Look for a bush with giant pom-poms made of lots of little flowers, in blue, pink, or purple. The leaves are big, with saw-tooth edges."
 ],
-"hydrangea.guide": [
-"hydrangea.guide-3ab67cad.mp3",
-"Hydrangea. Some people call it mophead hydrangea. Look for a bush with giant pom-poms made of lots of little flowers, in blue, pink, or purple. The leaves are big, with saw-tooth edges. The soil can change its color! Some hydrangeas turn blue in one garden and pink in another."
+"hydrangea.intro": [
+"hydrangea.intro-bbea1412.mp3",
+"Hydrangea. Some people call it mophead hydrangea."
+],
+"hydrangea.fact": [
+"hydrangea.fact-71242091.mp3",
+"The soil can change its color! Some hydrangeas turn blue in one garden and pink in another."
 ],
 "hydrangea.vs.geranium": [
-"hydrangea.vs.geranium-37096138.mp3",
+"hydrangea.vs.geranium-03da2c44.mp3",
 "A hydrangea is a big ball on a woody bush. A geranium is a small ball on a thin stem."
 ],
 "hydrangea.vs.azalea": [
-"hydrangea.vs.azalea-44586360.mp3",
+"hydrangea.vs.azalea-cc04a42b.mp3",
 "Hydrangea flowers make big round balls. Azalea flowers cover the whole bush."
 ],
 "azalea.find0": [
-"azalea.find0-074dea89.mp3",
+"azalea.find0-7b2de909.mp3",
 "Find the azalea."
 ],
 "azalea.name0": [
-"azalea.name0-1489d563.mp3",
+"azalea.name0-afd1764e.mp3",
 "Azalea."
 ],
 "azalea.is": [
-"azalea.is-1ed1815a.mp3",
+"azalea.is-4dfe5eeb.mp3",
 "That's an azalea."
 ],
 "azalea.meet": [
-"azalea.meet-847bd177.mp3",
+"azalea.meet-660111cd.mp3",
 "Meet the azalea!"
 ],
 "azalea.spot": [
-"azalea.spot-52d893ce.mp3",
+"azalea.spot-bd441014.mp3",
 "Look for a bush covered in so many flowers you can hardly see the leaves. Each flower has long, thin threads sticking out, and often freckles."
 ],
-"azalea.guide": [
-"azalea.guide-aad5c670.mp3",
-"Azalea. Look for a bush covered in so many flowers you can hardly see the leaves. Each flower has long, thin threads sticking out, and often freckles. Wild azaleas are the state wildflower of Georgia."
+"azalea.intro": [
+"azalea.intro-afd1764e.mp3",
+"Azalea."
+],
+"azalea.fact": [
+"azalea.fact-046d0af2.mp3",
+"Wild azaleas are the state wildflower of Georgia."
 ],
 "azalea.vs.hydrangea": [
-"azalea.vs.hydrangea-6cef7762.mp3",
+"azalea.vs.hydrangea-fca9dd00.mp3",
 "Azalea flowers cover the whole bush. Hydrangea flowers make big round balls."
 ],
 "azalea.vs.camellia": [
-"azalea.vs.camellia-67d60b60.mp3",
+"azalea.vs.camellia-fe20e02b.mp3",
 "Azalea petals are thin, with long threads sticking out. Camellia flowers are thick and round, with shiny leaves."
 ],
 "azalea.vs.hibiscus": [
-"azalea.vs.hibiscus-21765943.mp3",
+"azalea.vs.hibiscus-aad045e3.mp3",
 "A hibiscus has one long pole in the middle. An azalea has several thin threads."
 ],
 "camellia.find0": [
-"camellia.find0-538dd28b.mp3",
+"camellia.find0-55dd9eb2.mp3",
 "Find the camellia."
 ],
 "camellia.name0": [
-"camellia.name0-0219aa2b.mp3",
+"camellia.name0-7ec8f351.mp3",
 "Camellia."
 ],
 "camellia.is": [
-"camellia.is-6cbe1623.mp3",
+"camellia.is-f3564892.mp3",
 "That's a camellia."
 ],
 "camellia.meet": [
-"camellia.meet-feb19056.mp3",
+"camellia.meet-f0d44e99.mp3",
 "Meet the camellia!"
 ],
 "camellia.spot": [
-"camellia.spot-c6424602.mp3",
+"camellia.spot-bd35cf67.mp3",
 "Look for a round, rose-like flower on a bush with dark, shiny leaves. It blooms when it is cold outside."
 ],
-"camellia.guide": [
-"camellia.guide-7d3168cf.mp3",
-"Camellia. Look for a round, rose-like flower on a bush with dark, shiny leaves. It blooms when it is cold outside. Tea is made from the leaves of a kind of camellia."
+"camellia.intro": [
+"camellia.intro-7ec8f351.mp3",
+"Camellia."
+],
+"camellia.fact": [
+"camellia.fact-2e5b30cb.mp3",
+"Tea is made from the leaves of a kind of camellia."
 ],
 "camellia.vs.rose": [
-"camellia.vs.rose-620e8685.mp3",
+"camellia.vs.rose-d4fbba6c.mp3",
 "A camellia has thick, shiny leaves and no thorns. A rose has thorns, and leaves in groups of five or seven."
 ],
 "camellia.vs.gardenia": [
-"camellia.vs.gardenia-3a0be6f7.mp3",
+"camellia.vs.gardenia-55006a8e.mp3",
 "Gardenias are creamy white and smell very sweet. Camellias are often pink or red, with hardly any smell."
 ],
 "camellia.vs.azalea": [
-"camellia.vs.azalea-fd497b5d.mp3",
+"camellia.vs.azalea-43d5d4cc.mp3",
 "Camellia flowers are thick and round. Azalea petals are thin, with long threads sticking out."
 ],
 "rose.find0": [
-"rose.find0-81f2aaa8.mp3",
+"rose.find0-d930dfc4.mp3",
 "Find the rose."
 ],
 "rose.name0": [
-"rose.name0-c1574bba.mp3",
+"rose.name0-81ed13b4.mp3",
 "Rose."
 ],
 "rose.is": [
-"rose.is-626c7a6a.mp3",
+"rose.is-5b2e7b16.mp3",
 "That's a rose."
 ],
 "rose.meet": [
-"rose.meet-f2d12c7b.mp3",
+"rose.meet-34359ab0.mp3",
 "Meet the rose!"
 ],
 "rose.spot": [
-"rose.spot-faa31431.mp3",
+"rose.spot-94498f58.mp3",
 "Look for swirly petals and prickly thorns on the stem. The leaves grow in groups of five or seven, with saw-tooth edges."
 ],
-"rose.guide": [
-"rose.guide-c9868c1a.mp3",
-"Rose. Look for swirly petals and prickly thorns on the stem. The leaves grow in groups of five or seven, with saw-tooth edges. Roses are cousins of apples, strawberries, and peaches."
+"rose.intro": [
+"rose.intro-81ed13b4.mp3",
+"Rose."
+],
+"rose.fact": [
+"rose.fact-e35ff0b3.mp3",
+"Roses are cousins of apples, strawberries, and peaches."
 ],
 "rose.vs.camellia": [
-"rose.vs.camellia-ed79055e.mp3",
+"rose.vs.camellia-22dcc294.mp3",
 "A rose has thorns, and leaves in groups of five or seven. A camellia has thick, shiny leaves and no thorns."
 ],
 "rose.vs.gardenia": [
-"rose.vs.gardenia-66bd9212.mp3",
+"rose.vs.gardenia-552a286f.mp3",
 "A gardenia is always white or cream, with shiny leaves. A rose has thorns on its stem."
 ],
 "gardenia.find0": [
-"gardenia.find0-245d781f.mp3",
+"gardenia.find0-912e451e.mp3",
 "Find the gardenia."
 ],
 "gardenia.name0": [
-"gardenia.name0-99c8ecdb.mp3",
+"gardenia.name0-2bde1bcf.mp3",
 "Gardenia."
 ],
 "gardenia.find1": [
-"gardenia.find1-77da86b4.mp3",
+"gardenia.find1-89eb7872.mp3",
 "Find the cape jasmine."
 ],
 "gardenia.name1": [
-"gardenia.name1-70b3fa60.mp3",
+"gardenia.name1-029d0bfb.mp3",
 "Cape jasmine."
 ],
 "gardenia.is": [
-"gardenia.is-4fd2d45c.mp3",
+"gardenia.is-f3197a81.mp3",
 "That's a gardenia."
 ],
 "gardenia.meet": [
-"gardenia.meet-46f7d75c.mp3",
+"gardenia.meet-a88e52be.mp3",
 "Meet the gardenia!"
 ],
 "gardenia.spot": [
-"gardenia.spot-d4af8032.mp3",
+"gardenia.spot-727111e3.mp3",
 "Look for creamy white flowers on a bush with shiny green leaves. Then use your nose! They smell very sweet."
 ],
-"gardenia.guide": [
-"gardenia.guide-158883c1.mp3",
-"Gardenia. Some people call it cape jasmine. Look for creamy white flowers on a bush with shiny green leaves. Then use your nose! They smell very sweet. Gardenia flowers start out white and turn yellow as they get old."
+"gardenia.intro": [
+"gardenia.intro-5fb24792.mp3",
+"Gardenia. Some people call it cape jasmine."
+],
+"gardenia.fact": [
+"gardenia.fact-00bb3434.mp3",
+"Gardenia flowers start out white and turn yellow as they get old."
 ],
 "gardenia.vs.camellia": [
-"gardenia.vs.camellia-3a0be6f7.mp3",
+"gardenia.vs.camellia-55006a8e.mp3",
 "Gardenias are creamy white and smell very sweet. Camellias are often pink or red, with hardly any smell."
 ],
 "gardenia.vs.magnolia": [
-"gardenia.vs.magnolia-ebe0df96.mp3",
+"gardenia.vs.magnolia-79dbe480.mp3",
 "A gardenia grows on a bush and fits in your hand. A magnolia grows on a big tree and is as wide as a plate."
 ],
 "gardenia.vs.rose": [
-"gardenia.vs.rose-86b16cef.mp3",
+"gardenia.vs.rose-09b35dca.mp3",
 "A gardenia is white or cream, with shiny leaves. A rose has thorns on its stem."
 ],
 "magnolia.find0": [
-"magnolia.find0-3657fb4c.mp3",
+"magnolia.find0-3850f750.mp3",
 "Find the magnolia."
 ],
 "magnolia.name0": [
-"magnolia.name0-3c6026f2.mp3",
+"magnolia.name0-42f41cfb.mp3",
 "Magnolia."
 ],
 "magnolia.find1": [
-"magnolia.find1-5c3e6015.mp3",
+"magnolia.find1-257f03de.mp3",
 "Find the southern magnolia."
 ],
 "magnolia.name1": [
-"magnolia.name1-c80afc33.mp3",
+"magnolia.name1-3664afc8.mp3",
 "Southern magnolia."
 ],
 "magnolia.is": [
-"magnolia.is-3e237664.mp3",
+"magnolia.is-97325b89.mp3",
 "That's a magnolia."
 ],
 "magnolia.meet": [
-"magnolia.meet-aa0cc01c.mp3",
+"magnolia.meet-0533d0c4.mp3",
 "Meet the magnolia!"
 ],
 "magnolia.spot": [
-"magnolia.spot-f3c52700.mp3",
+"magnolia.spot-e010e7a8.mp3",
 "Look up! Magnolias grow on a big tree. The white flowers are as wide as a plate, and the leaves are thick and shiny, often brown and fuzzy underneath."
 ],
-"magnolia.guide": [
-"magnolia.guide-a8d099ed.mp3",
-"Magnolia. Some people call it southern magnolia. Look up! Magnolias grow on a big tree. The white flowers are as wide as a plate, and the leaves are thick and shiny, often brown and fuzzy underneath. It is the state flower of Mississippi and Louisiana. Beetles help it make seeds."
+"magnolia.intro": [
+"magnolia.intro-7b71b2fb.mp3",
+"Magnolia. Some people call it southern magnolia."
+],
+"magnolia.fact": [
+"magnolia.fact-ad8d1f72.mp3",
+"It is the state flower of Mississippi and Louisiana. Beetles help it make seeds."
 ],
 "magnolia.vs.gardenia": [
-"magnolia.vs.gardenia-dca6750c.mp3",
+"magnolia.vs.gardenia-4e2cc1c2.mp3",
 "A magnolia grows on a big tree and is as wide as a plate. A gardenia grows on a bush and fits in your hand."
 ],
 "daffodil.find0": [
-"daffodil.find0-84893750.mp3",
+"daffodil.find0-923d9f74.mp3",
 "Find the daffodil."
 ],
 "daffodil.name0": [
-"daffodil.name0-d9db2fd1.mp3",
+"daffodil.name0-ecb6013c.mp3",
 "Daffodil."
 ],
 "daffodil.find1": [
-"daffodil.find1-4092179f.mp3",
+"daffodil.find1-90fdc374.mp3",
 "Find the jonquil."
 ],
 "daffodil.name1": [
-"daffodil.name1-391ad18c.mp3",
+"daffodil.name1-98e70633.mp3",
 "Jonquil."
 ],
 "daffodil.is": [
-"daffodil.is-37f19f37.mp3",
+"daffodil.is-d4f263b3.mp3",
 "That's a daffodil."
 ],
 "daffodil.meet": [
-"daffodil.meet-07bbae80.mp3",
+"daffodil.meet-85af68a6.mp3",
 "Meet the daffodil!"
 ],
 "daffodil.spot": [
-"daffodil.spot-9821bd03.mp3",
+"daffodil.spot-da5715bf.mp3",
 "Look for a cup or trumpet in the middle of six petals. They are usually yellow or white."
 ],
-"daffodil.guide": [
-"daffodil.guide-8522b9e6.mp3",
-"Daffodil. Some people call it jonquil. Look for a cup or trumpet in the middle of six petals. They are usually yellow or white. Daffodils are one of the first flowers to say spring is coming."
+"daffodil.intro": [
+"daffodil.intro-00e06d9e.mp3",
+"Daffodil. Some people call it jonquil."
+],
+"daffodil.fact": [
+"daffodil.fact-b9fd601a.mp3",
+"Daffodils are one of the first flowers to say spring is coming."
 ],
 "daffodil.vs.tulip": [
-"daffodil.vs.tulip-ee45fe3d.mp3",
+"daffodil.vs.tulip-5b81d669.mp3",
 "A daffodil has a cup in the middle of a star. A tulip is just one simple cup."
 ],
 "daffodil.vs.daylily": [
-"daffodil.vs.daylily-d757e07e.mp3",
+"daffodil.vs.daylily-4bcfe32c.mp3",
 "A daffodil has a cup in the middle and blooms in early spring. A daylily has no cup, and blooms in summer."
 ],
 "tulip.find0": [
-"tulip.find0-c185f671.mp3",
+"tulip.find0-7923be34.mp3",
 "Find the tulip."
 ],
 "tulip.name0": [
-"tulip.name0-44fd0698.mp3",
+"tulip.name0-a7efdd42.mp3",
 "Tulip."
 ],
 "tulip.is": [
-"tulip.is-4343737e.mp3",
+"tulip.is-02fbd53e.mp3",
 "That's a tulip."
 ],
 "tulip.meet": [
-"tulip.meet-be96eecc.mp3",
+"tulip.meet-aa9d5f75.mp3",
 "Meet the tulip!"
 ],
 "tulip.spot": [
-"tulip.spot-e8713e24.mp3",
+"tulip.spot-7af489be.mp3",
 "Look for one smooth cup, like an egg with the top open, on a single straight stem."
 ],
-"tulip.guide": [
-"tulip.guide-e435e7c0.mp3",
-"Tulip. Look for one smooth cup, like an egg with the top open, on a single straight stem. Long ago in Holland, one rare tulip bulb could cost as much as a house!"
+"tulip.intro": [
+"tulip.intro-a7efdd42.mp3",
+"Tulip."
+],
+"tulip.fact": [
+"tulip.fact-15ebf23a.mp3",
+"Long ago in Holland, one rare tulip bulb could cost as much as a house!"
 ],
 "tulip.vs.daffodil": [
-"tulip.vs.daffodil-f4b7b962.mp3",
+"tulip.vs.daffodil-6f048295.mp3",
 "A tulip is one simple cup. A daffodil has a cup in the middle of a star."
 ],
 "tulip.vs.iris": [
-"tulip.vs.iris-683e4716.mp3",
+"tulip.vs.iris-c7f7ea04.mp3",
 "A tulip is a neat cup. An iris is ruffly, with petals going up and down."
 ],
 "hibiscus.find0": [
-"hibiscus.find0-d60218fc.mp3",
+"hibiscus.find0-d64fe365.mp3",
 "Find the hibiscus."
 ],
 "hibiscus.name0": [
-"hibiscus.name0-c0515b07.mp3",
+"hibiscus.name0-0c8bee19.mp3",
 "Hibiscus."
 ],
 "hibiscus.find1": [
-"hibiscus.find1-9ca584a7.mp3",
+"hibiscus.find1-0bbb9e19.mp3",
 "Find the Chinese hibiscus."
 ],
 "hibiscus.name1": [
-"hibiscus.name1-80495f0d.mp3",
+"hibiscus.name1-8e2b79b3.mp3",
 "Chinese hibiscus."
 ],
 "hibiscus.is": [
-"hibiscus.is-acb6523b.mp3",
+"hibiscus.is-6d5aa66c.mp3",
 "That's a hibiscus."
 ],
 "hibiscus.meet": [
-"hibiscus.meet-6982e513.mp3",
+"hibiscus.meet-d05e734b.mp3",
 "Meet the hibiscus!"
 ],
 "hibiscus.spot": [
-"hibiscus.spot-e90e5bbf.mp3",
+"hibiscus.spot-9a67f2b6.mp3",
 "Look for a huge flower with five petals and a long pole sticking out of the middle."
 ],
-"hibiscus.guide": [
-"hibiscus.guide-c2bedf22.mp3",
-"Hibiscus. Some people call it Chinese hibiscus. Look for a huge flower with five petals and a long pole sticking out of the middle. Hummingbirds love to visit hibiscus flowers."
+"hibiscus.intro": [
+"hibiscus.intro-06ff037a.mp3",
+"Hibiscus. Some people call it Chinese hibiscus."
+],
+"hibiscus.fact": [
+"hibiscus.fact-bc4c9db3.mp3",
+"Hummingbirds love to visit hibiscus flowers."
 ],
 "hibiscus.vs.petunia": [
-"hibiscus.vs.petunia-6eced4ef.mp3",
+"hibiscus.vs.petunia-0fa6f812.mp3",
 "A hibiscus is much bigger, with a long pole sticking out of the middle. A petunia has no pole."
 ],
 "hibiscus.vs.daylily": [
-"hibiscus.vs.daylily-3a1b7891.mp3",
+"hibiscus.vs.daylily-694678a2.mp3",
 "A hibiscus has five round petals and a long pole. A daylily has six pointed petals and grassy leaves."
 ],
 "hibiscus.vs.azalea": [
-"hibiscus.vs.azalea-21765943.mp3",
+"hibiscus.vs.azalea-aad045e3.mp3",
 "A hibiscus has one long pole in the middle. An azalea has several thin threads."
 ],
 "lantana.find0": [
-"lantana.find0-9ada3142.mp3",
+"lantana.find0-4ab89407.mp3",
 "Find the lantana."
 ],
 "lantana.name0": [
-"lantana.name0-f659fd8b.mp3",
+"lantana.name0-b3c2d8c2.mp3",
 "Lantana."
 ],
 "lantana.find1": [
-"lantana.find1-eb76f0e3.mp3",
+"lantana.find1-3d309e06.mp3",
 "Find the shrub verbena."
 ],
 "lantana.name1": [
-"lantana.name1-d571115b.mp3",
+"lantana.name1-ee270d2d.mp3",
 "Shrub verbena."
 ],
 "lantana.is": [
-"lantana.is-269e4230.mp3",
+"lantana.is-86436539.mp3",
 "That's a lantana."
 ],
 "lantana.meet": [
-"lantana.meet-2ac303c2.mp3",
+"lantana.meet-895b6cfb.mp3",
 "Meet the lantana!"
 ],
 "lantana.spot": [
-"lantana.spot-a369bdf0.mp3",
+"lantana.spot-90d1f829.mp3",
 "Look for little round bunches of tiny flowers. One bunch often mixes two or three colors, like pink and yellow."
 ],
-"lantana.guide": [
-"lantana.guide-230fae84.mp3",
-"Lantana. Some people call it shrub verbena. Look for little round bunches of tiny flowers. One bunch often mixes two or three colors, like pink and yellow. Lantana flowers change color as they get older. Butterflies love them."
+"lantana.intro": [
+"lantana.intro-f35f64b3.mp3",
+"Lantana. Some people call it shrub verbena."
+],
+"lantana.fact": [
+"lantana.fact-62224333.mp3",
+"Lantana flowers change color as they get older. Butterflies love them."
 ],
 "lantana.vs.geranium": [
-"lantana.vs.geranium-f268a670.mp3",
+"lantana.vs.geranium-b754d221.mp3",
 "Lantana bunches are tiny and often mix colors. Geranium balls are bigger, and all one color."
 ],
 "lantana.vs.hydrangea": [
-"lantana.vs.hydrangea-ccd3aa2e.mp3",
+"lantana.vs.hydrangea-3ffe5d0a.mp3",
 "Lantana bunches are as small as a coin. Hydrangea balls are bigger than your hand."
 ],
 "snapdragon.find0": [
-"snapdragon.find0-92b5039f.mp3",
+"snapdragon.find0-ce510f0f.mp3",
 "Find the snapdragon."
 ],
 "snapdragon.name0": [
-"snapdragon.name0-95906e5c.mp3",
+"snapdragon.name0-c3c42085.mp3",
 "Snapdragon."
 ],
 "snapdragon.is": [
-"snapdragon.is-03834fc3.mp3",
+"snapdragon.is-02e65328.mp3",
 "That's a snapdragon."
 ],
 "snapdragon.meet": [
-"snapdragon.meet-09ad42d5.mp3",
+"snapdragon.meet-2d71cb5d.mp3",
 "Meet the snapdragon!"
 ],
 "snapdragon.spot": [
-"snapdragon.spot-a3d78116.mp3",
+"snapdragon.spot-ebd32e8a.mp3",
 "Look for a tall spike of puffy flowers that look like little dragon mouths."
 ],
-"snapdragon.guide": [
-"snapdragon.guide-0a5e4d05.mp3",
-"Snapdragon. Look for a tall spike of puffy flowers that look like little dragon mouths. Gently squeeze the sides of a flower and the dragon opens its mouth!"
+"snapdragon.intro": [
+"snapdragon.intro-c3c42085.mp3",
+"Snapdragon."
+],
+"snapdragon.fact": [
+"snapdragon.fact-5decf3e9.mp3",
+"Gently squeeze the sides of a flower and the dragon opens its mouth!"
 ],
 "snapdragon.vs.iris": [
-"snapdragon.vs.iris-00a3ec9d.mp3",
+"snapdragon.vs.iris-6e3d25fc.mp3",
 "A snapdragon has lots of small flowers stacked up a spike. An iris has a few big ruffly flowers."
+],
+"crape-myrtle.find0": [
+"crape-myrtle.find0-c7f1536f.mp3",
+"Find the crape myrtle."
+],
+"crape-myrtle.name0": [
+"crape-myrtle.name0-76314aa0.mp3",
+"Crape myrtle."
+],
+"crape-myrtle.is": [
+"crape-myrtle.is-8bb7f905.mp3",
+"That's a crape myrtle."
+],
+"crape-myrtle.meet": [
+"crape-myrtle.meet-4f34d84f.mp3",
+"Meet the crape myrtle!"
+],
+"crape-myrtle.spot": [
+"crape-myrtle.spot-41c473d4.mp3",
+"Look for a small tree with big fluffy bunches of crinkly flowers, in pink, purple, red, or white. The bark is smooth and peels."
+],
+"crape-myrtle.intro": [
+"crape-myrtle.intro-76314aa0.mp3",
+"Crape myrtle."
+],
+"crape-myrtle.fact": [
+"crape-myrtle.fact-34e1ba75.mp3",
+"The petals are as crinkly as crepe paper. That is how it got its name."
+],
+"crape-myrtle.vs.hydrangea": [
+"crape-myrtle.vs.hydrangea-0d14b9d9.mp3",
+"A crape myrtle is a tree with crinkly, pointy bunches of flowers. A hydrangea is a bush with big round balls."
+],
+"salvia.find0": [
+"salvia.find0-149f822c.mp3",
+"Find the salvia."
+],
+"salvia.name0": [
+"salvia.name0-f78885c0.mp3",
+"Salvia."
+],
+"salvia.find1": [
+"salvia.find1-9cb811d1.mp3",
+"Find the sage."
+],
+"salvia.name1": [
+"salvia.name1-5d26b802.mp3",
+"Sage."
+],
+"salvia.is": [
+"salvia.is-3a86112d.mp3",
+"That's salvia."
+],
+"salvia.meet": [
+"salvia.meet-0e33d641.mp3",
+"Meet the salvia!"
+],
+"salvia.spot": [
+"salvia.spot-752660ca.mp3",
+"Look for tall spikes of little tube flowers, in red, blue, or purple. The stems are square!"
+],
+"salvia.intro": [
+"salvia.intro-26b3be77.mp3",
+"Salvia. Some people call it sage."
+],
+"salvia.fact": [
+"salvia.fact-8b81080b.mp3",
+"Hummingbirds love the red ones. Feel the stem: it has four sides."
+],
+"salvia.vs.lavender": [
+"salvia.vs.lavender-a8562f77.mp3",
+"Lavender has skinny gray leaves and a famous sweet smell. Salvia has wider green leaves and longer tube flowers."
+],
+"salvia.vs.snapdragon": [
+"salvia.vs.snapdragon-45e4d195.mp3",
+"Snapdragon flowers are puffy, like dragon mouths. Salvia flowers are skinny tubes."
+],
+"salvia.vs.delphinium": [
+"salvia.vs.delphinium-ac283050.mp3",
+"Delphinium flowers are open and flat, with a little eye. Salvia flowers are skinny tubes."
+],
+"dianthus.find0": [
+"dianthus.find0-5f60e35f.mp3",
+"Find the dianthus."
+],
+"dianthus.name0": [
+"dianthus.name0-6e3fcaf1.mp3",
+"Dianthus."
+],
+"dianthus.find1": [
+"dianthus.find1-25f3066d.mp3",
+"Find the pinks."
+],
+"dianthus.name1": [
+"dianthus.name1-46c72d23.mp3",
+"Pinks."
+],
+"dianthus.is": [
+"dianthus.is-e4662f49.mp3",
+"That's dianthus."
+],
+"dianthus.meet": [
+"dianthus.meet-c3de8259.mp3",
+"Meet the dianthus!"
+],
+"dianthus.spot": [
+"dianthus.spot-8bfeaef6.mp3",
+"Look for petals with zigzag edges, as if someone cut them with craft scissors. The leaves are thin and grassy."
+],
+"dianthus.intro": [
+"dianthus.intro-0a78e027.mp3",
+"Dianthus. Some people call it pinks."
+],
+"dianthus.fact": [
+"dianthus.fact-b5608f27.mp3",
+"Dianthus is a cousin of the carnation, and many smell like cloves."
+],
+"dianthus.vs.phlox": [
+"dianthus.vs.phlox-50e8f9a9.mp3",
+"Dianthus petals have zigzag edges. Phlox petals are smooth or have one little notch."
+],
+"peony.find0": [
+"peony.find0-0754a0c4.mp3",
+"Find the peony."
+],
+"peony.name0": [
+"peony.name0-04a225ef.mp3",
+"Peony."
+],
+"peony.is": [
+"peony.is-5e5af39f.mp3",
+"That's a peony."
+],
+"peony.meet": [
+"peony.meet-1eab88e1.mp3",
+"Meet the peony!"
+],
+"peony.spot": [
+"peony.spot-9cc1122c.mp3",
+"Look for a huge, fluffy, round flower with lots of ruffled petals. The buds are round, like balls."
+],
+"peony.intro": [
+"peony.intro-04a225ef.mp3",
+"Peony."
+],
+"peony.fact": [
+"peony.fact-249ac38f.mp3",
+"A peony plant can live for a hundred years!"
+],
+"peony.vs.rose": [
+"peony.vs.rose-dfa81fa9.mp3",
+"A peony is big and fluffy with no thorns. A rose has thorns and swirly petals."
+],
+"peony.vs.camellia": [
+"peony.vs.camellia-f183e6f5.mp3",
+"A camellia grows on a woody bush with shiny leaves, in cool weather. A peony grows on soft stems and blooms in late spring."
+],
+"peony.vs.dahlia": [
+"peony.vs.dahlia-3b8c8bdb.mp3",
+"Dahlia petals are neat, in rows. Peony petals are loose and ruffly."
+],
+"dahlia.find0": [
+"dahlia.find0-88b316e3.mp3",
+"Find the dahlia."
+],
+"dahlia.name0": [
+"dahlia.name0-d8187a56.mp3",
+"Dahlia."
+],
+"dahlia.is": [
+"dahlia.is-25f13100.mp3",
+"That's a dahlia."
+],
+"dahlia.meet": [
+"dahlia.meet-286e85ff.mp3",
+"Meet the dahlia!"
+],
+"dahlia.spot": [
+"dahlia.spot-69e68942.mp3",
+"Look for lots of neat petals in rows, like a pattern. Many petals curl in at the sides like little scoops."
+],
+"dahlia.intro": [
+"dahlia.intro-d8187a56.mp3",
+"Dahlia."
+],
+"dahlia.fact": [
+"dahlia.fact-e3c780bd.mp3",
+"Some dahlias grow as big as a dinner plate."
+],
+"dahlia.vs.zinnia": [
+"dahlia.vs.zinnia-b83a821f.mp3",
+"Dahlia leaves have saw-tooth edges. Zinnia leaves are smooth ovals, in pairs, right on the stem."
+],
+"dahlia.vs.mum": [
+"dahlia.vs.mum-d91b1f92.mp3",
+"Dahlia petals are wider, in neat rows. Mum petals are skinny, and mum plants make a round mound."
+],
+"dahlia.vs.peony": [
+"dahlia.vs.peony-3b8c8bdb.mp3",
+"Dahlia petals are neat, in rows. Peony petals are loose and ruffly."
+],
+"lavender.find0": [
+"lavender.find0-47413172.mp3",
+"Find the lavender."
+],
+"lavender.name0": [
+"lavender.name0-42f1e01b.mp3",
+"Lavender."
+],
+"lavender.is": [
+"lavender.is-d98cadc6.mp3",
+"That's lavender."
+],
+"lavender.meet": [
+"lavender.meet-8e8c259f.mp3",
+"Meet the lavender!"
+],
+"lavender.spot": [
+"lavender.spot-b29fe723.mp3",
+"Look for thin stems with little purple spikes on top. The leaves are skinny and gray-green. It smells wonderful!"
+],
+"lavender.intro": [
+"lavender.intro-42f1e01b.mp3",
+"Lavender."
+],
+"lavender.fact": [
+"lavender.fact-68c0ba47.mp3",
+"People put lavender in soap and pillows because the smell helps them relax."
+],
+"lavender.vs.salvia": [
+"lavender.vs.salvia-a8562f77.mp3",
+"Lavender has skinny gray leaves and a famous sweet smell. Salvia has wider green leaves and longer tube flowers."
+],
+"gerbera.find0": [
+"gerbera.find0-42b25f3b.mp3",
+"Find the gerbera daisy."
+],
+"gerbera.name0": [
+"gerbera.name0-56a655fb.mp3",
+"Gerbera daisy."
+],
+"gerbera.find1": [
+"gerbera.find1-0deb2647.mp3",
+"Find the gerber daisy."
+],
+"gerbera.name1": [
+"gerbera.name1-6d79b64a.mp3",
+"Gerber daisy."
+],
+"gerbera.is": [
+"gerbera.is-f68ddaa9.mp3",
+"That's a gerbera daisy."
+],
+"gerbera.meet": [
+"gerbera.meet-3a6cdd8f.mp3",
+"Meet the gerbera daisy!"
+],
+"gerbera.spot": [
+"gerbera.spot-12311776.mp3",
+"Look for a big, bright daisy, on a thick bare stem. All the leaves are down at the bottom."
+],
+"gerbera.intro": [
+"gerbera.intro-b26c4b61.mp3",
+"Gerbera daisy. Some people call it gerber daisy."
+],
+"gerbera.fact": [
+"gerbera.fact-84b4d300.mp3",
+"They come in almost every color except blue."
+],
+"gerbera.vs.daisy": [
+"gerbera.vs.daisy-e57c63e0.mp3",
+"A gerbera daisy is big and brightly colored. A plain daisy is white with a yellow button."
+],
+"gerbera.vs.zinnia": [
+"gerbera.vs.zinnia-987413c6.mp3",
+"A gerbera daisy has a bare stem, with leaves only at the bottom. Zinnia leaves go up the stem in pairs."
+],
+"hyacinth.find0": [
+"hyacinth.find0-3ad222c0.mp3",
+"Find the hyacinth."
+],
+"hyacinth.name0": [
+"hyacinth.name0-c286937e.mp3",
+"Hyacinth."
+],
+"hyacinth.is": [
+"hyacinth.is-03ddc30e.mp3",
+"That's a hyacinth."
+],
+"hyacinth.meet": [
+"hyacinth.meet-4a73a9e0.mp3",
+"Meet the hyacinth!"
+],
+"hyacinth.spot": [
+"hyacinth.spot-74583a15.mp3",
+"Look for a fat spike packed with star-shaped flowers, on a short stem. It has a very strong, sweet smell."
+],
+"hyacinth.intro": [
+"hyacinth.intro-c286937e.mp3",
+"Hyacinth."
+],
+"hyacinth.fact": [
+"hyacinth.fact-871fa89d.mp3",
+"One hyacinth can make a whole room smell like spring."
+],
+"hyacinth.vs.snapdragon": [
+"hyacinth.vs.snapdragon-94adfcc3.mp3",
+"A hyacinth is short and fat, with star-shaped flowers. A snapdragon is taller, with puffy dragon mouths."
+],
+"hyacinth.vs.delphinium": [
+"hyacinth.vs.delphinium-20e49842.mp3",
+"A hyacinth is short and blooms in early spring. A delphinium is tall and thin."
+],
+"lily.find0": [
+"lily.find0-1660e4fa.mp3",
+"Find the lily."
+],
+"lily.name0": [
+"lily.name0-0634024a.mp3",
+"Lily."
+],
+"lily.find1": [
+"lily.find1-31fa588a.mp3",
+"Find the true lily."
+],
+"lily.name1": [
+"lily.name1-68ea62d4.mp3",
+"True lily."
+],
+"lily.is": [
+"lily.is-ead6af66.mp3",
+"That's a lily."
+],
+"lily.meet": [
+"lily.meet-a542933e.mp3",
+"Meet the lily!"
+],
+"lily.spot": [
+"lily.spot-5c6a8ca9.mp3",
+"Look for a big star or trumpet with six petals. The leaves go all the way up the tall stem."
+],
+"lily.intro": [
+"lily.intro-8efbda69.mp3",
+"Lily. Some people call it true lily."
+],
+"lily.fact": [
+"lily.fact-c0cdd51a.mp3",
+"Lilies are very dangerous for cats, so keep them apart!"
+],
+"lily.vs.daylily": [
+"lily.vs.daylily-313676f1.mp3",
+"A lily has leaves all the way up its stem. A daylily has a bare stem, and grassy leaves at the bottom."
+],
+"lily.vs.calla-lily": [
+"lily.vs.calla-lily-26a37c73.mp3",
+"A lily has six petals. A calla lily has just one, wrapped around like an ice cream cone."
+],
+"poinsettia.find0": [
+"poinsettia.find0-89c6ac6a.mp3",
+"Find the poinsettia."
+],
+"poinsettia.name0": [
+"poinsettia.name0-660df552.mp3",
+"Poinsettia."
+],
+"poinsettia.find1": [
+"poinsettia.find1-2687e4ad.mp3",
+"Find the Christmas flower."
+],
+"poinsettia.name1": [
+"poinsettia.name1-c00c1c75.mp3",
+"Christmas flower."
+],
+"poinsettia.is": [
+"poinsettia.is-be7a527d.mp3",
+"That's a poinsettia."
+],
+"poinsettia.meet": [
+"poinsettia.meet-0f97c79e.mp3",
+"Meet the poinsettia!"
+],
+"poinsettia.spot": [
+"poinsettia.spot-fe13e9e2.mp3",
+"Look for big red, pink, or white leaves that look like petals. The real flowers are the tiny yellow dots in the middle."
+],
+"poinsettia.intro": [
+"poinsettia.intro-069b69e4.mp3",
+"Poinsettia. Some people call it Christmas flower."
+],
+"poinsettia.fact": [
+"poinsettia.fact-19cba635.mp3",
+"The red parts are not petals. They are leaves that turned red!"
+],
+"dogwood.find0": [
+"dogwood.find0-3bafd307.mp3",
+"Find the dogwood."
+],
+"dogwood.name0": [
+"dogwood.name0-47539e02.mp3",
+"Dogwood."
+],
+"dogwood.find1": [
+"dogwood.find1-3bca9354.mp3",
+"Find the flowering dogwood."
+],
+"dogwood.name1": [
+"dogwood.name1-ce3509e6.mp3",
+"Flowering dogwood."
+],
+"dogwood.is": [
+"dogwood.is-59f37b81.mp3",
+"That's a dogwood."
+],
+"dogwood.meet": [
+"dogwood.meet-2ba7de9e.mp3",
+"Meet the dogwood!"
+],
+"dogwood.spot": [
+"dogwood.spot-805251e9.mp3",
+"Look for a small tree covered in white or pink flowers. Each has four petals, with a little notch at each tip."
+],
+"dogwood.intro": [
+"dogwood.intro-6b16c300.mp3",
+"Dogwood. Some people call it flowering dogwood."
+],
+"dogwood.fact": [
+"dogwood.fact-bae07f1c.mp3",
+"Dogwoods grow wild in Southern woods. Birds eat their red berries in the fall."
+],
+"dogwood.vs.magnolia": [
+"dogwood.vs.magnolia-c2dc2693.mp3",
+"A dogwood flower is small, with four notched petals. A magnolia flower is as wide as a plate."
+],
+"butterfly-weed.find0": [
+"butterfly-weed.find0-538aa7f5.mp3",
+"Find the butterfly weed."
+],
+"butterfly-weed.name0": [
+"butterfly-weed.name0-13ba161a.mp3",
+"Butterfly weed."
+],
+"butterfly-weed.find1": [
+"butterfly-weed.find1-cdefc349.mp3",
+"Find the orange milkweed."
+],
+"butterfly-weed.name1": [
+"butterfly-weed.name1-629220fc.mp3",
+"Orange milkweed."
+],
+"butterfly-weed.is": [
+"butterfly-weed.is-bb516680.mp3",
+"That's butterfly weed."
+],
+"butterfly-weed.meet": [
+"butterfly-weed.meet-a2279bcb.mp3",
+"Meet the butterfly weed!"
+],
+"butterfly-weed.spot": [
+"butterfly-weed.spot-083b2c5a.mp3",
+"Look for flat bunches of tiny bright orange flowers. The leaves are narrow and hairy."
+],
+"butterfly-weed.intro": [
+"butterfly-weed.intro-648619c2.mp3",
+"Butterfly weed. Some people call it orange milkweed."
+],
+"butterfly-weed.fact": [
+"butterfly-weed.fact-b0fc9096.mp3",
+"It is a kind of milkweed. Monarch caterpillars can eat the leaves."
+],
+"butterfly-weed.vs.lantana": [
+"butterfly-weed.vs.lantana-a9650dda.mp3",
+"Butterfly weed bunches are all orange, with narrow leaves. Lantana bunches often mix colors, and the leaves are wide and rough."
+],
+"bee-balm.find0": [
+"bee-balm.find0-3099ddf7.mp3",
+"Find the bee balm."
+],
+"bee-balm.name0": [
+"bee-balm.name0-0a25bed7.mp3",
+"Bee balm."
+],
+"bee-balm.find1": [
+"bee-balm.find1-f3fff51e.mp3",
+"Find the bergamot."
+],
+"bee-balm.name1": [
+"bee-balm.name1-67ee8586.mp3",
+"Bergamot."
+],
+"bee-balm.is": [
+"bee-balm.is-bdc88a44.mp3",
+"That's bee balm."
+],
+"bee-balm.meet": [
+"bee-balm.meet-420105a1.mp3",
+"Meet the bee balm!"
+],
+"bee-balm.spot": [
+"bee-balm.spot-4c114398.mp3",
+"Look for a shaggy, spiky flower, like fireworks or messy hair, in red, pink, or purple."
+],
+"bee-balm.intro": [
+"bee-balm.intro-bb98cf3d.mp3",
+"Bee balm. Some people call it bergamot."
+],
+"bee-balm.fact": [
+"bee-balm.fact-2b26f7f1.mp3",
+"Bees, butterflies, and hummingbirds all come to visit it."
+],
+"bee-balm.vs.coneflower": [
+"bee-balm.vs.coneflower-7d899095.mp3",
+"Bee balm looks like shaggy fireworks. A coneflower has a spiky cone with petals that droop."
+],
+"phlox.find0": [
+"phlox.find0-afebc252.mp3",
+"Find the phlox."
+],
+"phlox.name0": [
+"phlox.name0-6feaaea3.mp3",
+"Phlox."
+],
+"phlox.is": [
+"phlox.is-f157d711.mp3",
+"That's phlox."
+],
+"phlox.meet": [
+"phlox.meet-65cc1e2e.mp3",
+"Meet the phlox!"
+],
+"phlox.spot": [
+"phlox.spot-cce61151.mp3",
+"Look for lots of small flat flowers, each with five petals and a tiny eye. Some kinds make a carpet, and some grow tall."
+],
+"phlox.intro": [
+"phlox.intro-6feaaea3.mp3",
+"Phlox."
+],
+"phlox.fact": [
+"phlox.fact-69a01dd0.mp3",
+"Creeping phlox can cover a whole hill in pink or purple."
+],
+"phlox.vs.dianthus": [
+"phlox.vs.dianthus-50e8f9a9.mp3",
+"Dianthus petals have zigzag edges. Phlox petals are smooth or have one little notch."
+],
+"phlox.vs.vinca": [
+"phlox.vs.vinca-6cc94c71.mp3",
+"Phlox flowers are small and crowd together. Vinca flowers are bigger, on plants with shiny leaves."
+],
+"calla-lily.find0": [
+"calla-lily.find0-3979fa55.mp3",
+"Find the calla lily."
+],
+"calla-lily.name0": [
+"calla-lily.name0-679e1c3a.mp3",
+"Calla lily."
+],
+"calla-lily.find1": [
+"calla-lily.find1-55533ed3.mp3",
+"Find the calla."
+],
+"calla-lily.name1": [
+"calla-lily.name1-5f56ae39.mp3",
+"Calla."
+],
+"calla-lily.is": [
+"calla-lily.is-822eb203.mp3",
+"That's a calla lily."
+],
+"calla-lily.meet": [
+"calla-lily.meet-a55c7ed9.mp3",
+"Meet the calla lily!"
+],
+"calla-lily.spot": [
+"calla-lily.spot-f884de77.mp3",
+"Look for one smooth petal, wrapped around like an ice cream cone, with a yellow finger in the middle."
+],
+"calla-lily.intro": [
+"calla-lily.intro-cde008ad.mp3",
+"Calla lily. Some people call it calla."
+],
+"calla-lily.fact": [
+"calla-lily.fact-5c977bb4.mp3",
+"The petal is really a special leaf. The tiny flowers are on the yellow finger."
+],
+"calla-lily.vs.lily": [
+"calla-lily.vs.lily-b3949144.mp3",
+"A calla lily has just one petal, wrapped like an ice cream cone. A lily has six petals."
+],
+"calla-lily.vs.tulip": [
+"calla-lily.vs.tulip-b60cdbdc.mp3",
+"A tulip has six petals in a cup. A calla lily has just one, wrapped around."
+],
+"delphinium.find0": [
+"delphinium.find0-97c244b0.mp3",
+"Find the delphinium."
+],
+"delphinium.name0": [
+"delphinium.name0-580780a3.mp3",
+"Delphinium."
+],
+"delphinium.find1": [
+"delphinium.find1-92148f63.mp3",
+"Find the larkspur."
+],
+"delphinium.name1": [
+"delphinium.name1-814caec3.mp3",
+"Larkspur."
+],
+"delphinium.is": [
+"delphinium.is-aeae7780.mp3",
+"That's a delphinium."
+],
+"delphinium.meet": [
+"delphinium.meet-6f608bdd.mp3",
+"Meet the delphinium!"
+],
+"delphinium.spot": [
+"delphinium.spot-767f5e31.mp3",
+"Look for a tall tower of open flowers, often bright blue. Each flower has a small eye in the middle, called a bee."
+],
+"delphinium.intro": [
+"delphinium.intro-b234feaf.mp3",
+"Delphinium. Some people call it larkspur."
+],
+"delphinium.fact": [
+"delphinium.fact-6f329eba.mp3",
+"Its name comes from the Greek word for dolphin, because the buds look like little dolphins."
+],
+"delphinium.vs.snapdragon": [
+"delphinium.vs.snapdragon-199eca1e.mp3",
+"Delphinium flowers are open, with a little eye. Snapdragon flowers are puffy, like dragon mouths."
+],
+"delphinium.vs.salvia": [
+"delphinium.vs.salvia-ac283050.mp3",
+"Delphinium flowers are open and flat, with a little eye. Salvia flowers are skinny tubes."
+],
+"delphinium.vs.hyacinth": [
+"delphinium.vs.hyacinth-dc245024.mp3",
+"A delphinium is tall and thin. A hyacinth is short and blooms in early spring."
+],
+"mandevilla.find0": [
+"mandevilla.find0-fd33986c.mp3",
+"Find the mandevilla."
+],
+"mandevilla.name0": [
+"mandevilla.name0-36414375.mp3",
+"Mandevilla."
+],
+"mandevilla.find1": [
+"mandevilla.find1-69e2428a.mp3",
+"Find the dipladenia."
+],
+"mandevilla.name1": [
+"mandevilla.name1-b736e4d4.mp3",
+"Dipladenia."
+],
+"mandevilla.is": [
+"mandevilla.is-a5768af1.mp3",
+"That's a mandevilla."
+],
+"mandevilla.meet": [
+"mandevilla.meet-37d0a14b.mp3",
+"Meet the mandevilla!"
+],
+"mandevilla.spot": [
+"mandevilla.spot-f3a8ee30.mp3",
+"Look for a climbing vine with big trumpet flowers, in red, pink, or white. The leaves are shiny."
+],
+"mandevilla.intro": [
+"mandevilla.intro-cd8fbffc.mp3",
+"Mandevilla. Some people call it dipladenia."
+],
+"mandevilla.fact": [
+"mandevilla.fact-28cc3dea.mp3",
+"It comes from the warm forests of South America, so it loves our hot summers."
+],
+"mandevilla.vs.petunia": [
+"mandevilla.vs.petunia-03438bb2.mp3",
+"A mandevilla is a vine with thick, shiny leaves. Petunia leaves are soft, fuzzy, and a little sticky."
+],
+"mandevilla.vs.hibiscus": [
+"mandevilla.vs.hibiscus-4422fc90.mp3",
+"A hibiscus has a long pole in the middle. A mandevilla has no pole."
+],
+"mandevilla.vs.morning-glory": [
+"mandevilla.vs.morning-glory-f000cab2.mp3",
+"Mandevilla leaves are shiny ovals. Morning glory leaves are often shaped like hearts."
+],
+"moss-rose.find0": [
+"moss-rose.find0-3af6b27c.mp3",
+"Find the moss rose."
+],
+"moss-rose.name0": [
+"moss-rose.name0-4887c30d.mp3",
+"Moss rose."
+],
+"moss-rose.find1": [
+"moss-rose.find1-fe6e72ec.mp3",
+"Find the portulaca."
+],
+"moss-rose.name1": [
+"moss-rose.name1-2fc45c1b.mp3",
+"Portulaca."
+],
+"moss-rose.find2": [
+"moss-rose.find2-39a69416.mp3",
+"Find the purslane."
+],
+"moss-rose.name2": [
+"moss-rose.name2-19481d7a.mp3",
+"Purslane."
+],
+"moss-rose.is": [
+"moss-rose.is-fd9b1980.mp3",
+"That's a moss rose."
+],
+"moss-rose.meet": [
+"moss-rose.meet-a2820a6d.mp3",
+"Meet the moss rose!"
+],
+"moss-rose.spot": [
+"moss-rose.spot-0265db1f.mp3",
+"Look for bright little cups close to the ground. The leaves are plump and juicy."
+],
+"moss-rose.intro": [
+"moss-rose.intro-04f1b55a.mp3",
+"Moss rose. Some people call it portulaca or purslane."
+],
+"moss-rose.fact": [
+"moss-rose.fact-5d01b48e.mp3",
+"The flowers open in the sun and close up on cloudy days and at night."
+],
+"moss-rose.vs.rose": [
+"moss-rose.vs.rose-22efc13d.mp3",
+"A moss rose is tiny, with plump, juicy leaves. A rose grows on a bush with thorns."
+],
+"cosmos.find0": [
+"cosmos.find0-48a61702.mp3",
+"Find the cosmos."
+],
+"cosmos.name0": [
+"cosmos.name0-d840b319.mp3",
+"Cosmos."
+],
+"cosmos.is": [
+"cosmos.is-4a39448d.mp3",
+"That's a cosmos."
+],
+"cosmos.meet": [
+"cosmos.meet-ad3027ee.mp3",
+"Meet the cosmos!"
+],
+"cosmos.spot": [
+"cosmos.spot-dc4406c1.mp3",
+"Look for about eight wide petals around a small yellow middle, on tall, thin stems. The leaves are thin and lacy."
+],
+"cosmos.intro": [
+"cosmos.intro-d840b319.mp3",
+"Cosmos."
+],
+"cosmos.fact": [
+"cosmos.fact-c8c4712f.mp3",
+"Cosmos are so easy to grow that you can just scatter the seeds."
+],
+"cosmos.vs.daisy": [
+"cosmos.vs.daisy-08d12771.mp3",
+"Cosmos have about eight wide petals. A daisy has lots of skinny white petals."
+],
+"cosmos.vs.coreopsis": [
+"cosmos.vs.coreopsis-20f05c48.mp3",
+"Cosmos petals are smooth and wide. Coreopsis flowers are yellow, with jagged tips on the petals."
+],
+"morning-glory.find0": [
+"morning-glory.find0-4a80b01c.mp3",
+"Find the morning glory."
+],
+"morning-glory.name0": [
+"morning-glory.name0-e2a7605d.mp3",
+"Morning glory."
+],
+"morning-glory.is": [
+"morning-glory.is-8e7c2214.mp3",
+"That's a morning glory."
+],
+"morning-glory.meet": [
+"morning-glory.meet-6dbf696d.mp3",
+"Meet the morning glory!"
+],
+"morning-glory.spot": [
+"morning-glory.spot-bf72388c.mp3",
+"Look for a round trumpet on a twisting vine. The leaves are often shaped like hearts."
+],
+"morning-glory.intro": [
+"morning-glory.intro-e2a7605d.mp3",
+"Morning glory."
+],
+"morning-glory.fact": [
+"morning-glory.fact-84abb7ce.mp3",
+"The flowers open in the morning and close by the afternoon."
+],
+"morning-glory.vs.petunia": [
+"morning-glory.vs.petunia-4e032d35.mp3",
+"A morning glory grows on a twisting vine. A petunia grows in a bushy clump, with fuzzy leaves."
+],
+"morning-glory.vs.mandevilla": [
+"morning-glory.vs.mandevilla-d8bd2dc2.mp3",
+"Morning glory leaves are often shaped like hearts. Mandevilla leaves are shiny ovals."
+],
+"honeysuckle.find0": [
+"honeysuckle.find0-a13812d4.mp3",
+"Find the honeysuckle."
+],
+"honeysuckle.name0": [
+"honeysuckle.name0-af79abdc.mp3",
+"Honeysuckle."
+],
+"honeysuckle.is": [
+"honeysuckle.is-d1f01696.mp3",
+"That's honeysuckle."
+],
+"honeysuckle.meet": [
+"honeysuckle.meet-a4861558.mp3",
+"Meet the honeysuckle!"
+],
+"honeysuckle.spot": [
+"honeysuckle.spot-beeaa13e.mp3",
+"Look for skinny tube flowers on a vine. Many start white and turn yellow, and some kinds are red. They smell sweet."
+],
+"honeysuckle.intro": [
+"honeysuckle.intro-af79abdc.mp3",
+"Honeysuckle."
+],
+"honeysuckle.fact": [
+"honeysuckle.fact-d00dcd34.mp3",
+"There is a tiny drop of sweet nectar at the bottom of each flower. Hummingbirds sip it."
+],
+"coreopsis.find0": [
+"coreopsis.find0-fba8124f.mp3",
+"Find the coreopsis."
+],
+"coreopsis.name0": [
+"coreopsis.name0-360bccca.mp3",
+"Coreopsis."
+],
+"coreopsis.find1": [
+"coreopsis.find1-42ee5676.mp3",
+"Find the tickseed."
+],
+"coreopsis.name1": [
+"coreopsis.name1-19d5712c.mp3",
+"Tickseed."
+],
+"coreopsis.is": [
+"coreopsis.is-5c1a68ba.mp3",
+"That's coreopsis."
+],
+"coreopsis.meet": [
+"coreopsis.meet-dccb61d3.mp3",
+"Meet the coreopsis!"
+],
+"coreopsis.spot": [
+"coreopsis.spot-172749ff.mp3",
+"Look for yellow petals with jagged tips, like little teeth. Some kinds have a dark red ring in the middle."
+],
+"coreopsis.intro": [
+"coreopsis.intro-456b7029.mp3",
+"Coreopsis. Some people call it tickseed."
+],
+"coreopsis.fact": [
+"coreopsis.fact-804bce27.mp3",
+"It is the state wildflower of Florida and Mississippi."
+],
+"coreopsis.vs.black-eyed-susan": [
+"coreopsis.vs.black-eyed-susan-eddd4c9a.mp3",
+"Coreopsis petals have jagged tips. A black-eyed Susan has plain petals and a dark bump in the middle."
+],
+"coreopsis.vs.cosmos": [
+"coreopsis.vs.cosmos-60d38a59.mp3",
+"Coreopsis flowers are yellow, with jagged tips on the petals. Cosmos petals are smooth and wide."
+],
+"million-bells.find0": [
+"million-bells.find0-8df3d49e.mp3",
+"Find the million bells."
+],
+"million-bells.name0": [
+"million-bells.name0-e870713a.mp3",
+"Million bells."
+],
+"million-bells.find1": [
+"million-bells.find1-924eb65b.mp3",
+"Find the calibrachoa."
+],
+"million-bells.name1": [
+"million-bells.name1-d44a730e.mp3",
+"Calibrachoa."
+],
+"million-bells.is": [
+"million-bells.is-704a6934.mp3",
+"That's million bells."
+],
+"million-bells.meet": [
+"million-bells.meet-47e8ddf1.mp3",
+"Meet the million bells!"
+],
+"million-bells.spot": [
+"million-bells.spot-fc34baec.mp3",
+"Look for lots of tiny trumpets spilling over the side of a pot. Each one is about as big as a quarter."
+],
+"million-bells.intro": [
+"million-bells.intro-06704e7f.mp3",
+"Million bells. Some people call it calibrachoa."
+],
+"million-bells.fact": [
+"million-bells.fact-2a53feba.mp3",
+"One plant can have hundreds of flowers at once."
+],
+"million-bells.vs.petunia": [
+"million-bells.vs.petunia-96fa8a97.mp3",
+"Million bells look like baby petunias. They are tiny. Petunias are bigger, with sticky leaves."
+],
+"cineraria.find0": [
+"cineraria.find0-aeaa99a9.mp3",
+"Find the cineraria."
+],
+"cineraria.name0": [
+"cineraria.name0-d0afe283.mp3",
+"Cineraria."
+],
+"cineraria.find1": [
+"cineraria.find1-da23b2a6.mp3",
+"Find the florist's daisy."
+],
+"cineraria.name1": [
+"cineraria.name1-f90c81bf.mp3",
+"Florist's daisy."
+],
+"cineraria.is": [
+"cineraria.is-29f46215.mp3",
+"That's a cineraria."
+],
+"cineraria.meet": [
+"cineraria.meet-8fd31c25.mp3",
+"Meet the cineraria!"
+],
+"cineraria.spot": [
+"cineraria.spot-06c500f6.mp3",
+"Look for a mound of daisies in bright blue, purple, or pink. Many have a white ring around a dark middle."
+],
+"cineraria.intro": [
+"cineraria.intro-d8fd19d8.mp3",
+"Cineraria. Some people call it florist's daisy."
+],
+"cineraria.fact": [
+"cineraria.fact-a3025d28.mp3",
+"It is one of the few daisy flowers that can be truly blue."
+],
+"cineraria.vs.daisy": [
+"cineraria.vs.daisy-59fef229.mp3",
+"Cineraria flowers are blue, purple, or pink with a dark middle. A daisy is white with a yellow button."
 ]
 }
