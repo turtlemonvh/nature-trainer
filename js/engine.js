@@ -1,0 +1,104 @@
+// Learning rules. Pure functions: no DOM, no clock of their own (now is passed in), random is injectable.
+export const DAY = 864e5;
+export const BLOOM_BOX = 4, BLOOM_PHOTOS = 3, MAX_GROWING = 6;
+const WAIT = [0, 0, 0, 0, 1, 3, 7, 21]; // days until review, by box
+
+export const fact = (p, id) => p.facts[id] || { box: 0, n: 0, c: 0, met: false, bloomed: 0, kept: false, due: 0, last: 0, photos: [] };
+export const dayKey = t => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+export const shuffle = (a, rnd = Math.random) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pick = (a, rnd) => a[Math.floor(rnd() * a.length)];
+
+// 0 seed, 1 sprout, 2 bud, 3 bloom. A bloom is never taken away.
+export const stage = f => f.bloomed ? 3 : f.box >= 2 ? 2 : f.met || f.n ? 1 : 0;
+export const thirsty = (f, now) => !!f.bloomed && f.due <= now;
+export const blooms = p => Object.values(p.facts).filter(f => f.bloomed).length;
+
+export function meet(p, id) { p.facts[id] = { ...fact(p, id), met: true }; }
+
+// Record a first try. chosen is the id the child picked. Returns what changed, for celebrating.
+export function answer(p, id, chosen, photo, now) {
+  const f = p.facts[id] = { ...fact(p, id) }, ok = chosen === id, before = stage(f), day = dayKey(now);
+  f.photos = [...f.photos]; f.met = true; f.n++;
+  const d = p.days[day] = { n: 0, c: 0, ...p.days[day] };
+  d.n++;
+  const out = { ok, bloomed: false, butterfly: false };
+  if (ok) {
+    f.c++; d.c++;
+    if (photo && !f.photos.includes(photo)) f.photos.push(photo);
+    // Remembering counts more once time has passed: past the bloom box, only a due review moves it on.
+    if (f.bloomed ? f.due <= now : true) {
+      if (f.bloomed && !f.kept && dayKey(f.bloomed) !== day) { f.kept = true; out.butterfly = true; }
+      f.box = f.bloomed ? Math.min(Math.max(f.box, BLOOM_BOX) + 1, WAIT.length - 1) : Math.min(f.box + 1, BLOOM_BOX);
+      if (!f.bloomed && f.box >= BLOOM_BOX && f.photos.length >= BLOOM_PHOTOS) { f.bloomed = now; out.bloomed = true; }
+      f.due = now + WAIT[f.box] * DAY;
+    }
+    // Getting it right slowly clears old mix-ups.
+    const m = p.mix[id]; if (m) for (const k in m) { m[k] = m[k] - .25; if (m[k] <= 0) delete m[k]; }
+  } else {
+    f.box = Math.max(f.bloomed ? 2 : 0, f.box - 1); f.due = now;
+    if (chosen) (p.mix[id] = p.mix[id] || {})[chosen] = (p.mix[id][chosen] || 0) + 1;
+  }
+  f.last = now;
+  out.grew = stage(f) > before;
+  return out;
+}
+
+export const lookalikes = (pack, id) => pack.items.filter(x => x.id !== id && (x.twins[id] || pack.byId[id].twins[x.id])).map(x => x.id);
+
+// Mix-ups in either direction, worst first: [{a, b, w}]
+export function mixups(p) {
+  const w = {};
+  for (const a in p.mix) for (const b in p.mix[a]) { const k = [a, b].sort().join('|'); w[k] = (w[k] || 0) + p.mix[a][b]; }
+  return Object.entries(w).map(([k, v]) => { const [a, b] = k.split('|'); return { a, b, w: v }; }).sort((x, y) => y.w - x.w);
+}
+
+// Which flowers to practise this round.
+export function chooseRound(p, pack, now, size = 10, rnd = Math.random) {
+  const ids = pack.items.map(x => x.id), F = id => fact(p, id);
+  const due = shuffle(ids.filter(id => thirsty(F(id), now)), rnd).sort((a, b) => F(a).due - F(b).due);
+  const mixed = mixups(p).slice(0, 2).flatMap(m => [m.a, m.b]).filter(id => pack.byId[id] && F(id).met);
+  const growing = shuffle(ids.filter(id => F(id).met && !F(id).bloomed), rnd);
+  const room = Math.max(0, MAX_GROWING - growing.length);
+  const fresh = ids.filter(id => !F(id).met).slice(0, Math.min(3, room));
+  const set = [...new Set([...mixed.slice(0, 4), ...due.slice(0, 3), ...fresh, ...growing])].slice(0, 7);
+  if (set.length < 4) set.push(...shuffle(ids.filter(id => F(id).bloomed && !set.includes(id)), rnd).slice(0, 4 - set.length));
+  // Flowers still growing are asked again before well-known ones; the same flower never comes twice in a row.
+  const count = Object.fromEntries(set.map(id => [id, 0])), out = [];
+  while (out.length < size) {
+    const c = shuffle(set.filter(id => set.length === 1 || id !== out[out.length - 1]), rnd)
+      .sort((a, b) => (count[a] + (F(a).bloomed ? .5 : 0)) - (count[b] + (F(b).bloomed ? .5 : 0)));
+    out.push(c[0]); count[c[0]]++;
+  }
+  return { queue: out, fresh };
+}
+
+// Wrong choices: easy to tell apart at first, then lookalikes and this child's own mix-ups.
+export function choices(p, pack, id, rnd = Math.random) {
+  const box = fact(p, id).box, n = box === 0 ? 3 : 4, looks = lookalikes(pack, id), mix = p.mix[id] || {};
+  const pool = pack.items.map(x => x.id).filter(x => x !== id);
+  const weight = x => (looks.includes(x) ? [.05, .6, 3, 6][Math.min(box, 3)] : 1) + (box ? 12 * (mix[x] || 0) : 0) + (fact(p, x).met ? .8 : 0);
+  const scored = pool.map(x => [Math.pow(rnd(), 1 / weight(x)), x]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
+  return shuffle([id, ...scored.slice(0, n - 1)], rnd);
+}
+
+// Prefer photos this child has not yet got right, so she learns the flower and not the picture.
+export function choosePhoto(p, id, photos, avoid = [], rnd = Math.random) {
+  const f = fact(p, id), free = photos.filter(x => !avoid.includes(x)), all = free.length ? free : photos;
+  if (!f.box) return pick(all.slice(0, 4), rnd);
+  const unseen = all.filter(x => !f.photos.includes(x));
+  return pick(unseen.length && rnd() < .8 ? unseen : all, rnd);
+}
+
+// The pair to sort in Tricky Twins: this child's worst mix-up, or a lookalike pair she has met.
+export function choosePair(p, pack, rnd = Math.random) {
+  const tips = pack.items.flatMap(x => Object.keys(x.twins).map(t => [x.id, t]));
+  const mine = mixups(p).filter(m => m.w >= 1 && pack.byId[m.a] && pack.byId[m.b]);
+  if (mine.length && rnd() < .75) { const m = mine[Math.floor(rnd() * Math.min(3, mine.length))]; return [m.a, m.b]; }
+  const met = tips.filter(([a, b]) => fact(p, a).met && fact(p, b).met);
+  return pick(met.length ? met : tips.slice(0, 6), rnd);
+}
+
+export function pace(p, now) {
+  const have = blooms(p), left = Math.max(0, p.goal.n - have), days = Math.ceil((new Date(p.goal.by + 'T23:59:59') - now) / DAY);
+  return { have, left, days, perWeek: left && days > 0 ? Math.max(1, Math.ceil(left / Math.max(1, days / 7))) : left };
+}

@@ -1,0 +1,332 @@
+import * as E from './engine.js';
+import * as A from './audio.js';
+import { load, save, newProfile, readBackup } from './store.js';
+import { head, plant, butterfly } from './cartoon.js';
+
+const VERSION = '0.1.0', BASE = 'packs/flowers/';
+const app = document.getElementById('app'), live = document.getElementById('live');
+let db = load(), me = null, pack, photos, back = null;
+const now = () => Date.now();
+const persist = () => { if (!save(db)) live.textContent = 'Progress could not be saved on this device.'; };
+
+// ---- small helpers
+function h(tag, a, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(a || {})) {
+    if (v == null || v === false) continue;
+    if (k === 'html') e.innerHTML = v; else if (k.startsWith('on')) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v === true ? '' : v);
+  }
+  e.append(...kids.flat(9).filter(x => x != null && x !== false)); return e;
+}
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const item = id => pack.byId[id];
+const the = id => (id === 'impatiens' ? '' : /^[aeiou]/.test(item(id).name) ? 'an ' : 'a ') + item(id).name;
+const F = id => E.fact(me, id);
+const src = p => BASE + p.file;
+const files = id => photos[id].map(p => p.file);
+const img = (file, alt = '', cls) => h('img', { src: BASE + file, alt, class: cls, draggable: 'false', decoding: 'async' });
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rand = a => a[Math.floor(Math.random() * a.length)];
+const praise = () => 'ui.yes' + (1 + Math.floor(Math.random() * 6));
+const ICON = {
+  back: '<path d="M15 4L7 12l8 8"/>', speak: '<path d="M4 9v6h4l5 4V5L8 9Z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12"/>',
+  gear: '<circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M18.4 5.6l-2.2 2.2M7.8 16.2l-2.2 2.2"/>',
+  tick: '<path d="M5 13l4.5 4.5L19 7"/>', look: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>', book: '<path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1ZM12 6v14"/>',
+  tag: '<path d="M4 4h8l8 8-8 8-8-8Z"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/>', pair: '<rect x="3" y="5" width="8" height="12" rx="2"/><rect x="13" y="7" width="8" height="12" rx="2"/>',
+  twins: '<circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/>',
+};
+const icon = n => h('span', { class: 'ico', html: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>` });
+const speaker = (keys, label = 'Hear it', cls = '') => h('button', { class: 'speak ' + cls, 'aria-label': label, onclick: e => { e.stopPropagation(); A.unlock(); A.say(typeof keys === 'function' ? keys() : keys, true); } }, icon('speak'));
+
+let screenId = 0;
+function show(cls, bar, ...body) {
+  screenId++; A.stop(); if (!/quiz|results|twins/.test(cls)) document.getElementById('party').replaceChildren();
+  const s = h('section', { class: 'screen ' + cls }, bar, ...body);
+  app.replaceChildren(s); s.scrollTop = 0; window.scrollTo(0, 0);
+  const t = s.querySelector('h1,h2'); if (t) { t.tabIndex = -1; t.focus({ preventScroll: true }); }
+  return screenId;
+}
+const topbar = (title, onBack, right) => h('header', { class: 'bar' }, onBack ? h('button', { class: 'round', 'aria-label': 'Back', onclick: onBack }, icon('back')) : h('span', { class: 'round none' }), h('h1', null, title), right || h('span', { class: 'round none' }));
+
+// Android back button and swipe-back return to the screen before.
+history.replaceState({ app: 1 }, ''); history.pushState({ app: 2 }, '');
+addEventListener('popstate', () => { if (back) { history.pushState({ app: 2 }, ''); back(); } else history.back(); });
+
+function petals(n = 28) {
+  if (calm()) return;
+  const box = document.getElementById('party'), cols = ['#e8489a', '#ffc928', '#f58a1b', '#9a82dc', '#e23b4e', '#fff'];
+  for (let i = 0; i < n; i++) {
+    const p = h('i', { style: `left:${Math.random() * 100}%;background:${rand(cols)};animation-delay:${Math.random() * .5}s;animation-duration:${1.6 + Math.random() * 1.4}s;--x:${Math.random() * 120 - 60}px;--r:${Math.random() * 720}deg` });
+    box.append(p); setTimeout(() => p.remove(), 3800);
+  }
+}
+
+// ---- who's playing
+const BADGES = ['sunflower', 'rose', 'daisy', 'pansy', 'tulip', 'zinnia', 'iris', 'daffodil', 'hibiscus', 'hydrangea'];
+function people() {
+  me = null; back = null; document.body.classList.remove('quiet');
+  show('people', null,
+    h('div', { class: 'brand' }, h('h1', null, 'Nature Trainer'), h('p', null, 'Learn real flowers. Grow a garden.')),
+    db.profiles.length ? h('h2', null, "Who's playing?") : h('h2', null, 'Who will grow the first garden?'),
+    h('div', { class: 'gardeners' }, db.profiles.map(p => h('button', { class: 'gardener', onclick: () => enter(p) }, h('span', { html: head(p.badge) }), h('b', null, p.name), h('small', null, E.blooms(p) + ' in bloom'))),
+      h('button', { class: 'gardener add', onclick: addPerson }, h('span', { class: 'plus' }, '+'), h('b', null, 'New gardener'))),
+    h('p', { class: 'foot' }, 'Progress stays on this device. ', h('a', { href: 'credits.html' }, 'Photo and voice credits')));
+}
+function addPerson() {
+  back = people; let badge = BADGES[db.profiles.length % BADGES.length], reads = true;
+  const name = h('input', { type: 'text', maxlength: 16, id: 'nm', autocomplete: 'off', placeholder: 'Name' });
+  const go = h('button', { class: 'btn big', type: 'submit' }, 'Plant my garden');
+  const pickOne = (box, b) => [...box.children].forEach(x => x.setAttribute('aria-pressed', x === b));
+  const bad = h('div', { class: 'badges' }, BADGES.map(b => h('button', { type: 'button', 'aria-label': cap(item(b).name), 'aria-pressed': String(b === badge), html: head(b), onclick: e => { badge = b; pickOne(bad, e.currentTarget); } })));
+  const rd = h('div', { class: 'seg' }, h('button', { type: 'button', 'aria-pressed': 'true', onclick: e => { reads = true; pickOne(rd, e.currentTarget); } }, 'Reads on their own'), h('button', { type: 'button', 'aria-pressed': 'false', onclick: e => { reads = false; pickOne(rd, e.currentTarget); } }, 'Not reading yet'));
+  show('form', topbar('New gardener', people), h('form', { class: 'card', onsubmit: e => { e.preventDefault(); const n = name.value.trim(); if (!n) { name.focus(); return; } const p = newProfile(n, badge, reads); db.profiles.push(p); persist(); enter(p); } },
+    h('label', { for: 'nm' }, 'Name'), name, h('span', { class: 'lab' }, 'Pick a flower badge'), bad, h('span', { class: 'lab' }, 'Reading'), rd, go));
+}
+const useVoice = () => Object.assign(A.on, { voice: me.voice, sounds: me.sounds, device: me.device, name: me.voiceName });
+function enter(p) { me = p; A.unlock(); useVoice(); A.fx('tap'); garden(true); }
+
+// ---- garden (home)
+function garden(hello) {
+  back = people; const t = now(), pc = E.pace(me, t), n = pack.items.length;
+  const review = pack.items.filter(x => E.thirsty(F(x.id), t)).length;
+  const mode = (id, ic, title, sub, fn) => h('button', { class: 'mode ' + id, onclick: () => { A.fx('tap'); fn(); } }, icon(ic), h('span', null, h('b', null, title), h('small', null, sub)));
+  show('garden', h('header', { class: 'bar' }, h('button', { class: 'me', 'aria-label': 'Change gardener', onclick: people, html: head(me.badge) }), h('h1', null, me.name + "'s garden"), h('button', { class: 'round', 'aria-label': 'Grown-ups: settings and progress', onclick: grownups }, icon('gear'))),
+    h('div', { class: 'goal' }, h('div', { class: 'meter', role: 'img', 'aria-label': `${pc.have} of ${me.goal.n} flowers in bloom` }, h('i', { style: `width:${Math.min(100, pc.have / me.goal.n * 100)}%` }), h('b', null, `${pc.have} of ${me.goal.n} in bloom`)),
+      h('p', null, pc.left ? (pc.days > 0 ? `${pc.perWeek} a week gets you there by ${niceDate(me.goal.by)}` : 'Keep growing!') : 'Goal reached!')),
+    h('div', { class: 'play' }, h('button', { class: 'btn huge', onclick: () => { A.fx('tap'); quiz('find'); } }, 'Find It'), speaker('ui.home', 'Hear what to do', 'on')),
+    review ? h('p', { class: 'note' }, h('span', { class: 'drop' }), review === 1 ? '1 flower needs water. Play to help it!' : `${review} flowers need water. Play to help them!`) : null,
+    h('div', { class: 'modes' }, mode('m-name', 'tag', 'Name It', 'See it, name it', () => quiz('name')), mode('m-match', 'pair', 'Match Up', 'Find the pairs', match), mode('m-twins', 'twins', 'Tricky Twins', 'Tell them apart', twins), mode('m-book', 'book', 'Field Guide', 'Learn about each', guide)),
+    h('div', { class: 'bed' }, pack.items.map(x => { const f = F(x.id), s = E.stage(f); return h('button', { class: 'plot s' + s, 'aria-label': `${cap(x.name)}, ${['not planted yet', 'sprout', 'bud', 'in bloom'][s]}`, onclick: () => page(x.id, () => garden()) }, h('span', { html: plant(x.id, s) }), f.kept ? h('span', { class: 'fly', html: butterfly }) : null, E.thirsty(f, t) ? h('span', { class: 'drop' }) : null, h('small', null, s ? cap(x.aka[0] === 'mum' ? 'mum' : x.name) : '')); })),
+    h('p', { class: 'foot dark' }, `${n} flowers to grow. Four right answers make a bloom.`));
+  if (hello && !me.reads) A.say('ui.home');
+}
+const niceDate = s => new Date(s + 'T12:00').toLocaleDateString(undefined, { month: 'long', day: 'numeric' });
+
+// ---- Find It and Name It
+async function quiz(kind) {
+  back = () => garden();
+  const r = E.chooseRound(me, pack, now(), me.reads ? 10 : 8), queue = r.queue.map(id => ({ id })), used = {}, grew = [], fresh = new Set(r.fresh);
+  let i = 0, right = 0, streak = 0; const total = queue.length;
+  if (!me.reads && !r.fresh.length) A.say('ui.' + kind);
+  while (i < queue.length) {
+    const q = queue[i];
+    if (fresh.has(q.id)) { fresh.delete(q.id); if (!await meetCard(q.id)) return; }
+    const res = await ask(kind, q, i, queue.length); if (!res) return;
+    if (!q.again) {
+      if (res.ok) { right++; streak++; } else { streak = 0; queue.splice(Math.min(queue.length, i + 3), 0, { id: q.id, again: true }); }
+      if (res.grew || res.butterfly) grew.push(q.id);
+    }
+    i++;
+  }
+  results(kind, right, total, [...new Set(grew)]);
+
+  function meetCard(id) {
+    E.meet(me, id); persist(); const x = item(id);
+    return new Promise(done => {
+      back = () => { done(false); garden(); };
+      show('meet', topbar('New flower!', back), h('div', { class: 'card center' }, img(files(id)[0], x.name, 'hero'), h('h2', null, cap(x.name)), x.aka.length ? h('p', { class: 'aka' }, 'Also called ' + x.aka.join(' or ')) : null,
+        h('div', { class: 'thumbs' }, files(id).slice(1, 4).map(f => img(f)), h('span', { html: head(id) })), h('p', { class: 'tip' }, x.spot), h('div', { class: 'row' }, speaker([id + '.meet', id + '.spot'], 'Hear about it', 'on'), h('button', { class: 'btn big', onclick: () => { A.fx('tap'); done(true); } }, me.reads ? 'Got it' : icon('tick')))));
+      A.say([id + '.meet', id + '.spot']);
+    });
+  }
+
+  function ask(kind, q, idx, len) {
+    const id = q.id, x = item(id), f = F(id), opts = E.choices(me, pack, id), mine = E.choosePhoto(me, id, files(id), used[id] || []);
+    (used[id] = used[id] || []).push(mine);
+    const alt = kind === 'find' && x.aka.length && f.box >= 2 && Math.random() < .4 ? 1 : 0, called = alt ? x.aka[0] : x.name;
+    const prompt = kind === 'find' ? `${id}.find${alt}` : 'ui.whatis';
+    return new Promise(done => {
+      let first = null, over = false; back = () => { done(null); garden(); };
+      const dots = h('div', { class: 'dots', role: 'img', 'aria-label': `Question ${idx + 1} of ${len}` }, Array.from({ length: len }, (_, k) => h('i', { class: k < idx ? 'done' : k === idx ? 'here' : '' })));
+      const foot = h('div', { class: 'after' }), pics = {};
+      const btn = o => {
+        const file = kind === 'find' ? (o === id ? mine : E.choosePhoto(me, o, files(o))) : null; pics[o] = file;
+        const b = h('button', { class: kind === 'find' ? 'pic' : 'word', 'data-id': o, 'aria-label': kind === 'find' ? 'Picture ' + (opts.indexOf(o) + 1) : cap(item(o).name), onclick: () => choose(o) }, kind === 'find' ? img(file) : h('span', null, cap(item(o).name)));
+        return kind === 'find' ? b : h('div', { class: 'wordrow' }, b, speaker(o + '.name0', 'Hear ' + item(o).name));
+      };
+      const grid = h('div', { class: (kind === 'find' ? 'pics n' : 'words n') + opts.length }, opts.map(btn));
+      const sid = show('quiz ' + kind, h('header', { class: 'bar' }, h('button', { class: 'round', 'aria-label': 'Stop and go back to the garden', onclick: () => back() }, icon('back')), dots, h('span', { class: 'streak' }, streak > 1 ? streak + ' in a row' : '')),
+        h('div', { class: 'prompt' }, speaker(prompt, 'Hear the question', 'on'), h('h2', null, kind === 'find' ? ['Find the ', h('em', null, called)] : 'What flower is this?')),
+        kind === 'name' ? img(mine, 'Mystery flower', 'mystery') : null, grid, foot);
+      A.say(prompt);
+      async function choose(o) {
+        if (over) return; const b = grid.querySelector(`[data-id="${o}"]`); if (b.classList.contains('no')) return;
+        A.unlock(); let res = null;
+        if (first === null) { first = o; if (!q.again) { res = E.answer(me, id, o, mine, now()); persist(); } done.res = res || { ok: o === id }; }
+        if (o !== id) {
+          b.classList.add('no'); if (kind === 'find') b.append(h('span', { class: 'cap' }, cap(item(o).name)));
+          A.fx('miss'); A.say(kind === 'find' ? [o + '.is', prompt] : 'ui.miss' + (1 + Math.floor(Math.random() * 3)));
+          const tip = item(id).twins[o] ? id + '.vs.' + o : item(o).twins[id] ? o + '.vs.' + id : (kind === 'find' ? id : o) + '.spot';
+          const twin = item(id).twins[o] || item(o).twins[id];
+          foot.replaceChildren(h('p', { class: 'hint' }, speaker(tip, 'Hear the hint'), kind === 'name' && !twin ? h('span', { class: 'mini', html: head(o) }) : null,
+            h('span', null, kind === 'find' ? [`That's ${the(o)}. `, twin || [h('b', null, cap(x.name) + ': '), x.spot]] : ['Not this time. ', twin || [h('b', null, cap(item(o).name) + ': '), item(o).spot]])));
+          live.textContent = kind === 'find' ? `That is ${the(o)}. Try again.` : 'Not this time. Try again.'; return;
+        }
+        over = true; b.classList.add('yes'); grid.classList.add('over'); if (kind === 'find') b.append(h('span', { class: 'cap' }, cap(x.name) + (x.aka.length ? ' · ' + cap(x.aka[0]) : '')));
+        const r = done.res, big = r.bloomed || r.butterfly;
+        A.fx(r.bloomed ? 'bloom' : r.butterfly ? 'flutter' : 'yes');
+        if (big) petals();
+        foot.replaceChildren(h('div', { class: 'grow' }, h('span', { class: big || r.grew ? 'pop' : '', html: plant(id, E.stage(F(id))) }), r.butterfly ? h('span', { class: 'fly', html: butterfly }) : null,
+          h('p', null, r.bloomed ? 'It bloomed!' : r.butterfly ? 'You remembered! A butterfly came.' : r.grew ? 'It grew!' : 'Yes! ' + cap(x.name) + '.')), h('button', { class: 'btn', onclick: () => fin() }, me.reads ? 'Next' : icon('tick')));
+        live.textContent = 'Correct. ' + x.name;
+        let gone = false; const fin = () => { if (!gone && sid === screenId) { gone = true; done(r); } };
+        await Promise.all([A.say(r.bloomed ? ['ui.bloom'] : r.butterfly ? ['ui.butterfly'] : [praise(), id + '.name0']), wait(big ? 2600 : 1500)]);
+        await wait(250); fin();
+      }
+    });
+  }
+}
+
+function results(kind, right, total, grew) {
+  back = () => garden(); petals(18); A.fx('bloom');
+  show('results', topbar('All done!', back), h('div', { class: 'card center' }, h('h2', null, `${right} of ${total} on the first try`),
+    grew.length ? [h('p', null, 'These grew:'), h('div', { class: 'grew' }, grew.map(id => h('figure', null, h('span', { html: plant(id, E.stage(F(id))) }), h('figcaption', null, cap(item(id).name)))))] : h('p', null, 'Every try helps your garden remember.'),
+    h('div', { class: 'row' }, h('button', { class: 'btn big', onclick: () => quiz(kind) }, 'Play again'), h('button', { class: 'btn ghost', onclick: () => garden() }, 'My garden'))));
+  A.say('ui.done');
+}
+
+// ---- Match Up: two different pictures of the same flower
+function match() {
+  back = () => garden();
+  const met = E.shuffle(pack.items.filter(x => F(x.id).met).map(x => x.id)), rest = pack.items.map(x => x.id).filter(x => !met.includes(x));
+  const ids = [...met, ...rest].slice(0, me.reads ? 6 : 4);
+  const cards = E.shuffle(ids.flatMap((id, k) => { const two = E.shuffle(files(id)); return [{ id, pic: img(two[0]) }, { id, pic: k % 2 ? h('span', { class: 'toon', html: head(id) }) : img(two[1]) }]; }));
+  let open = [], left = ids.length, turns = 0, busy = false;
+  const count = h('span', { class: 'streak' }, '');
+  const grid = h('div', { class: 'cards n' + cards.length }, cards.map((c, i) => c.el = h('button', { class: 'flip', 'aria-label': 'Card ' + (i + 1), onclick: () => turn(c, i) }, h('span', { class: 'inner' }, h('span', { class: 'face down' }), h('span', { class: 'face up' }, c.pic, h('small', null, cap(item(c.id).name)))))));
+  const sid = show('match', topbar('Match Up', back, count), h('p', { class: 'lead' }, speaker('ui.match', 'Hear what to do'), 'Find two pictures of the same flower.'), grid);
+  if (!me.reads) A.say('ui.match');
+  async function turn(c, i) {
+    if (busy || c.done || open.includes(c)) return;
+    A.unlock(); A.fx('tap'); c.el.classList.add('open'); c.el.setAttribute('aria-label', cap(item(c.id).name)); open.push(c);
+    if (open.length < 2) { A.say(c.id + '.name0'); return; }
+    busy = true; turns++; count.textContent = turns + (turns === 1 ? ' turn' : ' turns'); const [a, b] = open; open = [];
+    if (a.id === b.id) {
+      a.done = b.done = true; left--; A.fx('yes'); [a, b].forEach(x => x.el.classList.add('done')); busy = false;
+      await A.say([c.id + '.name0', 'ui.same']); if (sid !== screenId) return;
+      if (!left && !open.length) { petals(); A.fx('bloom'); await wait(700); if (sid !== screenId) return; back = () => garden();
+        show('results', topbar('All matched!', back), h('div', { class: 'card center' }, h('h2', null, `${ids.length} pairs in ${turns} turns`), h('div', { class: 'grew' }, ids.map(id => h('figure', null, h('span', { html: head(id) }), h('figcaption', null, cap(item(id).name))))), h('div', { class: 'row' }, h('button', { class: 'btn big', onclick: match }, 'Play again'), h('button', { class: 'btn ghost', onclick: () => garden() }, 'My garden')))); }
+    } else {
+      await Promise.all([A.say(c.id + '.name0'), wait(1100)]);
+      [a, b].forEach(x => { x.el.classList.remove('open'); x.el.setAttribute('aria-label', 'Card ' + (cards.indexOf(x) + 1)); }); busy = false;
+    }
+  }
+}
+
+// ---- Tricky Twins: sort two lookalikes
+function twins(given) {
+  back = () => garden();
+  const [a, b] = Array.isArray(given) ? given : E.choosePair(me, pack), key = item(a).twins[b] ? [a, b] : item(b).twins[a] ? [b, a] : null;
+  const tip = key ? item(key[0]).twins[key[1]] : `${cap(item(a).name)}: ${item(a).spot} ${cap(item(b).name)}: ${item(b).spot}`, tipKeys = key ? [key.join('.vs.')] : [a + '.name0', a + '.spot', b + '.name0', b + '.spot'];
+  const side = id => h('figure', null, img(files(id)[0], item(id).name), h('figcaption', null, cap(item(id).name), speaker(id + '.name0', 'Hear ' + item(id).name)));
+  show('twins', topbar('Tricky Twins', back), h('div', { class: 'card center' }, h('div', { class: 'versus' }, side(a), side(b)), h('p', { class: 'tip' }, tip), h('div', { class: 'row' }, speaker(tipKeys, 'Hear the difference', 'on'), h('button', { class: 'btn big', onclick: play }, me.reads ? 'Start sorting' : icon('tick')))));
+  A.say([...(me.reads ? [] : ['ui.twins']), ...tipKeys]);
+  function play() {
+    const deck = E.shuffle([...E.shuffle(files(a).slice(1)).slice(0, 4).map(f => [a, f]), ...E.shuffle(files(b).slice(1)).slice(0, 4).map(f => [b, f])]); let i = 0, right = 0; const grew = [];
+    E.meet(me, a); E.meet(me, b);
+    (function step() {
+      if (i >= deck.length) { persist(); return done(); }
+      const [id, file] = deck[i]; let over = false; const msg = h('div', { class: 'after' });
+      const pic = img(file, 'Which flower is this?', 'mystery');
+      const bin = o => h('button', { class: 'bin', 'data-id': o, onclick: () => put(o) }, h('span', { html: head(o) }), h('b', null, cap(item(o).name)));
+      const bins = h('div', { class: 'bins' }, bin(a), bin(b));
+      const sid = show('twins sort', h('header', { class: 'bar' }, h('button', { class: 'round', 'aria-label': 'Back', onclick: () => back() }, icon('back')), h('div', { class: 'dots' }, deck.map((_, k) => h('i', { class: k < i ? 'done' : k === i ? 'here' : '' }))), speaker(tipKeys, 'Hear the difference')), h('h2', { class: 'ask' }, 'Which one is it?'), pic, bins, msg);
+      if (!i) A.say('ui.which');
+      async function put(o) {
+        if (over) return; over = true; const r = E.answer(me, id, o, file, now()); persist(); if (r.grew || r.butterfly) grew.push(id);
+        bins.querySelector(`[data-id="${id}"]`).classList.add('yes'); if (o !== id) bins.querySelector(`[data-id="${o}"]`).classList.add('no');
+        if (r.ok) { right++; A.fx(r.bloomed ? 'bloom' : 'yes'); if (r.bloomed || r.butterfly) petals(); } else { A.fx('miss'); msg.replaceChildren(h('p', { class: 'hint' }, h('span', null, `This one is ${the(id)}. ${tip}`))); }
+        live.textContent = r.ok ? 'Correct' : 'This one is ' + item(id).name;
+        i++;
+        if (r.ok) { await Promise.all([A.say(r.bloomed ? 'ui.bloom' : id + '.name0'), wait(900)]); if (sid === screenId) step(); }
+        else { A.say([id + '.is', ...tipKeys]); msg.append(h('button', { class: 'btn', onclick: step }, me.reads ? 'Next' : icon('tick'))); msg.scrollIntoView({ block: 'nearest' }); }
+      }
+    })();
+    function done() {
+      back = () => garden(); petals(18); A.fx('bloom');
+      show('results', topbar('All sorted!', back), h('div', { class: 'card center' }, h('h2', null, `${right} of 8 in the right place`), h('div', { class: 'grew' }, [a, b].map(id => h('figure', null, h('span', { html: plant(id, E.stage(F(id))) }), h('figcaption', null, cap(item(id).name))))), h('div', { class: 'row' }, h('button', { class: 'btn big', onclick: () => twins([a, b]) }, 'Sort again'), h('button', { class: 'btn ghost', onclick: () => twins() }, 'New twins'), h('button', { class: 'btn ghost', onclick: () => garden() }, 'My garden'))));
+      A.say('ui.done');
+    }
+  }
+}
+
+// ---- field guide
+function guide() {
+  back = () => garden();
+  const list = [...pack.items].sort((a, b) => a.name.localeCompare(b.name));
+  const grid = h('div', { class: 'book' }, list.map(x => h('button', { class: 'entry', 'data-q': [x.name, ...x.aka, x.sci].join(' ').toLowerCase(), onclick: () => page(x.id, guide) }, img(files(x.id)[0]), h('b', null, cap(x.name)), x.aka.length ? h('small', null, x.aka.join(', ')) : null)));
+  show('guide', topbar('Field Guide', back, speaker('ui.guide', 'Hear what to do')), me.reads ? h('input', { type: 'search', 'aria-label': 'Search flowers', placeholder: 'Search by any name', oninput: e => { const q = e.target.value.trim().toLowerCase(); [...grid.children].forEach(c => { c.hidden = q && !c.dataset.q.includes(q); }); } }) : null, grid, h('p', { class: 'foot dark' }, speaker('ui.safe', 'Hear the safety rule'), ' Flowers are for looking and smelling, not for eating.'));
+  if (!me.reads) A.say('ui.guide');
+}
+function page(id, from) {
+  back = from; const x = item(id), f = F(id), all = files(id); let k = 0;
+  const main = h('div', { class: 'stagepic' }, img(all[0], x.name)), credit = h('small', { class: 'credit' });
+  const set = i => { k = i; main.replaceChildren(i < all.length ? img(all[i], x.name) : h('span', { class: 'toon', html: head(id) })); credit.textContent = i < all.length ? `Photo: ${photos[id][i].by}, ${photos[id][i].license}` : 'Cartoon'; [...strip.children].forEach((b, j) => b.setAttribute('aria-pressed', j === i)); };
+  const strip = h('div', { class: 'strip' }, [...all, null].map((p, i) => h('button', { 'aria-label': p ? 'Photo ' + (i + 1) : 'Cartoon', onclick: () => { A.fx('tap'); set(i); } }, p ? img(p) : h('span', { html: head(id) }))));
+  const tws = E.lookalikes(pack, id), order = [...pack.items].sort((a, b) => a.name.localeCompare(b.name)), at = order.indexOf(x);
+  show('page', topbar(cap(x.name), from, speaker(id + '.guide', 'Read this page to me', 'on')), h('div', { class: 'spread' }, h('div', null, main, credit, strip),
+    h('div', { class: 'text' }, h('p', { class: 'aka' }, x.aka.length ? ['Also called ', h('b', null, x.aka.join(', ')), ' · '] : null, h('i', null, x.sci)),
+      h('h2', null, 'How to spot it'), h('p', { class: 'line' }, speaker(id + '.spot', 'Hear how to spot it'), h('span', null, x.spot)),
+      h('dl', null, h('dt', null, 'When'), h('dd', null, x.when), h('dt', null, 'Where'), h('dd', null, x.where)), h('p', { class: 'fact' }, x.fact),
+      tws.length ? [h('h2', null, 'Looks a bit like'), tws.map(t => { const mine = x.twins[t], key = mine ? `${id}.vs.${t}` : `${t}.vs.${id}`; return h('div', { class: 'like' }, h('button', { class: 'likepic', 'aria-label': 'See ' + item(t).name, onclick: () => page(t, from) }, img(files(t)[0]), h('b', null, cap(item(t).name))), h('p', { class: 'line' }, speaker(key, 'Hear the difference'), h('span', null, mine || item(t).twins[id])), h('button', { class: 'btn small', onclick: () => twins([id, t]) }, 'Sort them')); })] : null,
+      h('p', { class: 'mine' }, h('span', { html: plant(id, E.stage(f)) }), f.n ? `${f.c} right out of ${f.n} first tries` : 'Not practised yet'))),
+    h('nav', { class: 'pager' }, h('button', { class: 'btn ghost', onclick: () => page(order[(at + order.length - 1) % order.length].id, from) }, 'Previous'), h('button', { class: 'btn ghost', onclick: () => page(order[(at + 1) % order.length].id, from) }, 'Next')));
+  set(0); if (!me.reads) A.say(id + '.guide');
+}
+
+// ---- grown-ups
+function grownups() {
+  back = () => garden(); const pc = E.pace(me, now()), mx = E.mixups(me).filter(m => item(m.a) && item(m.b)).slice(0, 6);
+  const toggle = (k, label, sub) => h('label', { class: 'toggle' }, h('span', null, h('b', null, label), h('small', null, sub)), h('input', { type: 'checkbox', role: 'switch', checked: me[k], onchange: e => { me[k] = e.target.checked; useVoice(); if (!me.voice) A.stop(); persist(); } }));
+  const voicePick = h('div', { class: 'voicepick' }), drawVoices = () => {
+    const vs = A.voices(), sel = h('select', { id: 'vsel', onchange: e => { me.device = e.target.value !== ''; me.voiceName = me.device ? e.target.value : ''; persist(); useVoice(); A.say('ui.home', true); } },
+      h('option', { value: '' }, 'Recorded voice'), vs.map(v => h('option', { value: v.voiceURI, selected: me.device && me.voiceName === v.voiceURI }, v.name + (v.localService ? '' : ' (needs internet)'))));
+    voicePick.replaceChildren(h('label', { for: 'vsel' }, 'Whose voice'), h('div', { class: 'line' }, sel, speaker('ui.home', 'Try this voice')),
+      h('p', { class: 'small' }, vs.length ? "The recorded voice sounds the same everywhere. The others are this device's own." : 'This browser has no voices of its own to offer.'));
+  };
+  drawVoices(); A.onVoices(() => { if (voicePick.isConnected) drawVoices(); });
+  const rows = [...pack.items].filter(x => F(x.id).n).sort((a, b) => F(a.id).c / F(a.id).n - F(b.id).c / F(b.id).n);
+  const days = Object.values(me.days), answers = days.reduce((s, d) => s + d.n, 0), kept = Object.values(me.facts).filter(f => f.kept).length;
+  const stat = (n, l) => h('div', null, h('b', null, n), h('span', null, l));
+  const msg = h('p', { role: 'status', class: 'status' });
+  const file = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: async e => { try { const p = readBackup(await e.target.files[0].text()); db.profiles.push(p); persist(); msg.textContent = `Added ${p.name} from the backup.`; } catch (err) { msg.textContent = err.message; } e.target.value = ''; } });
+  const del = h('input', { type: 'text', 'aria-label': 'Type the name to delete', placeholder: `Type ${me.name} to delete`, autocomplete: 'off', oninput: () => { delB.disabled = del.value.trim().toLowerCase() !== me.name.trim().toLowerCase(); } });
+  const delB = h('button', { class: 'btn small danger', disabled: true, onclick: () => { db.profiles = db.profiles.filter(p => p !== me); persist(); people(); } }, 'Delete');
+  show('grown', topbar('For grown-ups', back), h('div', { class: 'cols' },
+    h('section', { class: 'card' }, h('h2', null, me.name + "'s settings"), toggle('voice', 'Voice', 'Says each question. Speaker buttons still work when off.'), voicePick, toggle('sounds', 'Sound effects', 'Chimes for right answers and blooms'), toggle('reads', 'Reads on their own', 'Off: shorter rounds, every screen is read aloud'),
+      h('div', { class: 'two' }, h('label', null, 'Goal', h('input', { type: 'number', min: 1, max: 200, value: me.goal.n, onchange: e => { me.goal.n = Math.max(1, Math.min(200, +e.target.value || 50)); e.target.value = me.goal.n; persist(); } })), h('label', null, 'By', h('input', { type: 'date', value: me.goal.by, onchange: e => { if (e.target.value) { me.goal.by = e.target.value; persist(); } } }))),
+      me.goal.n > pack.items.length ? h('p', { class: 'small' }, `This version has ${pack.items.length} flowers. More are on the way.`) : null),
+    h('section', { class: 'card' }, h('h2', null, 'Progress'), h('div', { class: 'stats' }, stat(pc.have, 'in bloom'), stat(kept, 'remembered later'), stat(answers, 'answers'), stat(days.length, days.length === 1 ? 'day played' : 'days played')),
+      h('h3', null, 'Mixes up most'), mx.length ? h('ul', { class: 'mix' }, mx.map(m => h('li', null, h('span', null, `${cap(item(m.a).name)} and ${item(m.b).name}`), h('button', { class: 'btn small', onclick: () => twins([m.a, m.b]) }, 'Practise')))) : h('p', { class: 'small' }, 'No mix-ups yet.')),
+    h('section', { class: 'card wide' }, h('h2', null, 'Every flower, hardest first'), rows.length ? h('div', { class: 'scroll' }, h('table', null, h('thead', null, h('tr', null, ['Flower', 'Stage', 'First tries right', 'Next review'].map(t => h('th', null, t)))), h('tbody', null, rows.map(x => { const f = F(x.id); return h('tr', null, h('td', null, cap(x.name)), h('td', null, ['Seed', 'Sprout', 'Bud', 'Bloom'][E.stage(f)]), h('td', null, `${f.c} of ${f.n}`), h('td', null, !f.bloomed || f.due <= now() ? 'Now' : new Date(f.due).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }))); })))) : h('p', { class: 'small' }, 'Play a round and results show up here.')),
+    h('section', { class: 'card wide' }, h('h2', null, 'Move or remove'), h('p', { class: 'small' }, 'Progress lives only in this browser. Save a backup to keep it safe or move it to another device.'), h('div', { class: 'row left' }, h('button', { class: 'btn small', onclick: () => { const u = URL.createObjectURL(new Blob([JSON.stringify({ app: 'nature-trainer', version: VERSION, saved: new Date().toISOString(), profile: me })], { type: 'application/json' })); h('a', { href: u, download: `nature-trainer-${me.name.replace(/\W+/g, '-').toLowerCase()}.json` }).click(); setTimeout(() => URL.revokeObjectURL(u), 5000); } }, 'Save a backup'), h('button', { class: 'btn small', onclick: () => file.click() }, 'Open a backup'), file), msg, h('div', { class: 'row left' }, del, delB),
+      h('p', { class: 'small' }, h('span', { id: 'offline' }, offlineText), ` · Version ${VERSION} · `, h('a', { href: 'credits.html' }, 'Credits')))));
+}
+
+// ---- offline copy, fetched quietly once the first screen is up
+let offlineText = 'Getting ready to work offline';
+async function goOffline() {
+  const set = t => { offlineText = t; const e = document.getElementById('offline'); if (e) e.textContent = t; };
+  if (!('serviceWorker' in navigator)) return set('Offline play is not available in this browser');
+  try {
+    await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready;
+    if (!navigator.serviceWorker.controller) await Promise.race([new Promise(r => navigator.serviceWorker.addEventListener('controllerchange', r, { once: true })), wait(4000)]);
+    const code = ['./', 'css/style.css', 'js/main.js', 'js/engine.js', 'js/audio.js', 'js/store.js', 'js/cartoon.js', 'manifest.webmanifest', 'credits.html', BASE + 'pack.json', BASE + 'photos.json', BASE + 'audio/index.json', 'audio/index.json', 'icons/icon.svg'];
+    const all = [...code, ...['Grandstander-700', 'AtkinsonHyperlegible-400', 'AtkinsonHyperlegible-700'].map(f => `fonts/${f}.woff2`), ...A.urls(), ...Object.values(photos).flat().map(src)]; let n = 0, bad = 0;
+    const work = [...all]; await Promise.all(Array.from({ length: 4 }, async () => { for (let u; (u = work.shift());) { try { const r = await fetch(u); if (!r.ok) bad++; else await r.arrayBuffer(); } catch { bad++; } if (++n % 20 === 0) set(`Saving for offline: ${Math.round(n / all.length * 100)}%`); } }));
+    set(bad ? 'Some pictures are not saved for offline yet' : 'Ready to play offline');
+    navigator.storage?.persist?.();
+  } catch { set('Offline play could not be set up'); }
+}
+
+addEventListener('keydown', e => { if (/^[1-6]$/.test(e.key) && !/INPUT/.test(document.activeElement?.tagName)) app.querySelectorAll('.quiz .pic, .quiz .word, .sort .bin')[e.key - 1]?.click(); });
+addEventListener('visibilitychange', () => { if (document.hidden) A.stop(); });
+
+(async () => {
+  try {
+    [pack, photos] = await Promise.all(['pack.json', 'photos.json'].map(f => fetch(BASE + f).then(r => r.json())));
+    await Promise.all([A.loadIndex('ui.', 'audio/'), A.loadIndex('', BASE + 'audio/')]);
+    pack.byId = Object.fromEntries(pack.items.map(x => [x.id, x])); people(); setTimeout(goOffline, 1500);
+  } catch (e) { console.error(e); app.replaceChildren(h('div', { class: 'card center' }, h('h1', null, "The garden didn't load"), h('p', null, 'Check the internet connection, then try again.'), h('button', { class: 'btn', onclick: () => location.reload() }, 'Try again'))); }
+})();

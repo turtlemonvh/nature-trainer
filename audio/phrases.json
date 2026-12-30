@@ -1,0 +1,17 @@
+{
+ "yes1": "You got it!", "yes2": "Yes! Great looking!", "yes3": "That's right!", "yes4": "Wonderful!", "yes5": "Sharp eyes!", "yes6": "You found it!",
+ "miss1": "Good try. Look again.", "miss2": "Almost! Take a closer look.", "miss3": "Not quite. Let's look together.",
+ "bloom": "It bloomed! A new flower in your garden!",
+ "butterfly": "You remembered! A butterfly came to visit.",
+ "same": "They're the same flower!",
+ "home": "Welcome to your garden! Tap the big button to play.",
+ "find": "Find It. I say a name, and you tap the picture.",
+ "name": "Name It. Look at the picture, and pick its name.",
+ "match": "Match Up. Find two pictures of the same flower.",
+ "twins": "Tricky Twins. Sort two flowers that look alike.",
+ "guide": "Field guide. Tap a flower to learn about it.",
+ "whatis": "What flower is this?",
+ "which": "Which one is it?",
+ "done": "All done! Look how your garden grew!",
+ "safe": "Remember, flowers are for looking and smelling, not for eating."
+}

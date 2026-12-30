@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Credits · Nature Trainer</title><link rel="icon" href="icons/icon.svg"><link rel="stylesheet" href="css/style.css">
+<style>.screen{max-width:760px}ul{margin:0;padding-left:1.2em}h2{padding-top:12px}</style></head>
+<body><main class="screen"><p><a href="./">Back to the game</a></p><h1>Credits</h1>
+<p>Photos come from people who share what they find on <a href="https://www.inaturalist.org">iNaturalist</a>, under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> or <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. They were cropped square and resized. Thank you!</p>
+<p>The voice is <a href="https://github.com/OHF-Voice/piper1-gpl">Piper</a> with the LJ Speech voice, trained on public-domain recordings. Fonts are Grandstander and Atkinson Hyperlegible, under the SIL Open Font License. The cartoon flowers were drawn in code for this game.</p>
+<div id="list"></div></main>
+<script type="module">
+const [pack, photos] = await Promise.all(['pack', 'photos'].map(f => fetch(`packs/flowers/${f}.json`).then(r => r.json())));
+for (const x of pack.items) { const h = document.createElement('h2'), ul = document.createElement('ul'); h.textContent = x.name[0].toUpperCase() + x.name.slice(1);
+  photos[x.id].forEach((p, i) => { const li = document.createElement('li'), a = document.createElement('a'); a.href = p.source; a.textContent = `Photo ${i + 1}`; li.append(a, ` by ${p.by}, ${p.license}`); ul.append(li); }); document.getElementById('list').append(h, ul); }
+</script></body></html>
