@@ -30,6 +30,11 @@ No build step and no dependencies.
     npm start   # http://localhost:8080
     npm test    # learning rules, and a check that every flower has its text, photos, credits and voice clips
 
+To play through every game in a real browser, on a local or the live copy, point it at any folder with Playwright installed
+(it takes about 20 seconds; add `--shots DIR` for screenshots, or name single checks such as `twins offline`):
+
+    PLAYWRIGHT=/path/to/project node tools/browser_check.mjs https://turtlemonvh.github.io/nature-trainer/
+
 - `js/engine.js`: learning rules (pure functions). `js/main.js`: screens. `js/audio.js`: voice and sounds.
 - `js/cartoon.js`: the drawn flowers. `js/store.js`: saved profiles. `sw.js`: offline support.
 - `packs/flowers/`: everything about the flowers. The rules know nothing about flowers, so other packs can follow;
