@@ -1,12 +1,12 @@
 // Cartoon reptiles and amphibians, drawn in code. Each is one drawing in a 100x100 box;
 // home(id, stage) places it in its habitat in a 100x150 box: empty, clues, peeking out, moved in.
-const f = n => +n.toFixed(1);
-const p = (d, fill, extra = '') => `<path d="${d}" fill="${fill}" ${extra}/>`;
-const line = (d, c, w, extra = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
-const dot = (x, y, r, c, extra = '') => `<circle cx="${f(x)}" cy="${f(y)}" r="${r}" fill="${c}" ${extra}/>`;
-const oval = (x, y, rx, ry, c, extra = '') => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${c}" ${extra}/>`;
-const g = (t, s) => `<g transform="${t}">${s}</g>`;
-const eye = (x, y, r = 2.6, iris) => (iris ? dot(x, y, r * 1.45, iris) : '') + dot(x, y, r, '#1b1512') + dot(x - r * .3, y - r * .35, r * .35, '#fff');
+export const f = n => +n.toFixed(1);
+export const p = (d, fill, extra = '') => `<path d="${d}" fill="${fill}" ${extra}/>`;
+export const line = (d, c, w, extra = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
+export const dot = (x, y, r, c, extra = '') => `<circle cx="${f(x)}" cy="${f(y)}" r="${r}" fill="${c}" ${extra}/>`;
+export const oval = (x, y, rx, ry, c, extra = '') => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${c}" ${extra}/>`;
+export const g = (t, s) => `<g transform="${t}">${s}</g>`;
+export const eye = (x, y, r = 2.6, iris) => (iris ? dot(x, y, r * 1.45, iris) : '') + dot(x, y, r, '#1b1512') + dot(x - r * .3, y - r * .35, r * .35, '#fff');
 
 // ---- snakes. The body is one thick line; markings are thinner dashed lines on top of it.
 const POSE = {
@@ -42,7 +42,7 @@ function frog({ skin, dark, belly, eyes = '#f0c43c', side = '', back = '', pads 
     + [31, 69].map(x => dot(x, 31, 10.5, skin) + dot(x, 30, 7.2, eyes) + `<ellipse cx="${x}" cy="30" rx="4.800" ry="3.200" fill="#1b1512"/>` + dot(x - 1.6, 28.6, 1.3, '#fff')).join('') + line('M33 50Q50 60 67 50', '#2b3a1c', 2.2) + face;
   return size === 1 ? s : g(`translate(${f(50 - 50 * size)} ${f(92 - 92 * size)}) scale(${size})`, s);
 }
-const spots = (pts, r, c, extra) => pts.map(([x, y, k = 1]) => dot(x, y, r * k, c, extra)).join('');
+export const spots = (pts, r, c, extra) => pts.map(([x, y, k = 1]) => dot(x, y, r * k, c, extra)).join('');
 
 // ---- turtles, seen from the side, walking left
 function turtle({ shell, rim, skin, dome = 24, top = '', face = '', legs = 'M30 72L26 90H40L43 74ZM66 74L68 90H82L80 72Z', eyes = '', tail = 'M88 74L98 80L88 80Z' }) {
@@ -173,10 +173,10 @@ export const herp = id => HERPS[id]();
 const POND = new Set(['cottonmouth', 'water-snake', 'mud-snake', 'ribbon-snake', 'alligator', 'painted-turtle', 'slider', 'cooter', 'snapping-turtle', 'musk-turtle', 'softshell-turtle', 'bullfrog', 'green-frog', 'leopard-frog', 'green-tree-frog', 'spring-peeper',
   'american-crocodile', 'spectacled-caiman', 'gharial', 'queen-snake', 'alligator-snapping-turtle', 'mud-turtle', 'spotted-turtle', 'smooth-softshell', 'pig-nosed-turtle', 'california-newt']);
 const SNAKY = new Set(Object.keys(HERPS).filter(id => /snake|copperhead|cottonmouth|black-racer|coachwhip|glass|python|slow-worm/.test(id)));
-const leaf = (x, y, r, s, c) => p('M0 0C-12 -8 -10 -26 0 -34C10 -26 12 -8 0 0Z', c, `transform="translate(${x} ${y}) rotate(${r}) scale(${s})"`);
-const bush = (x, y, s, a, b) => [-70, -40, -12, 16, 44, 72].map((r, i) => leaf(x, y, r, s, i % 2 ? a : b)).join('');
-const reeds = [[8, -6], [14, 4], [90, 5]].map(([x, r]) => g(`translate(${x} 138) rotate(${r})`, line('M0 0V-44', '#5c8f3a', 3) + `<rect x="-3" y="-50" width="6" height="15" rx="3" fill="#7a4a26"/>`)).join('');
-const water = oval(50, 138, 48, 11, '#4f9fc4') + line('M14 136H30M62 141H84', '#bfe3f0', 1.800) + oval(50, 136, 30, 6.500, '#4f9a45') + p('M50 136L66 130L70 134Z', '#4f9fc4');
+export const leaf = (x, y, r, s, c) => p('M0 0C-12 -8 -10 -26 0 -34C10 -26 12 -8 0 0Z', c, `transform="translate(${x} ${y}) rotate(${r}) scale(${s})"`);
+export const bush = (x, y, s, a, b) => [-70, -40, -12, 16, 44, 72].map((r, i) => leaf(x, y, r, s, i % 2 ? a : b)).join('');
+export const reeds = [[8, -6], [14, 4], [90, 5]].map(([x, r]) => g(`translate(${x} 138) rotate(${r})`, line('M0 0V-44', '#5c8f3a', 3) + `<rect x="-3" y="-50" width="6" height="15" rx="3" fill="#7a4a26"/>`)).join('');
+export const water = oval(50, 138, 48, 11, '#4f9fc4') + line('M14 136H30M62 141H84', '#bfe3f0', 1.800) + oval(50, 136, 30, 6.500, '#4f9a45') + p('M50 136L66 130L70 134Z', '#4f9fc4');
 const log = oval(50, 141, 48, 8, '#b98f52') + p('M10 129H88C95 129 95 142 88 142H10Z', '#7a5433') + line('M22 134H52M60 138H80', '#5f3f24', 1.600) + oval(10, 135.500, 5, 6.500, '#d6b07c') + oval(10, 135.500, 2.300, 3, 'none', 'stroke="#a37a48" stroke-width="1.200"');
 const trail = line('M8 116C18 102 26 102 34 114S52 124 60 112S80 102 92 114', '#8a6a3c', 6), ripples = [[50, 122, 20], [50, 122, 11]].map(([x, y, r]) => oval(x, y, r, r * .32, 'none', 'stroke="#3f8fb8" stroke-width="2.600"')).join('') + spots([[38, 108], [46, 98], [57, 106]], 3.600, '#d8eff7', 'stroke="#3f8fb8" stroke-width="1.600"');
 const steps = [[22, 118], [40, 110], [58, 118], [76, 110]].map(([x, y]) => dot(x, y, 4, '#6d4f2a') + dot(x - 5.500, y - 5, 1.800, '#6d4f2a') + dot(x, y - 8, 1.800, '#6d4f2a') + dot(x + 5.500, y - 5, 1.800, '#6d4f2a')).join('');

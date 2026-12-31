@@ -6,7 +6,7 @@ Writes packs/<pack>/photos/<id>/<observation>.webp and packs/<pack>/photos.json 
 The first pick is the main picture. A pick is a photo's number on the contact sheet, or
 [number, x, y, size] to choose the square: its center, and its side as a share of the short side.
 """
-import colorsys, json, pathlib, sys, urllib.request
+import colorsys, json, pathlib, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from io import BytesIO
 from PIL import Image, ImageOps
@@ -41,7 +41,12 @@ def one(sid, m, at=None):
     f = PACKS[sid] / "photos" / sid / f"{m['obs']}.webp"
     if not f.exists():
         req = urllib.request.Request(m["url"].replace("/square.", "/large."), headers={"User-Agent": "nature-trainer-build/0.1"})
-        im = ImageOps.exif_transpose(Image.open(BytesIO(urllib.request.urlopen(req, timeout=60).read()))).convert("RGB")
+        for wait in (2, 5, 15, 0):
+            try: data = urllib.request.urlopen(req, timeout=60).read(); break
+            except OSError:
+                if not wait: raise
+                time.sleep(wait)
+        im = ImageOps.exif_transpose(Image.open(BytesIO(data))).convert("RGB")
         f.parent.mkdir(parents=True, exist_ok=True)
         square(im, at, PACKS[sid].name == "flowers").save(f, quality=76, method=6)
     return {"file": f"photos/{sid}/{f.name}", "by": m["by"], "license": {"cc0": "CC0", "cc-by": "CC BY 4.0"}.get(m["license"], m["license"]),

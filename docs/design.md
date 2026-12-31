@@ -10,7 +10,7 @@ particular pictures.
 - Several children on one device, each with their own progress, goal and goal date.
 - Extra practice on the flowers each child mixes up.
 - Common names treated as equals (chrysanthemum and mum).
-- Works offline as an installed app. Birds come next, in an Aviary.
+- Works offline as an installed app.
 
 ## Not goals
 Accounts, syncing between devices, timers, lives or losing progress.
@@ -37,6 +37,8 @@ Accounts, syncing between devices, timers, lives or losing progress.
 - **Herp house.** Same rules, other pictures: empty home, tracks, peeking out, moved in. A dragonfly stands in for the butterfly.
   It leans towards snakes, above all the venomous ones, because kids should know those by sight. Tricky Twins pairs them with
   their lookalikes, but the message is always the same: look, don't touch.
+- **Aviary.** Empty perch, a feather, close by, landed. Birds are grouped by what gets mixed up (red birds, blue birds, woodpeckers,
+  hawks), not strictly by family.
 - **Field guide**: photos, names, how to spot it, how it differs from its lookalikes, a fact, read aloud.
 
 ## Saved progress

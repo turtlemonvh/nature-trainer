@@ -1,0 +1,3902 @@
+{
+ "cardinal": [
+  {
+   "file": "photos/cardinal/149344946.webp",
+   "by": "gpete",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/149344946"
+  },
+  {
+   "file": "photos/cardinal/256022747.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/256022747"
+  },
+  {
+   "file": "photos/cardinal/329464489.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/329464489"
+  },
+  {
+   "file": "photos/cardinal/146823342.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/146823342"
+  },
+  {
+   "file": "photos/cardinal/330641445.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/330641445"
+  },
+  {
+   "file": "photos/cardinal/149346840.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/149346840"
+  },
+  {
+   "file": "photos/cardinal/364556433.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/364556433"
+  },
+  {
+   "file": "photos/cardinal/278205552.webp",
+   "by": "Amit Naik",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/278205552"
+  }
+ ],
+ "blue-jay": [
+  {
+   "file": "photos/blue-jay/235570436.webp",
+   "by": "Karen Szafrajda",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/235570436"
+  },
+  {
+   "file": "photos/blue-jay/192598685.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/192598685"
+  },
+  {
+   "file": "photos/blue-jay/352766494.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/352766494"
+  },
+  {
+   "file": "photos/blue-jay/140218875.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/140218875"
+  },
+  {
+   "file": "photos/blue-jay/10023566.webp",
+   "by": "Jade Fortnash",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/10023566"
+  },
+  {
+   "file": "photos/blue-jay/27158582.webp",
+   "by": "Tyler Bishop",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/27158582"
+  },
+  {
+   "file": "photos/blue-jay/252286476.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/252286476"
+  },
+  {
+   "file": "photos/blue-jay/298141138.webp",
+   "by": "David Emmanuel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/298141138"
+  }
+ ],
+ "robin": [
+  {
+   "file": "photos/robin/160002780.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/160002780"
+  },
+  {
+   "file": "photos/robin/258175986.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/258175986"
+  },
+  {
+   "file": "photos/robin/258101462.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/258101462"
+  },
+  {
+   "file": "photos/robin/419760359.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/419760359"
+  },
+  {
+   "file": "photos/robin/97195249.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/97195249"
+  },
+  {
+   "file": "photos/robin/264977600.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/264977600"
+  },
+  {
+   "file": "photos/robin/84150227.webp",
+   "by": "Trey Philips",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/84150227"
+  },
+  {
+   "file": "photos/robin/336911106.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/336911106"
+  }
+ ],
+ "bluebird": [
+  {
+   "file": "photos/bluebird/265585684.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/265585684"
+  },
+  {
+   "file": "photos/bluebird/258170172.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/258170172"
+  },
+  {
+   "file": "photos/bluebird/327735862.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/327735862"
+  },
+  {
+   "file": "photos/bluebird/205172908.webp",
+   "by": "gpete",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/205172908"
+  },
+  {
+   "file": "photos/bluebird/252744907.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/252744907"
+  },
+  {
+   "file": "photos/bluebird/252674343.webp",
+   "by": "Jay Brasher",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/252674343"
+  },
+  {
+   "file": "photos/bluebird/384441199.webp",
+   "by": "Celeste Ray",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/384441199"
+  },
+  {
+   "file": "photos/bluebird/44011233.webp",
+   "by": "laalv1",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/44011233"
+  }
+ ],
+ "chickadee": [
+  {
+   "file": "photos/chickadee/111872116.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/111872116"
+  },
+  {
+   "file": "photos/chickadee/401192869.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/401192869"
+  },
+  {
+   "file": "photos/chickadee/253802986.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/253802986"
+  },
+  {
+   "file": "photos/chickadee/257048579.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257048579"
+  },
+  {
+   "file": "photos/chickadee/320921561.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/320921561"
+  },
+  {
+   "file": "photos/chickadee/200553848.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/200553848"
+  },
+  {
+   "file": "photos/chickadee/225612443.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/225612443"
+  },
+  {
+   "file": "photos/chickadee/77081775.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/77081775"
+  }
+ ],
+ "goldfinch": [
+  {
+   "file": "photos/goldfinch/214383347.webp",
+   "by": "Curtis Burke",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/214383347"
+  },
+  {
+   "file": "photos/goldfinch/132090576.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/132090576"
+  },
+  {
+   "file": "photos/goldfinch/103165998.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/103165998"
+  },
+  {
+   "file": "photos/goldfinch/257048577.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257048577"
+  },
+  {
+   "file": "photos/goldfinch/252958164.webp",
+   "by": "Jay Brasher",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/252958164"
+  },
+  {
+   "file": "photos/goldfinch/196860258.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/196860258"
+  },
+  {
+   "file": "photos/goldfinch/9064545.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/9064545"
+  },
+  {
+   "file": "photos/goldfinch/153041422.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/153041422"
+  }
+ ],
+ "mallard": [
+  {
+   "file": "photos/mallard/256398195.webp",
+   "by": "Mark Connolly",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/256398195"
+  },
+  {
+   "file": "photos/mallard/149431075.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/149431075"
+  },
+  {
+   "file": "photos/mallard/152843862.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/152843862"
+  },
+  {
+   "file": "photos/mallard/240844741.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/240844741"
+  },
+  {
+   "file": "photos/mallard/109305598.webp",
+   "by": "Nonbinary-Naturalist",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/109305598"
+  },
+  {
+   "file": "photos/mallard/4281724.webp",
+   "by": "Joseph D Kurtz",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/4281724"
+  },
+  {
+   "file": "photos/mallard/116931298.webp",
+   "by": "David George",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/116931298"
+  },
+  {
+   "file": "photos/mallard/112852567.webp",
+   "by": "Nonbinary-Naturalist",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/112852567"
+  }
+ ],
+ "red-tailed-hawk": [
+  {
+   "file": "photos/red-tailed-hawk/386401441.webp",
+   "by": "Celeste Ray",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/386401441"
+  },
+  {
+   "file": "photos/red-tailed-hawk/331366040.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/331366040"
+  },
+  {
+   "file": "photos/red-tailed-hawk/301191115.webp",
+   "by": "Celeste Ray",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/301191115"
+  },
+  {
+   "file": "photos/red-tailed-hawk/93712445.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/93712445"
+  },
+  {
+   "file": "photos/red-tailed-hawk/73751616.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/73751616"
+  },
+  {
+   "file": "photos/red-tailed-hawk/146065097.webp",
+   "by": "Shawn Taylor",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/146065097"
+  },
+  {
+   "file": "photos/red-tailed-hawk/307613299.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/307613299"
+  },
+  {
+   "file": "photos/red-tailed-hawk/240145693.webp",
+   "by": "Celeste Ray",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/240145693"
+  }
+ ],
+ "carolina-wren": [
+  {
+   "file": "photos/carolina-wren/206511793.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/206511793"
+  },
+  {
+   "file": "photos/carolina-wren/293011454.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/293011454"
+  },
+  {
+   "file": "photos/carolina-wren/153633209.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/153633209"
+  },
+  {
+   "file": "photos/carolina-wren/268478518.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/268478518"
+  },
+  {
+   "file": "photos/carolina-wren/342187960.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/342187960"
+  },
+  {
+   "file": "photos/carolina-wren/258584594.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/258584594"
+  },
+  {
+   "file": "photos/carolina-wren/73077140.webp",
+   "by": "Vijay Barve",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/73077140"
+  },
+  {
+   "file": "photos/carolina-wren/148088366.webp",
+   "by": "Joseph McPhail",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/148088366"
+  }
+ ],
+ "ruby-throated-hummingbird": [
+  {
+   "file": "photos/ruby-throated-hummingbird/73006045.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/73006045"
+  },
+  {
+   "file": "photos/ruby-throated-hummingbird/129858430.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/129858430"
+  },
+  {
+   "file": "photos/ruby-throated-hummingbird/71014492.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/71014492"
+  },
+  {
+   "file": "photos/ruby-throated-hummingbird/114236548.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/114236548"
+  },
+  {
+   "file": "photos/ruby-throated-hummingbird/165715981.webp",
+   "by": "Nell Cant",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/165715981"
+  },
+  {
+   "file": "photos/ruby-throated-hummingbird/90700215.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/90700215"
+  },
+  {
+   "file": "photos/ruby-throated-hummingbird/172370201.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/172370201"
+  },
+  {
+   "file": "photos/ruby-throated-hummingbird/402342003.webp",
+   "by": "mmcc199",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/402342003"
+  }
+ ],
+ "mockingbird": [
+  {
+   "file": "photos/mockingbird/201637323.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/201637323"
+  },
+  {
+   "file": "photos/mockingbird/257650241.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257650241"
+  },
+  {
+   "file": "photos/mockingbird/267254632.webp",
+   "by": "Bailey Duncan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/267254632"
+  },
+  {
+   "file": "photos/mockingbird/250601317.webp",
+   "by": "Josiah Londerée",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/250601317"
+  },
+  {
+   "file": "photos/mockingbird/84150224.webp",
+   "by": "Trey Philips",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/84150224"
+  },
+  {
+   "file": "photos/mockingbird/371075147.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/371075147"
+  },
+  {
+   "file": "photos/mockingbird/332772994.webp",
+   "by": "Mark Connolly",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/332772994"
+  },
+  {
+   "file": "photos/mockingbird/109394338.webp",
+   "by": "Nonbinary-Naturalist",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/109394338"
+  }
+ ],
+ "titmouse": [
+  {
+   "file": "photos/titmouse/106250226.webp",
+   "by": "Tom Kennedy",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/106250226"
+  },
+  {
+   "file": "photos/titmouse/109884535.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/109884535"
+  },
+  {
+   "file": "photos/titmouse/257302558.webp",
+   "by": "David Dodd",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257302558"
+  },
+  {
+   "file": "photos/titmouse/332925402.webp",
+   "by": "Karen Burns Ball",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/332925402"
+  },
+  {
+   "file": "photos/titmouse/4860881.webp",
+   "by": "CK2AZ",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/4860881"
+  },
+  {
+   "file": "photos/titmouse/225415167.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/225415167"
+  },
+  {
+   "file": "photos/titmouse/199208018.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/199208018"
+  },
+  {
+   "file": "photos/titmouse/143499892.webp",
+   "by": "Jay Brasher",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/143499892"
+  }
+ ],
+ "canada-goose": [
+  {
+   "file": "photos/canada-goose/148351773.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/148351773"
+  },
+  {
+   "file": "photos/canada-goose/195427221.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/195427221"
+  },
+  {
+   "file": "photos/canada-goose/114871691.webp",
+   "by": "David George",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/114871691"
+  },
+  {
+   "file": "photos/canada-goose/116517831.webp",
+   "by": "Lexi Amico",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/116517831"
+  },
+  {
+   "file": "photos/canada-goose/421093071.webp",
+   "by": "Casper",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/421093071"
+  },
+  {
+   "file": "photos/canada-goose/222678000.webp",
+   "by": "Lexi Amico",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/222678000"
+  },
+  {
+   "file": "photos/canada-goose/342949021.webp",
+   "by": "Meghan Waldon",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/342949021"
+  },
+  {
+   "file": "photos/canada-goose/103168323.webp",
+   "by": "Nonbinary-Naturalist",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/103168323"
+  }
+ ],
+ "red-bellied-woodpecker": [
+  {
+   "file": "photos/red-bellied-woodpecker/256954890.webp",
+   "by": "Melissa McMasters",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/256954890"
+  },
+  {
+   "file": "photos/red-bellied-woodpecker/90143524.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/90143524"
+  },
+  {
+   "file": "photos/red-bellied-woodpecker/99970436.webp",
+   "by": "Schyler Brown",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/99970436"
+  },
+  {
+   "file": "photos/red-bellied-woodpecker/3771828.webp",
+   "by": "Jean-Lou Justine",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/3771828"
+  },
+  {
+   "file": "photos/red-bellied-woodpecker/197310412.webp",
+   "by": "Rebecca Gimenez Husted",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/197310412"
+  },
+  {
+   "file": "photos/red-bellied-woodpecker/277529914.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/277529914"
+  },
+  {
+   "file": "photos/red-bellied-woodpecker/222797757.webp",
+   "by": "danican38",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/222797757"
+  },
+  {
+   "file": "photos/red-bellied-woodpecker/146084425.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/146084425"
+  }
+ ],
+ "mourning-dove": [
+  {
+   "file": "photos/mourning-dove/335758525.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/335758525"
+  },
+  {
+   "file": "photos/mourning-dove/131289502.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/131289502"
+  },
+  {
+   "file": "photos/mourning-dove/399600757.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/399600757"
+  },
+  {
+   "file": "photos/mourning-dove/400195265.webp",
+   "by": "Melissa Meadows",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/400195265"
+  },
+  {
+   "file": "photos/mourning-dove/159977745.webp",
+   "by": "Eliot Rose",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/159977745"
+  },
+  {
+   "file": "photos/mourning-dove/117663840.webp",
+   "by": "Luke",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/117663840"
+  },
+  {
+   "file": "photos/mourning-dove/283397809.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/283397809"
+  },
+  {
+   "file": "photos/mourning-dove/216591524.webp",
+   "by": "M. Moore",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/216591524"
+  }
+ ],
+ "great-blue-heron": [
+  {
+   "file": "photos/great-blue-heron/290285282.webp",
+   "by": "Bailey Duncan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/290285282"
+  },
+  {
+   "file": "photos/great-blue-heron/263645402.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/263645402"
+  },
+  {
+   "file": "photos/great-blue-heron/346077849.webp",
+   "by": "naturelibrarian",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/346077849"
+  },
+  {
+   "file": "photos/great-blue-heron/101486985.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/101486985"
+  },
+  {
+   "file": "photos/great-blue-heron/17202132.webp",
+   "by": "David George",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/17202132"
+  },
+  {
+   "file": "photos/great-blue-heron/93502590.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/93502590"
+  },
+  {
+   "file": "photos/great-blue-heron/155980649.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/155980649"
+  },
+  {
+   "file": "photos/great-blue-heron/260924722.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/260924722"
+  }
+ ],
+ "barred-owl": [
+  {
+   "file": "photos/barred-owl/202212971.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/202212971"
+  },
+  {
+   "file": "photos/barred-owl/215533545.webp",
+   "by": "John Matthew Erickson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/215533545"
+  },
+  {
+   "file": "photos/barred-owl/330794972.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/330794972"
+  },
+  {
+   "file": "photos/barred-owl/342094946.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/342094946"
+  },
+  {
+   "file": "photos/barred-owl/332205982.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/332205982"
+  },
+  {
+   "file": "photos/barred-owl/331729835.webp",
+   "by": "Lauren McLaurin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/331729835"
+  },
+  {
+   "file": "photos/barred-owl/166945805.webp",
+   "by": "John Matthew Erickson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/166945805"
+  },
+  {
+   "file": "photos/barred-owl/261063428.webp",
+   "by": "Ryan Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/261063428"
+  }
+ ],
+ "house-finch": [
+  {
+   "file": "photos/house-finch/330641217.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/330641217"
+  },
+  {
+   "file": "photos/house-finch/202884575.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/202884575"
+  },
+  {
+   "file": "photos/house-finch/18923854.webp",
+   "by": "Joshua Liverman",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/18923854"
+  },
+  {
+   "file": "photos/house-finch/84150218.webp",
+   "by": "Trey Philips",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/84150218"
+  },
+  {
+   "file": "photos/house-finch/141619770.webp",
+   "by": "Luke",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/141619770"
+  },
+  {
+   "file": "photos/house-finch/194912437.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/194912437"
+  },
+  {
+   "file": "photos/house-finch/225505643.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/225505643"
+  },
+  {
+   "file": "photos/house-finch/37544847.webp",
+   "by": "Jody Shugart",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/37544847"
+  }
+ ],
+ "downy-woodpecker": [
+  {
+   "file": "photos/downy-woodpecker/153506833.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/153506833"
+  },
+  {
+   "file": "photos/downy-woodpecker/96695763.webp",
+   "by": "John Rosford",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/96695763"
+  },
+  {
+   "file": "photos/downy-woodpecker/150978827.webp",
+   "by": "Joseph McPhail",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/150978827"
+  },
+  {
+   "file": "photos/downy-woodpecker/117804772.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/117804772"
+  },
+  {
+   "file": "photos/downy-woodpecker/193916346.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/193916346"
+  },
+  {
+   "file": "photos/downy-woodpecker/37388343.webp",
+   "by": "sudomir",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/37388343"
+  },
+  {
+   "file": "photos/downy-woodpecker/333892512.webp",
+   "by": "John Clonce",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/333892512"
+  },
+  {
+   "file": "photos/downy-woodpecker/403278092.webp",
+   "by": "Celeste Ray",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/403278092"
+  }
+ ],
+ "crow": [
+  {
+   "file": "photos/crow/253751624.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/253751624"
+  },
+  {
+   "file": "photos/crow/263757505.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/263757505"
+  },
+  {
+   "file": "photos/crow/260666669.webp",
+   "by": "Lee Ann Ratledge",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/260666669"
+  },
+  {
+   "file": "photos/crow/148786593.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/148786593"
+  },
+  {
+   "file": "photos/crow/370805582.webp",
+   "by": "Ken Clark",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/370805582"
+  },
+  {
+   "file": "photos/crow/334661324.webp",
+   "by": "Sue Keefer",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/334661324"
+  },
+  {
+   "file": "photos/crow/106621364.webp",
+   "by": "Nonbinary-Naturalist",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/106621364"
+  },
+  {
+   "file": "photos/crow/260775622.webp",
+   "by": "Jean Martins",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/260775622"
+  }
+ ],
+ "wood-duck": [
+  {
+   "file": "photos/wood-duck/342512607.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/342512607"
+  },
+  {
+   "file": "photos/wood-duck/104973850.webp",
+   "by": "Nell Cant",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/104973850"
+  },
+  {
+   "file": "photos/wood-duck/338018333.webp",
+   "by": "mmcc199",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/338018333"
+  },
+  {
+   "file": "photos/wood-duck/329086962.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/329086962"
+  },
+  {
+   "file": "photos/wood-duck/201178471.webp",
+   "by": "JD Flores",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/201178471"
+  },
+  {
+   "file": "photos/wood-duck/346616847.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/346616847"
+  },
+  {
+   "file": "photos/wood-duck/262182425.webp",
+   "by": "Kyle Smith",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/262182425"
+  },
+  {
+   "file": "photos/wood-duck/133686292.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/133686292"
+  }
+ ],
+ "red-winged-blackbird": [
+  {
+   "file": "photos/red-winged-blackbird/166882891.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/166882891"
+  },
+  {
+   "file": "photos/red-winged-blackbird/190096360.webp",
+   "by": "Mike Tilley",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/190096360"
+  },
+  {
+   "file": "photos/red-winged-blackbird/87642237.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/87642237"
+  },
+  {
+   "file": "photos/red-winged-blackbird/53766001.webp",
+   "by": "kent ozment",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/53766001"
+  },
+  {
+   "file": "photos/red-winged-blackbird/192685580.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/192685580"
+  },
+  {
+   "file": "photos/red-winged-blackbird/161544006.webp",
+   "by": "John Matthew Erickson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/161544006"
+  },
+  {
+   "file": "photos/red-winged-blackbird/376846597.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/376846597"
+  },
+  {
+   "file": "photos/red-winged-blackbird/170055331.webp",
+   "by": "Bobby McCabe",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/170055331"
+  }
+ ],
+ "turkey-vulture": [
+  {
+   "file": "photos/turkey-vulture/338821105.webp",
+   "by": "Laura Gaudette",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/338821105"
+  },
+  {
+   "file": "photos/turkey-vulture/125194594.webp",
+   "by": "Pål A. Olsvik",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/125194594"
+  },
+  {
+   "file": "photos/turkey-vulture/68080102.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/68080102"
+  },
+  {
+   "file": "photos/turkey-vulture/122236101.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/122236101"
+  },
+  {
+   "file": "photos/turkey-vulture/197561845.webp",
+   "by": "AConfer",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/197561845"
+  },
+  {
+   "file": "photos/turkey-vulture/106647432.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/106647432"
+  },
+  {
+   "file": "photos/turkey-vulture/102786864.webp",
+   "by": "Nonbinary-Naturalist",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/102786864"
+  },
+  {
+   "file": "photos/turkey-vulture/362349295.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/362349295"
+  }
+ ],
+ "white-breasted-nuthatch": [
+  {
+   "file": "photos/white-breasted-nuthatch/251930311.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/251930311"
+  },
+  {
+   "file": "photos/white-breasted-nuthatch/32786553.webp",
+   "by": "kirk gardner",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/32786553"
+  },
+  {
+   "file": "photos/white-breasted-nuthatch/414021260.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/414021260"
+  },
+  {
+   "file": "photos/white-breasted-nuthatch/254020365.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/254020365"
+  },
+  {
+   "file": "photos/white-breasted-nuthatch/195876710.webp",
+   "by": "colorful-corvid",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/195876710"
+  },
+  {
+   "file": "photos/white-breasted-nuthatch/331986178.webp",
+   "by": "Jay Brasher",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/331986178"
+  },
+  {
+   "file": "photos/white-breasted-nuthatch/336280112.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/336280112"
+  },
+  {
+   "file": "photos/white-breasted-nuthatch/71128534.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/71128534"
+  }
+ ],
+ "towhee": [
+  {
+   "file": "photos/towhee/148868905.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/148868905"
+  },
+  {
+   "file": "photos/towhee/384122846.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/384122846"
+  },
+  {
+   "file": "photos/towhee/177076330.webp",
+   "by": "mush13",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/177076330"
+  },
+  {
+   "file": "photos/towhee/272214992.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/272214992"
+  },
+  {
+   "file": "photos/towhee/57794195.webp",
+   "by": "Brian Henderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/57794195"
+  },
+  {
+   "file": "photos/towhee/47384372.webp",
+   "by": "Laura Gaudette",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/47384372"
+  },
+  {
+   "file": "photos/towhee/258947790.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/258947790"
+  },
+  {
+   "file": "photos/towhee/67913959.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/67913959"
+  }
+ ],
+ "indigo-bunting": [
+  {
+   "file": "photos/indigo-bunting/26832713.webp",
+   "by": "skitterbug",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/26832713"
+  },
+  {
+   "file": "photos/indigo-bunting/160195634.webp",
+   "by": "Eliot Rose",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/160195634"
+  },
+  {
+   "file": "photos/indigo-bunting/45011633.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/45011633"
+  },
+  {
+   "file": "photos/indigo-bunting/273909806.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/273909806"
+  },
+  {
+   "file": "photos/indigo-bunting/117171728.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/117171728"
+  },
+  {
+   "file": "photos/indigo-bunting/369374847.webp",
+   "by": "Michael J. Papay",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/369374847"
+  },
+  {
+   "file": "photos/indigo-bunting/283158193.webp",
+   "by": "gwynmwilliams",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/283158193"
+  },
+  {
+   "file": "photos/indigo-bunting/62247209.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/62247209"
+  }
+ ],
+ "painted-bunting": [
+  {
+   "file": "photos/painted-bunting/350756267.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/350756267"
+  },
+  {
+   "file": "photos/painted-bunting/73744418.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/73744418"
+  },
+  {
+   "file": "photos/painted-bunting/339739597.webp",
+   "by": "datadan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/339739597"
+  },
+  {
+   "file": "photos/painted-bunting/69646718.webp",
+   "by": "Jay",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/69646718"
+  },
+  {
+   "file": "photos/painted-bunting/212709557.webp",
+   "by": "John Matthew Erickson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/212709557"
+  },
+  {
+   "file": "photos/painted-bunting/264689452.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/264689452"
+  },
+  {
+   "file": "photos/painted-bunting/324511257.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/324511257"
+  },
+  {
+   "file": "photos/painted-bunting/327572898.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/327572898"
+  }
+ ],
+ "great-egret": [
+  {
+   "file": "photos/great-egret/370740290.webp",
+   "by": "Ken Clark",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/370740290"
+  },
+  {
+   "file": "photos/great-egret/154139326.webp",
+   "by": "Anthony A Simmons",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/154139326"
+  },
+  {
+   "file": "photos/great-egret/409229845.webp",
+   "by": "Mark Connolly",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/409229845"
+  },
+  {
+   "file": "photos/great-egret/68015740.webp",
+   "by": "bunnymom20",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/68015740"
+  },
+  {
+   "file": "photos/great-egret/198758965.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/198758965"
+  },
+  {
+   "file": "photos/great-egret/180694823.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/180694823"
+  },
+  {
+   "file": "photos/great-egret/408168279.webp",
+   "by": "peefartman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/408168279"
+  },
+  {
+   "file": "photos/great-egret/98332249.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/98332249"
+  }
+ ],
+ "bald-eagle": [
+  {
+   "file": "photos/bald-eagle/421409336.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/421409336"
+  },
+  {
+   "file": "photos/bald-eagle/8787715.webp",
+   "by": "Reuven Martin",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/8787715"
+  },
+  {
+   "file": "photos/bald-eagle/192196269.webp",
+   "by": "Callisto",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/192196269"
+  },
+  {
+   "file": "photos/bald-eagle/72313107.webp",
+   "by": "sudomir",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/72313107"
+  },
+  {
+   "file": "photos/bald-eagle/316062597.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/316062597"
+  },
+  {
+   "file": "photos/bald-eagle/36763504.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/36763504"
+  },
+  {
+   "file": "photos/bald-eagle/333023075.webp",
+   "by": "Ingolf Askevold",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/333023075"
+  },
+  {
+   "file": "photos/bald-eagle/115199493.webp",
+   "by": "Jonathan Layman",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/115199493"
+  }
+ ],
+ "grackle": [
+  {
+   "file": "photos/grackle/335921900.webp",
+   "by": "Raven (Vesper) Dandridge",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/335921900"
+  },
+  {
+   "file": "photos/grackle/18434766.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/18434766"
+  },
+  {
+   "file": "photos/grackle/257515202.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257515202"
+  },
+  {
+   "file": "photos/grackle/342498480.webp",
+   "by": "nickajacket",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/342498480"
+  },
+  {
+   "file": "photos/grackle/343884098.webp",
+   "by": "Celeste Ray",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/343884098"
+  },
+  {
+   "file": "photos/grackle/150611145.webp",
+   "by": "Mike Brady",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/150611145"
+  },
+  {
+   "file": "photos/grackle/142880541.webp",
+   "by": "David Ratledge",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/142880541"
+  },
+  {
+   "file": "photos/grackle/340215588.webp",
+   "by": "nbasargin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/340215588"
+  }
+ ],
+ "pileated-woodpecker": [
+  {
+   "file": "photos/pileated-woodpecker/36082048.webp",
+   "by": "skitterbug",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/36082048"
+  },
+  {
+   "file": "photos/pileated-woodpecker/319162915.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/319162915"
+  },
+  {
+   "file": "photos/pileated-woodpecker/114532015.webp",
+   "by": "Josiah Londerée",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/114532015"
+  },
+  {
+   "file": "photos/pileated-woodpecker/106971086.webp",
+   "by": "Josiah Londerée",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/106971086"
+  },
+  {
+   "file": "photos/pileated-woodpecker/328665796.webp",
+   "by": "Daniel Patterson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/328665796"
+  },
+  {
+   "file": "photos/pileated-woodpecker/195109218.webp",
+   "by": "lightbed",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/195109218"
+  },
+  {
+   "file": "photos/pileated-woodpecker/78883112.webp",
+   "by": "Schyler Brown",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/78883112"
+  },
+  {
+   "file": "photos/pileated-woodpecker/39842205.webp",
+   "by": "Lyndsey",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/39842205"
+  }
+ ],
+ "catbird": [
+  {
+   "file": "photos/catbird/71461357.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/71461357"
+  },
+  {
+   "file": "photos/catbird/349431270.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/349431270"
+  },
+  {
+   "file": "photos/catbird/64899976.webp",
+   "by": "Dennis Vollmar",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/64899976"
+  },
+  {
+   "file": "photos/catbird/265089410.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/265089410"
+  },
+  {
+   "file": "photos/catbird/364558383.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/364558383"
+  },
+  {
+   "file": "photos/catbird/210463732.webp",
+   "by": "Curtis Burke",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/210463732"
+  },
+  {
+   "file": "photos/catbird/277227590.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/277227590"
+  },
+  {
+   "file": "photos/catbird/107011587.webp",
+   "by": "Nonbinary-Naturalist",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/107011587"
+  }
+ ],
+ "great-horned-owl": [
+  {
+   "file": "photos/great-horned-owl/413683096.webp",
+   "by": "Mallory W",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/413683096"
+  },
+  {
+   "file": "photos/great-horned-owl/227211559.webp",
+   "by": "Matt Felperin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/227211559"
+  },
+  {
+   "file": "photos/great-horned-owl/299952952.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/299952952"
+  },
+  {
+   "file": "photos/great-horned-owl/315588244.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/315588244"
+  },
+  {
+   "file": "photos/great-horned-owl/263161059.webp",
+   "by": "Shirley Zundell",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/263161059"
+  },
+  {
+   "file": "photos/great-horned-owl/257746113.webp",
+   "by": "Bailey Duncan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257746113"
+  },
+  {
+   "file": "photos/great-horned-owl/346852063.webp",
+   "by": "gpete",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/346852063"
+  },
+  {
+   "file": "photos/great-horned-owl/338986314.webp",
+   "by": "steve b",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/338986314"
+  }
+ ],
+ "osprey": [
+  {
+   "file": "photos/osprey/272698839.webp",
+   "by": "Robbie",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/272698839"
+  },
+  {
+   "file": "photos/osprey/338821104.webp",
+   "by": "Laura Gaudette",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/338821104"
+  },
+  {
+   "file": "photos/osprey/144880209.webp",
+   "by": "David Garza",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/144880209"
+  },
+  {
+   "file": "photos/osprey/38623594.webp",
+   "by": "sudomir",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/38623594"
+  },
+  {
+   "file": "photos/osprey/298276640.webp",
+   "by": "kirk gardner",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/298276640"
+  },
+  {
+   "file": "photos/osprey/298276643.webp",
+   "by": "kirk gardner",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/298276643"
+  },
+  {
+   "file": "photos/osprey/92150088.webp",
+   "by": "Mila C.",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/92150088"
+  },
+  {
+   "file": "photos/osprey/217685266.webp",
+   "by": "John Matthew Erickson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/217685266"
+  }
+ ],
+ "summer-tanager": [
+  {
+   "file": "photos/summer-tanager/80383916.webp",
+   "by": "steve b",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/80383916"
+  },
+  {
+   "file": "photos/summer-tanager/119156538.webp",
+   "by": "Steve Taylor",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/119156538"
+  },
+  {
+   "file": "photos/summer-tanager/375393748.webp",
+   "by": "Ken Clark",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/375393748"
+  },
+  {
+   "file": "photos/summer-tanager/377490471.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/377490471"
+  },
+  {
+   "file": "photos/summer-tanager/234197935.webp",
+   "by": "AConfer",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/234197935"
+  },
+  {
+   "file": "photos/summer-tanager/77942729.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/77942729"
+  },
+  {
+   "file": "photos/summer-tanager/214851355.webp",
+   "by": "Eliot Rose",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/214851355"
+  },
+  {
+   "file": "photos/summer-tanager/116900672.webp",
+   "by": "Brian White",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/116900672"
+  }
+ ],
+ "brown-thrasher": [
+  {
+   "file": "photos/brown-thrasher/277931449.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/277931449"
+  },
+  {
+   "file": "photos/brown-thrasher/67411869.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/67411869"
+  },
+  {
+   "file": "photos/brown-thrasher/74169052.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/74169052"
+  },
+  {
+   "file": "photos/brown-thrasher/154774390.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/154774390"
+  },
+  {
+   "file": "photos/brown-thrasher/259215130.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/259215130"
+  },
+  {
+   "file": "photos/brown-thrasher/310252649.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/310252649"
+  },
+  {
+   "file": "photos/brown-thrasher/97194944.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/97194944"
+  },
+  {
+   "file": "photos/brown-thrasher/105887823.webp",
+   "by": "John Matthew Erickson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/105887823"
+  }
+ ],
+ "barn-swallow": [
+  {
+   "file": "photos/barn-swallow/270210428.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/270210428"
+  },
+  {
+   "file": "photos/barn-swallow/10755412.webp",
+   "by": "skitterbug",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/10755412"
+  },
+  {
+   "file": "photos/barn-swallow/48795009.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/48795009"
+  },
+  {
+   "file": "photos/barn-swallow/272777943.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/272777943"
+  },
+  {
+   "file": "photos/barn-swallow/340215593.webp",
+   "by": "nbasargin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/340215593"
+  },
+  {
+   "file": "photos/barn-swallow/341996367.webp",
+   "by": "ian bullock",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/341996367"
+  },
+  {
+   "file": "photos/barn-swallow/179452445.webp",
+   "by": "Alex Stach",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/179452445"
+  },
+  {
+   "file": "photos/barn-swallow/279233635.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/279233635"
+  }
+ ],
+ "hooded-merganser": [
+  {
+   "file": "photos/hooded-merganser/330997842.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/330997842"
+  },
+  {
+   "file": "photos/hooded-merganser/403723204.webp",
+   "by": "Tia Offner",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/403723204"
+  },
+  {
+   "file": "photos/hooded-merganser/337846158.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/337846158"
+  },
+  {
+   "file": "photos/hooded-merganser/330998618.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/330998618"
+  },
+  {
+   "file": "photos/hooded-merganser/146149376.webp",
+   "by": "jfox16",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/146149376"
+  },
+  {
+   "file": "photos/hooded-merganser/260055261.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/260055261"
+  },
+  {
+   "file": "photos/hooded-merganser/330032557.webp",
+   "by": "Patrick Belk",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/330032557"
+  },
+  {
+   "file": "photos/hooded-merganser/338018292.webp",
+   "by": "mmcc199",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/338018292"
+  }
+ ],
+ "kestrel": [
+  {
+   "file": "photos/kestrel/246056291.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/246056291"
+  },
+  {
+   "file": "photos/kestrel/142634218.webp",
+   "by": "Josiah Londerée",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/142634218"
+  },
+  {
+   "file": "photos/kestrel/199238704.webp",
+   "by": "gpete",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/199238704"
+  },
+  {
+   "file": "photos/kestrel/402203453.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/402203453"
+  },
+  {
+   "file": "photos/kestrel/420204297.webp",
+   "by": "Eridan Xharahi",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/420204297"
+  },
+  {
+   "file": "photos/kestrel/149764480.webp",
+   "by": "gpete",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/149764480"
+  },
+  {
+   "file": "photos/kestrel/422379845.webp",
+   "by": "jonsense",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/422379845"
+  },
+  {
+   "file": "photos/kestrel/339237399.webp",
+   "by": "datadan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/339237399"
+  }
+ ],
+ "pine-warbler": [
+  {
+   "file": "photos/pine-warbler/113232242.webp",
+   "by": "Nell Cant",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/113232242"
+  },
+  {
+   "file": "photos/pine-warbler/148447862.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/148447862"
+  },
+  {
+   "file": "photos/pine-warbler/38023036.webp",
+   "by": "David Hebert",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/38023036"
+  },
+  {
+   "file": "photos/pine-warbler/327735865.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/327735865"
+  },
+  {
+   "file": "photos/pine-warbler/422349052.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/422349052"
+  },
+  {
+   "file": "photos/pine-warbler/144938080.webp",
+   "by": "Gold eagle Kroll",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/144938080"
+  },
+  {
+   "file": "photos/pine-warbler/327735891.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/327735891"
+  },
+  {
+   "file": "photos/pine-warbler/257944366.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257944366"
+  }
+ ],
+ "green-heron": [
+  {
+   "file": "photos/green-heron/73744340.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/73744340"
+  },
+  {
+   "file": "photos/green-heron/373327389.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/373327389"
+  },
+  {
+   "file": "photos/green-heron/240838944.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/240838944"
+  },
+  {
+   "file": "photos/green-heron/104463572.webp",
+   "by": "Tom Kennedy",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/104463572"
+  },
+  {
+   "file": "photos/green-heron/306020240.webp",
+   "by": "David Garza",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/306020240"
+  },
+  {
+   "file": "photos/green-heron/344794664.webp",
+   "by": "Benny Albro",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/344794664"
+  },
+  {
+   "file": "photos/green-heron/271872771.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/271872771"
+  },
+  {
+   "file": "photos/green-heron/90344528.webp",
+   "by": "Julia Beach",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/90344528"
+  }
+ ],
+ "song-sparrow": [
+  {
+   "file": "photos/song-sparrow/146083764.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/146083764"
+  },
+  {
+   "file": "photos/song-sparrow/194322067.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/194322067"
+  },
+  {
+   "file": "photos/song-sparrow/257267251.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257267251"
+  },
+  {
+   "file": "photos/song-sparrow/320147406.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/320147406"
+  },
+  {
+   "file": "photos/song-sparrow/261310934.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/261310934"
+  },
+  {
+   "file": "photos/song-sparrow/263107927.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/263107927"
+  },
+  {
+   "file": "photos/song-sparrow/261890437.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/261890437"
+  },
+  {
+   "file": "photos/song-sparrow/171462177.webp",
+   "by": "Callisto",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/171462177"
+  }
+ ],
+ "cedar-waxwing": [
+  {
+   "file": "photos/cedar-waxwing/144763410.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/144763410"
+  },
+  {
+   "file": "photos/cedar-waxwing/39727504.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/39727504"
+  },
+  {
+   "file": "photos/cedar-waxwing/268063887.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/268063887"
+  },
+  {
+   "file": "photos/cedar-waxwing/334915529.webp",
+   "by": "ian bullock",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/334915529"
+  },
+  {
+   "file": "photos/cedar-waxwing/102386342.webp",
+   "by": "Nell Cant",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/102386342"
+  },
+  {
+   "file": "photos/cedar-waxwing/336983084.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/336983084"
+  },
+  {
+   "file": "photos/cedar-waxwing/154451888.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/154451888"
+  },
+  {
+   "file": "photos/cedar-waxwing/92841475.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/92841475"
+  }
+ ],
+ "screech-owl": [
+  {
+   "file": "photos/screech-owl/259166877.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/259166877"
+  },
+  {
+   "file": "photos/screech-owl/240449100.webp",
+   "by": "Karen Szafrajda",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/240449100"
+  },
+  {
+   "file": "photos/screech-owl/241210081.webp",
+   "by": "Karen Szafrajda",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/241210081"
+  },
+  {
+   "file": "photos/screech-owl/186410476.webp",
+   "by": "Alicia Ballard",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/186410476"
+  },
+  {
+   "file": "photos/screech-owl/264505933.webp",
+   "by": "Dominic",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/264505933"
+  },
+  {
+   "file": "photos/screech-owl/205935632.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/205935632"
+  },
+  {
+   "file": "photos/screech-owl/164083703.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/164083703"
+  },
+  {
+   "file": "photos/screech-owl/146899309.webp",
+   "by": "steve b",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/146899309"
+  }
+ ],
+ "red-shouldered-hawk": [
+  {
+   "file": "photos/red-shouldered-hawk/69842333.webp",
+   "by": "Lyndsey",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/69842333"
+  },
+  {
+   "file": "photos/red-shouldered-hawk/265587986.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/265587986"
+  },
+  {
+   "file": "photos/red-shouldered-hawk/327143318.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/327143318"
+  },
+  {
+   "file": "photos/red-shouldered-hawk/413335551.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/413335551"
+  },
+  {
+   "file": "photos/red-shouldered-hawk/227200371.webp",
+   "by": "lordyersinia",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/227200371"
+  },
+  {
+   "file": "photos/red-shouldered-hawk/140015640.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/140015640"
+  },
+  {
+   "file": "photos/red-shouldered-hawk/220534498.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/220534498"
+  },
+  {
+   "file": "photos/red-shouldered-hawk/257736206.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257736206"
+  }
+ ],
+ "red-headed-woodpecker": [
+  {
+   "file": "photos/red-headed-woodpecker/285807136.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/285807136"
+  },
+  {
+   "file": "photos/red-headed-woodpecker/19388709.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/19388709"
+  },
+  {
+   "file": "photos/red-headed-woodpecker/335210565.webp",
+   "by": "Guy Babineau",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/335210565"
+  },
+  {
+   "file": "photos/red-headed-woodpecker/341573444.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/341573444"
+  },
+  {
+   "file": "photos/red-headed-woodpecker/208629801.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/208629801"
+  },
+  {
+   "file": "photos/red-headed-woodpecker/335210588.webp",
+   "by": "Guy Babineau",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/335210588"
+  },
+  {
+   "file": "photos/red-headed-woodpecker/196325299.webp",
+   "by": "Brodie Cass Talbott",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/196325299"
+  },
+  {
+   "file": "photos/red-headed-woodpecker/361057548.webp",
+   "by": "Briggs Armstrong",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/361057548"
+  }
+ ],
+ "kingfisher": [
+  {
+   "file": "photos/kingfisher/146270419.webp",
+   "by": "Bruce Slater",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/146270419"
+  },
+  {
+   "file": "photos/kingfisher/196315231.webp",
+   "by": "Tom Kennedy",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/196315231"
+  },
+  {
+   "file": "photos/kingfisher/413014234.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/413014234"
+  },
+  {
+   "file": "photos/kingfisher/340857586.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/340857586"
+  },
+  {
+   "file": "photos/kingfisher/9440110.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/9440110"
+  },
+  {
+   "file": "photos/kingfisher/418613515.webp",
+   "by": "Austin Jackson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/418613515"
+  },
+  {
+   "file": "photos/kingfisher/262172018.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/262172018"
+  },
+  {
+   "file": "photos/kingfisher/98385431.webp",
+   "by": "nickajacket",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/98385431"
+  }
+ ],
+ "prothonotary-warbler": [
+  {
+   "file": "photos/prothonotary-warbler/112176025.webp",
+   "by": "skitterbug",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/112176025"
+  },
+  {
+   "file": "photos/prothonotary-warbler/363029269.webp",
+   "by": "Amit Naik",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/363029269"
+  },
+  {
+   "file": "photos/prothonotary-warbler/77687576.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/77687576"
+  },
+  {
+   "file": "photos/prothonotary-warbler/95325920.webp",
+   "by": "John Rosford",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/95325920"
+  },
+  {
+   "file": "photos/prothonotary-warbler/87641519.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/87641519"
+  },
+  {
+   "file": "photos/prothonotary-warbler/63534600.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/63534600"
+  },
+  {
+   "file": "photos/prothonotary-warbler/359643186.webp",
+   "by": "James Weaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/359643186"
+  },
+  {
+   "file": "photos/prothonotary-warbler/204486539.webp",
+   "by": "Viktor",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/204486539"
+  }
+ ],
+ "baltimore-oriole": [
+  {
+   "file": "photos/baltimore-oriole/67760989.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/67760989"
+  },
+  {
+   "file": "photos/baltimore-oriole/193262122.webp",
+   "by": "Joseph Aubert",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/193262122"
+  },
+  {
+   "file": "photos/baltimore-oriole/255888544.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/255888544"
+  },
+  {
+   "file": "photos/baltimore-oriole/75173029.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/75173029"
+  },
+  {
+   "file": "photos/baltimore-oriole/160002767.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/160002767"
+  },
+  {
+   "file": "photos/baltimore-oriole/67570805.webp",
+   "by": "Steve Taylor",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/67570805"
+  },
+  {
+   "file": "photos/baltimore-oriole/144036743.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/144036743"
+  },
+  {
+   "file": "photos/baltimore-oriole/194249557.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/194249557"
+  }
+ ],
+ "starling": [
+  {
+   "file": "photos/starling/331728803.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/331728803"
+  },
+  {
+   "file": "photos/starling/338821099.webp",
+   "by": "Laura Gaudette",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/338821099"
+  },
+  {
+   "file": "photos/starling/265066201.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/265066201"
+  },
+  {
+   "file": "photos/starling/336279871.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/336279871"
+  },
+  {
+   "file": "photos/starling/149431104.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/149431104"
+  },
+  {
+   "file": "photos/starling/357720977.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/357720977"
+  },
+  {
+   "file": "photos/starling/264647564.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/264647564"
+  },
+  {
+   "file": "photos/starling/97599626.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/97599626"
+  }
+ ],
+ "white-ibis": [
+  {
+   "file": "photos/white-ibis/103350519.webp",
+   "by": "Tom Kennedy",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/103350519"
+  },
+  {
+   "file": "photos/white-ibis/249918030.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/249918030"
+  },
+  {
+   "file": "photos/white-ibis/23019717.webp",
+   "by": "pobrito",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/23019717"
+  },
+  {
+   "file": "photos/white-ibis/358162490.webp",
+   "by": "Ann McKenzie",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/358162490"
+  },
+  {
+   "file": "photos/white-ibis/337038675.webp",
+   "by": "charlie olson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/337038675"
+  },
+  {
+   "file": "photos/white-ibis/116286729.webp",
+   "by": "Stunsal",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/116286729"
+  },
+  {
+   "file": "photos/white-ibis/146373016.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/146373016"
+  },
+  {
+   "file": "photos/white-ibis/96603886.webp",
+   "by": "Luiz Puodzius",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/96603886"
+  }
+ ],
+ "coopers-hawk": [
+  {
+   "file": "photos/coopers-hawk/315105553.webp",
+   "by": "Curtis",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/315105553"
+  },
+  {
+   "file": "photos/coopers-hawk/203081780.webp",
+   "by": "Jan Ebr &amp; Ivana Ebrová",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/203081780"
+  },
+  {
+   "file": "photos/coopers-hawk/250633814.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/250633814"
+  },
+  {
+   "file": "photos/coopers-hawk/61279735.webp",
+   "by": "Will Bennett",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/61279735"
+  },
+  {
+   "file": "photos/coopers-hawk/170731814.webp",
+   "by": "Nonbinary-Naturalist",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/170731814"
+  },
+  {
+   "file": "photos/coopers-hawk/420915653.webp",
+   "by": "ian bullock",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/420915653"
+  },
+  {
+   "file": "photos/coopers-hawk/237859834.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/237859834"
+  },
+  {
+   "file": "photos/coopers-hawk/250583935.webp",
+   "by": "Jay Paroline",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/250583935"
+  }
+ ],
+ "blue-grosbeak": [
+  {
+   "file": "photos/blue-grosbeak/272335188.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/272335188"
+  },
+  {
+   "file": "photos/blue-grosbeak/370740293.webp",
+   "by": "Ken Clark",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/370740293"
+  },
+  {
+   "file": "photos/blue-grosbeak/74579975.webp",
+   "by": "Eamon Corbett",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/74579975"
+  },
+  {
+   "file": "photos/blue-grosbeak/112778455.webp",
+   "by": "Celeste Ray",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/112778455"
+  },
+  {
+   "file": "photos/blue-grosbeak/205442798.webp",
+   "by": "Rebecca Gimenez Husted",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/205442798"
+  },
+  {
+   "file": "photos/blue-grosbeak/299718627.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/299718627"
+  },
+  {
+   "file": "photos/blue-grosbeak/413454942.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/413454942"
+  },
+  {
+   "file": "photos/blue-grosbeak/247833082.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/247833082"
+  }
+ ],
+ "white-throated-sparrow": [
+  {
+   "file": "photos/white-throated-sparrow/149729147.webp",
+   "by": "Nell Cant",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/149729147"
+  },
+  {
+   "file": "photos/white-throated-sparrow/330641661.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/330641661"
+  },
+  {
+   "file": "photos/white-throated-sparrow/259377635.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/259377635"
+  },
+  {
+   "file": "photos/white-throated-sparrow/259902777.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/259902777"
+  },
+  {
+   "file": "photos/white-throated-sparrow/153633198.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/153633198"
+  },
+  {
+   "file": "photos/white-throated-sparrow/261311564.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/261311564"
+  },
+  {
+   "file": "photos/white-throated-sparrow/111657194.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/111657194"
+  },
+  {
+   "file": "photos/white-throated-sparrow/197998018.webp",
+   "by": "Derrick Wales",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/197998018"
+  }
+ ],
+ "snowy-egret": [
+  {
+   "file": "photos/snowy-egret/414995927.webp",
+   "by": "Dean Hester",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/414995927"
+  },
+  {
+   "file": "photos/snowy-egret/110786175.webp",
+   "by": "Marian Read",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/110786175"
+  },
+  {
+   "file": "photos/snowy-egret/194114594.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/194114594"
+  },
+  {
+   "file": "photos/snowy-egret/332060585.webp",
+   "by": "elik03",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/332060585"
+  },
+  {
+   "file": "photos/snowy-egret/146374760.webp",
+   "by": "mfeaver",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/146374760"
+  },
+  {
+   "file": "photos/snowy-egret/67384662.webp",
+   "by": "Kaden Slone",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/67384662"
+  },
+  {
+   "file": "photos/snowy-egret/325345426.webp",
+   "by": "Lauren McLaurin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/325345426"
+  },
+  {
+   "file": "photos/snowy-egret/194596047.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/194596047"
+  }
+ ],
+ "black-vulture": [
+  {
+   "file": "photos/black-vulture/329462252.webp",
+   "by": "steve b",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/329462252"
+  },
+  {
+   "file": "photos/black-vulture/197561911.webp",
+   "by": "AConfer",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/197561911"
+  },
+  {
+   "file": "photos/black-vulture/145078558.webp",
+   "by": "carbenoid",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/145078558"
+  },
+  {
+   "file": "photos/black-vulture/338943725.webp",
+   "by": "Oscar Hopgood",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/338943725"
+  },
+  {
+   "file": "photos/black-vulture/125194526.webp",
+   "by": "Pål A. Olsvik",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/125194526"
+  },
+  {
+   "file": "photos/black-vulture/100766896.webp",
+   "by": "Jay Brasher",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/100766896"
+  },
+  {
+   "file": "photos/black-vulture/194868533.webp",
+   "by": "Cricket Raspet",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/194868533"
+  },
+  {
+   "file": "photos/black-vulture/284711077.webp",
+   "by": "Richard Lyon",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/284711077"
+  }
+ ],
+ "flicker": [
+  {
+   "file": "photos/flicker/297063228.webp",
+   "by": "Nell Cant",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/297063228"
+  },
+  {
+   "file": "photos/flicker/341573916.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/341573916"
+  },
+  {
+   "file": "photos/flicker/148288396.webp",
+   "by": "Linda Watson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/148288396"
+  },
+  {
+   "file": "photos/flicker/164506887.webp",
+   "by": "Kara Roberts",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/164506887"
+  },
+  {
+   "file": "photos/flicker/117995576.webp",
+   "by": "Josiah Londerée",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/117995576"
+  },
+  {
+   "file": "photos/flicker/5205825.webp",
+   "by": "Evan M. Raskin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/5205825"
+  },
+  {
+   "file": "photos/flicker/147875009.webp",
+   "by": "Joseph McPhail",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/147875009"
+  },
+  {
+   "file": "photos/flicker/120723008.webp",
+   "by": "Kim",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/120723008"
+  }
+ ],
+ "tree-swallow": [
+  {
+   "file": "photos/tree-swallow/208628738.webp",
+   "by": "Ken Clark",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/208628738"
+  },
+  {
+   "file": "photos/tree-swallow/375025902.webp",
+   "by": "Brian Dickerson",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/375025902"
+  },
+  {
+   "file": "photos/tree-swallow/164444550.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/164444550"
+  },
+  {
+   "file": "photos/tree-swallow/71667224.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/71667224"
+  },
+  {
+   "file": "photos/tree-swallow/422349051.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/422349051"
+  },
+  {
+   "file": "photos/tree-swallow/255341111.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/255341111"
+  },
+  {
+   "file": "photos/tree-swallow/279229476.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/279229476"
+  },
+  {
+   "file": "photos/tree-swallow/282229475.webp",
+   "by": "draingang",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/282229475"
+  }
+ ],
+ "yellow-warbler": [
+  {
+   "file": "photos/yellow-warbler/339497146.webp",
+   "by": "datadan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/339497146"
+  },
+  {
+   "file": "photos/yellow-warbler/359062221.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/359062221"
+  },
+  {
+   "file": "photos/yellow-warbler/388208027.webp",
+   "by": "Adam Jackson",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/388208027"
+  },
+  {
+   "file": "photos/yellow-warbler/358130995.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/358130995"
+  },
+  {
+   "file": "photos/yellow-warbler/392527001.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/392527001"
+  },
+  {
+   "file": "photos/yellow-warbler/208624959.webp",
+   "by": "Jeffrey Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/208624959"
+  },
+  {
+   "file": "photos/yellow-warbler/58682023.webp",
+   "by": "decaturjosh",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/58682023"
+  },
+  {
+   "file": "photos/yellow-warbler/388317571.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/388317571"
+  }
+ ],
+ "common-yellowthroat": [
+  {
+   "file": "photos/common-yellowthroat/339300700.webp",
+   "by": "datadan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/339300700"
+  },
+  {
+   "file": "photos/common-yellowthroat/322494635.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/322494635"
+  },
+  {
+   "file": "photos/common-yellowthroat/338010568.webp",
+   "by": "gpete",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/338010568"
+  },
+  {
+   "file": "photos/common-yellowthroat/115399180.webp",
+   "by": "John Matthew Erickson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/115399180"
+  },
+  {
+   "file": "photos/common-yellowthroat/170682.webp",
+   "by": "Matt Muir",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/170682"
+  },
+  {
+   "file": "photos/common-yellowthroat/89004544.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/89004544"
+  },
+  {
+   "file": "photos/common-yellowthroat/162182470.webp",
+   "by": "skitterbug",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/162182470"
+  },
+  {
+   "file": "photos/common-yellowthroat/408234042.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/408234042"
+  }
+ ],
+ "bufflehead": [
+  {
+   "file": "photos/bufflehead/335435176.webp",
+   "by": "ian bullock",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/335435176"
+  },
+  {
+   "file": "photos/bufflehead/330908906.webp",
+   "by": "Lauren McLaurin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/330908906"
+  },
+  {
+   "file": "photos/bufflehead/3808145.webp",
+   "by": "Jody Shugart",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/3808145"
+  },
+  {
+   "file": "photos/bufflehead/38243165.webp",
+   "by": "Jessica",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/38243165"
+  },
+  {
+   "file": "photos/bufflehead/333204376.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/333204376"
+  },
+  {
+   "file": "photos/bufflehead/418999790.webp",
+   "by": "Callisto",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/418999790"
+  },
+  {
+   "file": "photos/bufflehead/38062640.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/38062640"
+  },
+  {
+   "file": "photos/bufflehead/335604297.webp",
+   "by": "kirk gardner",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/335604297"
+  }
+ ],
+ "peregrine-falcon": [
+  {
+   "file": "photos/peregrine-falcon/251457206.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/251457206"
+  },
+  {
+   "file": "photos/peregrine-falcon/336975119.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/336975119"
+  },
+  {
+   "file": "photos/peregrine-falcon/339300709.webp",
+   "by": "datadan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/339300709"
+  },
+  {
+   "file": "photos/peregrine-falcon/332899579.webp",
+   "by": "Dan Horowitz",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/332899579"
+  },
+  {
+   "file": "photos/peregrine-falcon/243460919.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/243460919"
+  },
+  {
+   "file": "photos/peregrine-falcon/75388876.webp",
+   "by": "Court Harding",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/75388876"
+  },
+  {
+   "file": "photos/peregrine-falcon/333441719.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/333441719"
+  },
+  {
+   "file": "photos/peregrine-falcon/139481272.webp",
+   "by": "Kyle Van Houtan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/139481272"
+  }
+ ],
+ "scarlet-tanager": [
+  {
+   "file": "photos/scarlet-tanager/331496601.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/331496601"
+  },
+  {
+   "file": "photos/scarlet-tanager/112077182.webp",
+   "by": "skitterbug",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/112077182"
+  },
+  {
+   "file": "photos/scarlet-tanager/333748015.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/333748015"
+  },
+  {
+   "file": "photos/scarlet-tanager/374451157.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/374451157"
+  },
+  {
+   "file": "photos/scarlet-tanager/65811152.webp",
+   "by": "Jody Shugart",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/65811152"
+  },
+  {
+   "file": "photos/scarlet-tanager/196033585.webp",
+   "by": "Jonathan Sowers",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/196033585"
+  },
+  {
+   "file": "photos/scarlet-tanager/357596837.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/357596837"
+  },
+  {
+   "file": "photos/scarlet-tanager/407134620.webp",
+   "by": "nickajacket",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/407134620"
+  }
+ ],
+ "house-wren": [
+  {
+   "file": "photos/house-wren/139568960.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/139568960"
+  },
+  {
+   "file": "photos/house-wren/250334025.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/250334025"
+  },
+  {
+   "file": "photos/house-wren/261129876.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/261129876"
+  },
+  {
+   "file": "photos/house-wren/338504850.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/338504850"
+  },
+  {
+   "file": "photos/house-wren/326985507.webp",
+   "by": "sisor",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/326985507"
+  },
+  {
+   "file": "photos/house-wren/327247218.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/327247218"
+  },
+  {
+   "file": "photos/house-wren/81108686.webp",
+   "by": "Shawn Taylor",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/81108686"
+  },
+  {
+   "file": "photos/house-wren/253802980.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/253802980"
+  }
+ ],
+ "brown-headed-nuthatch": [
+  {
+   "file": "photos/brown-headed-nuthatch/38342262.webp",
+   "by": "Jessica",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/38342262"
+  },
+  {
+   "file": "photos/brown-headed-nuthatch/104487101.webp",
+   "by": "Nell Cant",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/104487101"
+  },
+  {
+   "file": "photos/brown-headed-nuthatch/97948044.webp",
+   "by": "Guy Babineau",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/97948044"
+  },
+  {
+   "file": "photos/brown-headed-nuthatch/343464647.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/343464647"
+  },
+  {
+   "file": "photos/brown-headed-nuthatch/264431170.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/264431170"
+  },
+  {
+   "file": "photos/brown-headed-nuthatch/335217423.webp",
+   "by": "Guy Babineau",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/335217423"
+  },
+  {
+   "file": "photos/brown-headed-nuthatch/326793397.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/326793397"
+  },
+  {
+   "file": "photos/brown-headed-nuthatch/261311852.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/261311852"
+  }
+ ],
+ "purple-finch": [
+  {
+   "file": "photos/purple-finch/331235295.webp",
+   "by": "mmcc199",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/331235295"
+  },
+  {
+   "file": "photos/purple-finch/66704507.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/66704507"
+  },
+  {
+   "file": "photos/purple-finch/337847850.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/337847850"
+  },
+  {
+   "file": "photos/purple-finch/327001446.webp",
+   "by": "Evan M. Raskin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/327001446"
+  },
+  {
+   "file": "photos/purple-finch/332176055.webp",
+   "by": "Tom Kennedy",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/332176055"
+  },
+  {
+   "file": "photos/purple-finch/145970707.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/145970707"
+  },
+  {
+   "file": "photos/purple-finch/72690951.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/72690951"
+  },
+  {
+   "file": "photos/purple-finch/67424316.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/67424316"
+  }
+ ],
+ "hairy-woodpecker": [
+  {
+   "file": "photos/hairy-woodpecker/338244624.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/338244624"
+  },
+  {
+   "file": "photos/hairy-woodpecker/288606775.webp",
+   "by": "Anne P",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/288606775"
+  },
+  {
+   "file": "photos/hairy-woodpecker/36692237.webp",
+   "by": "Ken Kneidel",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/36692237"
+  },
+  {
+   "file": "photos/hairy-woodpecker/259299415.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/259299415"
+  },
+  {
+   "file": "photos/hairy-woodpecker/163884722.webp",
+   "by": "Lehmann",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/163884722"
+  },
+  {
+   "file": "photos/hairy-woodpecker/263330003.webp",
+   "by": "northerly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/263330003"
+  },
+  {
+   "file": "photos/hairy-woodpecker/268063888.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/268063888"
+  },
+  {
+   "file": "photos/hairy-woodpecker/100344387.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/100344387"
+  }
+ ],
+ "barn-owl": [
+  {
+   "file": "photos/barn-owl/108043203.webp",
+   "by": "Tia Offner",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/108043203"
+  },
+  {
+   "file": "photos/barn-owl/291820905.webp",
+   "by": "Dean Hester",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/291820905"
+  },
+  {
+   "file": "photos/barn-owl/72330578.webp",
+   "by": "Mike Brady",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/72330578"
+  },
+  {
+   "file": "photos/barn-owl/116930845.webp",
+   "by": "David George",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/116930845"
+  },
+  {
+   "file": "photos/barn-owl/312081646.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/312081646"
+  },
+  {
+   "file": "photos/barn-owl/240943619.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/240943619"
+  },
+  {
+   "file": "photos/barn-owl/389300769.webp",
+   "by": "Jody Shugart",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/389300769"
+  },
+  {
+   "file": "photos/barn-owl/299933127.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/299933127"
+  }
+ ],
+ "sandhill-crane": [
+  {
+   "file": "photos/sandhill-crane/116459138.webp",
+   "by": "Siddarth Machado",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/116459138"
+  },
+  {
+   "file": "photos/sandhill-crane/42055436.webp",
+   "by": "Jessica",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/42055436"
+  },
+  {
+   "file": "photos/sandhill-crane/109057364.webp",
+   "by": "James Rogers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/109057364"
+  },
+  {
+   "file": "photos/sandhill-crane/332312381.webp",
+   "by": "gpete",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/332312381"
+  },
+  {
+   "file": "photos/sandhill-crane/330002049.webp",
+   "by": "Engers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/330002049"
+  },
+  {
+   "file": "photos/sandhill-crane/338821106.webp",
+   "by": "Laura Gaudette",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/338821106"
+  },
+  {
+   "file": "photos/sandhill-crane/108827522.webp",
+   "by": "Lyndsey",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/108827522"
+  },
+  {
+   "file": "photos/sandhill-crane/150496054.webp",
+   "by": "Patrick Hanly",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/150496054"
+  }
+ ],
+ "snow-goose": [
+  {
+   "file": "photos/snow-goose/68229616.webp",
+   "by": "Jeffrey Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/68229616"
+  },
+  {
+   "file": "photos/snow-goose/331743172.webp",
+   "by": "Tom Field",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/331743172"
+  },
+  {
+   "file": "photos/snow-goose/145219914.webp",
+   "by": "Gordon C. Snelling",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/145219914"
+  },
+  {
+   "file": "photos/snow-goose/420841851.webp",
+   "by": "gpete",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/420841851"
+  },
+  {
+   "file": "photos/snow-goose/18574960.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/18574960"
+  },
+  {
+   "file": "photos/snow-goose/257071188.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257071188"
+  },
+  {
+   "file": "photos/snow-goose/103575616.webp",
+   "by": "Mark Connolly",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/103575616"
+  },
+  {
+   "file": "photos/snow-goose/321274140.webp",
+   "by": "Dan Vickers",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/321274140"
+  }
+ ],
+ "rufous-hummingbird": [
+  {
+   "file": "photos/rufous-hummingbird/175103814.webp",
+   "by": "sprcrkwild",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/175103814"
+  },
+  {
+   "file": "photos/rufous-hummingbird/53745637.webp",
+   "by": "johnyochum",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/53745637"
+  },
+  {
+   "file": "photos/rufous-hummingbird/152479540.webp",
+   "by": "James M. Maley",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/152479540"
+  },
+  {
+   "file": "photos/rufous-hummingbird/349007138.webp",
+   "by": "John A Haskins",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/349007138"
+  },
+  {
+   "file": "photos/rufous-hummingbird/325280576.webp",
+   "by": "Kalvin Chan",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/325280576"
+  },
+  {
+   "file": "photos/rufous-hummingbird/333516637.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/333516637"
+  },
+  {
+   "file": "photos/rufous-hummingbird/33038461.webp",
+   "by": "Catherine C. Galley",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/33038461"
+  },
+  {
+   "file": "photos/rufous-hummingbird/98603463.webp",
+   "by": "John Rosford",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/98603463"
+  }
+ ],
+ "annas-hummingbird": [
+  {
+   "file": "photos/annas-hummingbird/359294980.webp",
+   "by": "Claude Lyneis",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/359294980"
+  },
+  {
+   "file": "photos/annas-hummingbird/183089160.webp",
+   "by": "Marcel_Pepin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/183089160"
+  },
+  {
+   "file": "photos/annas-hummingbird/413891788.webp",
+   "by": "Irene",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/413891788"
+  },
+  {
+   "file": "photos/annas-hummingbird/422621114.webp",
+   "by": "Ben",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/422621114"
+  },
+  {
+   "file": "photos/annas-hummingbird/265904396.webp",
+   "by": "David Rankin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/265904396"
+  },
+  {
+   "file": "photos/annas-hummingbird/250218495.webp",
+   "by": "William Walker",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/250218495"
+  },
+  {
+   "file": "photos/annas-hummingbird/419957884.webp",
+   "by": "Ben",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/419957884"
+  },
+  {
+   "file": "photos/annas-hummingbird/63070.webp",
+   "by": "Justin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/63070"
+  }
+ ],
+ "black-chinned-hummingbird": [
+  {
+   "file": "photos/black-chinned-hummingbird/286922534.webp",
+   "by": "John Rosford",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/286922534"
+  },
+  {
+   "file": "photos/black-chinned-hummingbird/41491906.webp",
+   "by": "Deborah Ann",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/41491906"
+  },
+  {
+   "file": "photos/black-chinned-hummingbird/291990173.webp",
+   "by": "Chris Conard",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/291990173"
+  },
+  {
+   "file": "photos/black-chinned-hummingbird/360090725.webp",
+   "by": "Colin Croft",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/360090725"
+  },
+  {
+   "file": "photos/black-chinned-hummingbird/57517921.webp",
+   "by": "Colin Croft",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/57517921"
+  },
+  {
+   "file": "photos/black-chinned-hummingbird/398559416.webp",
+   "by": "Jonathan Eisen",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/398559416"
+  },
+  {
+   "file": "photos/black-chinned-hummingbird/127955151.webp",
+   "by": "Colin Croft",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/127955151"
+  },
+  {
+   "file": "photos/black-chinned-hummingbird/69293061.webp",
+   "by": "Wendy McCrady",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/69293061"
+  }
+ ],
+ "brant": [
+  {
+   "file": "photos/brant/5529591.webp",
+   "by": "Donald Hobern",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/5529591"
+  },
+  {
+   "file": "photos/brant/74484779.webp",
+   "by": "Caroline Quinn",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/74484779"
+  },
+  {
+   "file": "photos/brant/1034950.webp",
+   "by": "Bill Keim",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/1034950"
+  },
+  {
+   "file": "photos/brant/9927777.webp",
+   "by": "Bill Keim",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/9927777"
+  },
+  {
+   "file": "photos/brant/256701022.webp",
+   "by": "Tyler Ekholm",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/256701022"
+  },
+  {
+   "file": "photos/brant/265589544.webp",
+   "by": "foxsu",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/265589544"
+  },
+  {
+   "file": "photos/brant/95547634.webp",
+   "by": "Andrey Gulivanov",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/95547634"
+  },
+  {
+   "file": "photos/brant/337720101.webp",
+   "by": "cappycollins",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/337720101"
+  }
+ ],
+ "shoveler": [
+  {
+   "file": "photos/shoveler/148516794.webp",
+   "by": "Kathy Richardson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/148516794"
+  },
+  {
+   "file": "photos/shoveler/332791188.webp",
+   "by": "Melanie Gaddy",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/332791188"
+  },
+  {
+   "file": "photos/shoveler/260555257.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/260555257"
+  },
+  {
+   "file": "photos/shoveler/328629527.webp",
+   "by": "sisor",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/328629527"
+  },
+  {
+   "file": "photos/shoveler/149431052.webp",
+   "by": "Robert Harris",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/149431052"
+  },
+  {
+   "file": "photos/shoveler/260650937.webp",
+   "by": "Laura Mae",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/260650937"
+  },
+  {
+   "file": "photos/shoveler/187831774.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/187831774"
+  },
+  {
+   "file": "photos/shoveler/63989157.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/63989157"
+  }
+ ],
+ "goldeneye": [
+  {
+   "file": "photos/goldeneye/337846149.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/337846149"
+  },
+  {
+   "file": "photos/goldeneye/257273777.webp",
+   "by": "Tom Kennedy",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/257273777"
+  },
+  {
+   "file": "photos/goldeneye/331472642.webp",
+   "by": "Brandon Johnson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/331472642"
+  },
+  {
+   "file": "photos/goldeneye/323275348.webp",
+   "by": "Arlo Sitimans",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/323275348"
+  },
+  {
+   "file": "photos/goldeneye/194077804.webp",
+   "by": "Raven (Vesper) Dandridge",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/194077804"
+  },
+  {
+   "file": "photos/goldeneye/259377654.webp",
+   "by": "Amber M. King",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/259377654"
+  },
+  {
+   "file": "photos/goldeneye/255449386.webp",
+   "by": "David Dodd",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/255449386"
+  },
+  {
+   "file": "photos/goldeneye/9218238.webp",
+   "by": "David Hueholt",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/9218238"
+  }
+ ],
+ "collared-dove": [
+  {
+   "file": "photos/collared-dove/105999052.webp",
+   "by": "Alina Martin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/105999052"
+  },
+  {
+   "file": "photos/collared-dove/266275522.webp",
+   "by": "Karen Guin",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/266275522"
+  },
+  {
+   "file": "photos/collared-dove/105185119.webp",
+   "by": "sudomir",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/105185119"
+  },
+  {
+   "file": "photos/collared-dove/14120796.webp",
+   "by": "Bobby McCabe",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/14120796"
+  },
+  {
+   "file": "photos/collared-dove/103443667.webp",
+   "by": "ncb1221",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/103443667"
+  },
+  {
+   "file": "photos/collared-dove/370819049.webp",
+   "by": "Ken Clark",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/370819049"
+  },
+  {
+   "file": "photos/collared-dove/12378452.webp",
+   "by": "alicia penney",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/12378452"
+  },
+  {
+   "file": "photos/collared-dove/140183491.webp",
+   "by": "Josiah Londerée",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/140183491"
+  }
+ ],
+ "pigeon": [
+  {
+   "file": "photos/pigeon/186666.webp",
+   "by": "Matt Muir",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/186666"
+  },
+  {
+   "file": "photos/pigeon/84350011.webp",
+   "by": "Cole Shoemaker",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/84350011"
+  },
+  {
+   "file": "photos/pigeon/333204378.webp",
+   "by": "Kevin Anderson",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/333204378"
+  },
+  {
+   "file": "photos/pigeon/111775993.webp",
+   "by": "Josiah Londerée",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/111775993"
+  },
+  {
+   "file": "photos/pigeon/105241906.webp",
+   "by": "Nonbinary-Naturalist",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/105241906"
+  },
+  {
+   "file": "photos/pigeon/261549294.webp",
+   "by": "Miguel A. Paixão",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/261549294"
+  },
+  {
+   "file": "photos/pigeon/142178367.webp",
+   "by": "Ken Carman",
+   "license": "CC0",
+   "source": "https://www.inaturalist.org/observations/142178367"
+  },
+  {
+   "file": "photos/pigeon/387252570.webp",
+   "by": "Emily Summerbell",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/observations/387252570"
+  }
+ ]
+}

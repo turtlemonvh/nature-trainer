@@ -3,7 +3,7 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup, progress, peek, byPlayed } from './store.js';
 import { head, plant, butterfly, dragonfly } from './cartoon.js';
 
-const VERSION = '0.5.0', PLACES = ['flowers', 'herps']; // in the order a new gardener sees them
+const VERSION = '0.6.0', PLACES = ['flowers', 'herps', 'birds']; // in the order a new gardener sees them
 const packs = {}; // place id -> its pack, with byId, photos and base
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, back = null;
@@ -71,7 +71,7 @@ function petals(n = 28) {
 }
 
 // ---- who's playing
-const BADGES = ['sunflower', 'rose', 'daisy', 'pansy', 'tulip', 'zinnia', 'iris', 'daffodil', 'hibiscus', 'hydrangea', 'green-tree-frog', 'box-turtle', 'copperhead', 'red-eft', 'green-anole'];
+const BADGES = ['sunflower', 'rose', 'daisy', 'pansy', 'tulip', 'zinnia', 'iris', 'daffodil', 'hibiscus', 'hydrangea', 'green-tree-frog', 'box-turtle', 'copperhead', 'red-eft', 'green-anole', 'cardinal', 'bluebird', 'barred-owl', 'ruby-throated-hummingbird', 'mallard'];
 const nameOf = id => PLACES.map(k => packs[k].byId[id]).find(Boolean).name;
 const count = (p, id) => `${E.blooms(peek(p, id))} ${packs[id].words.done}`;
 function people() {
@@ -117,7 +117,7 @@ function map(hello) {
   if (hello && !me.reads) A.say(say);
 }
 
-// ---- a place: the garden, the herp house
+// ---- a place: the garden, the herp house, the aviary
 function garden(hello) {
   back = () => map(); const t = now(), pc = E.pace(my, t), n = pack.items.length;
   const review = pack.items.filter(x => E.thirsty(F(x.id), t)).length;
@@ -359,7 +359,7 @@ function about(from) {
   const part = (title, ...body) => h('section', { class: 'card' }, h('h2', null, title), ...body), p = (...t) => h('p', null, ...t);
   show('about', topbar('About Nature Trainer', back),
     p('Nature Trainer helps kids learn to recognize the real plants and animals around them. It is free, with no ads and no accounts.'),
-    part('What kids learn', p(`In the garden, ${packs.flowers.items.length} flowers, from popular garden plants to a few wildflowers. In the herp house, ${packs.herps.items.length} snakes, frogs, turtles, lizards, salamanders and crocodiles. (A herp is a reptile or an amphibian.) Most can be found in the Southeast US. A few from farther away are there because they look so much like ours.`),
+    part('What kids learn', p(`In the garden, ${packs.flowers.items.length} flowers, from popular garden plants to a few wildflowers. In the herp house, ${packs.herps.items.length} snakes, frogs, turtles, lizards, salamanders and crocodiles. (A herp is a reptile or an amphibian.) Most can be found in the Southeast US. A few from farther away are there because they look so much like ours. In the aviary, ${packs.birds.items.length} birds, from backyard songbirds to hawks, owls and ducks.`),
       p('Each one has many photos, so kids learn the real thing and not one picture. There are four games, and anything that gets mixed up comes back for more practice.'),
       p('Questions are read aloud, so kids who can\'t read yet can play too. The Field Guide tells how to spot each one and how it differs from its lookalikes.')),
     part('For grown-ups', p('Pick a player and a place, then tap the gear at the top. You can change the voice, sounds, reading level and goals, and see what your child knows well. Each place has its own goal.'),
@@ -384,14 +384,18 @@ async function goOffline() {
   try {
     await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready;
     if (!navigator.serviceWorker.controller) await Promise.race([new Promise(r => navigator.serviceWorker.addEventListener('controllerchange', r, { once: true })), wait(4000)]);
-    const code = ['./', 'css/style.css', ...['main', 'engine', 'audio', 'store', 'cartoon', 'herps'].map(f => `js/${f}.js`), 'manifest.webmanifest', 'credits.html', 'audio/index.json', 'icons/icon.svg',
+    const code = ['./', 'css/style.css', ...['main', 'engine', 'audio', 'store', 'cartoon', 'herps', 'birds'].map(f => `js/${f}.js`), 'manifest.webmanifest', 'credits.html', 'audio/index.json', 'icons/icon.svg',
       ...PLACES.flatMap(id => ['pack.json', 'photos.json', 'audio/index.json'].map(f => packs[id].base + f)), ...['Grandstander-700', 'AtkinsonHyperlegible-400', 'AtkinsonHyperlegible-700'].map(f => `fonts/${f}.woff2`), ...A.urls('ui')];
     const all = [...(kept.size ? [] : [...code, ...PLACES.map(id => A.url(id + '.place'))]), ...places.flatMap(id => [...A.urls(id), ...Object.values(packs[id].photos).flat().map(p => packs[id].base + p.file)])], total = all.length; let n = 0;
-    // Four at a time. A file that fails goes round again, up to three tries: one hiccup shouldn't spoil the whole copy.
-    const get = async u => { try { const r = await fetch(u); if (!r.ok) return false; await r.arrayBuffer(); return true; } catch { return false; } };
+    // Four at a time. A file that fails goes round again, after a longer and longer wait: the site limits how much one
+    // home can download at once (error 429), so when it says that, everything stops until the wait is over.
+    let slow = false;
+    const get = async u => { if (slow) return false; try { const r = await fetch(u); if (r.status === 429) slow = true; if (!r.ok) return false; await r.arrayBuffer(); return true; } catch { return false; } };
     let work = all;
-    for (let t = 0; t < 3 && work.length; t++) {
-      if (t) await wait(2000 * t);
+    for (const pause of [0, 2, 5, 60, 120, 300, 600]) {
+      if (!work.length || (pause > 5 && !slow)) break;
+      if (pause > 5) set(`Saving for offline: ${Math.round(n / total * 100)}%. Taking a short break, then it carries on.`);
+      await wait(pause * 1000); slow = false;
       const again = []; await Promise.all(Array.from({ length: 4 }, async () => { for (let u; (u = work.shift());) { if (!await get(u)) again.push(u); else if (++n % 20 === 0) set(`Saving for offline: ${Math.round(n / total * 100)}%`); } })); work = again;
     }
     if (!work.length) places.forEach(id => kept.add(id));

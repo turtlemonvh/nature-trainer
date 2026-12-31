@@ -1,0 +1,2786 @@
+{
+"birds.place": [
+"birds.place-5a6a5031.mp3",
+"The aviary."
+],
+"birds.bloom": [
+"birds.bloom-09c01c6e.mp3",
+"It landed! A new bird in your aviary!"
+],
+"birds.butterfly": [
+"birds.butterfly-bb6e0b9c.mp3",
+"You remembered! A dragonfly came to visit."
+],
+"birds.same": [
+"birds.same-e5077122.mp3",
+"They're the same bird!"
+],
+"birds.home": [
+"birds.home-35d33a76.mp3",
+"Welcome to your aviary! Tap the big button to play."
+],
+"birds.match": [
+"birds.match-aa78ae00.mp3",
+"Match Up. Find two pictures of the same bird."
+],
+"birds.twins": [
+"birds.twins-9e1ba22e.mp3",
+"Tricky Twins. Sort two birds that look alike."
+],
+"birds.guide": [
+"birds.guide-f3f6cd4b.mp3",
+"Field guide. Tap a bird to learn about it."
+],
+"birds.whatis": [
+"birds.whatis-a008213b.mp3",
+"What bird is this?"
+],
+"birds.done": [
+"birds.done-42fee911.mp3",
+"All done! Look who is getting closer!"
+],
+"birds.safe": [
+"birds.safe-d20387ad.mp3",
+"Watch birds from a few steps away, and leave nests and eggs alone."
+],
+"cardinal.find0": [
+"cardinal.find0-c4ca1b84.mp3",
+"Find the cardinal."
+],
+"cardinal.name0": [
+"cardinal.name0-77e0b7c9.mp3",
+"Cardinal."
+],
+"cardinal.find1": [
+"cardinal.find1-6e40c326.mp3",
+"Find the redbird."
+],
+"cardinal.name1": [
+"cardinal.name1-f65f3cae.mp3",
+"Redbird."
+],
+"cardinal.is": [
+"cardinal.is-d824a2cd.mp3",
+"That's a cardinal."
+],
+"cardinal.meet": [
+"cardinal.meet-f313c39d.mp3",
+"Meet the cardinal!"
+],
+"cardinal.spot": [
+"cardinal.spot-1885477e.mp3",
+"Look for a pointy crest and a thick orange beak with black around it. Males are bright red. Females are tan, with red on the wings and tail."
+],
+"cardinal.intro": [
+"cardinal.intro-085d8cf3.mp3",
+"Cardinal. Some people call it redbird."
+],
+"cardinal.fact": [
+"cardinal.fact-4b7d8dd0.mp3",
+"Most songbirds leave the singing to the males, but female cardinals sing too."
+],
+"cardinal.vs.summer-tanager": [
+"cardinal.vs.summer-tanager-ee033c1f.mp3",
+"A cardinal has a pointy crest and black around its beak. A summer tanager is red too, but it has a smooth head and a plain pale face."
+],
+"cardinal.vs.scarlet-tanager": [
+"cardinal.vs.scarlet-tanager-29fd492b.mp3",
+"A cardinal has a crest and red wings. A scarlet tanager has a smooth head and black wings."
+],
+"cardinal.vs.house-finch": [
+"cardinal.vs.house-finch-9a83cbb7.mp3",
+"A cardinal is red all over, with a tall crest. A house finch is small and streaky, with red on the head and chest."
+],
+"cardinal.vs.cedar-waxwing": [
+"cardinal.vs.cedar-waxwing-6d513c3e.mp3",
+"Both have a crest! A female cardinal has a thick orange beak. A cedar waxwing has a black mask, a tiny black beak, and a yellow tip on its tail."
+],
+"blue-jay.find0": [
+"blue-jay.find0-37a4f898.mp3",
+"Find the blue jay."
+],
+"blue-jay.name0": [
+"blue-jay.name0-d017bd0c.mp3",
+"Blue jay."
+],
+"blue-jay.is": [
+"blue-jay.is-5866ac94.mp3",
+"That's a blue jay."
+],
+"blue-jay.meet": [
+"blue-jay.meet-699bf8d1.mp3",
+"Meet the blue jay!"
+],
+"blue-jay.spot": [
+"blue-jay.spot-4f6ff739.mp3",
+"Look for a blue crest, a black necklace, and white spots on blue wings."
+],
+"blue-jay.intro": [
+"blue-jay.intro-d017bd0c.mp3",
+"Blue jay."
+],
+"blue-jay.fact": [
+"blue-jay.fact-1380d4d7.mp3",
+"Blue jays bury acorns to eat later. The ones they forget can grow into oak trees!"
+],
+"blue-jay.vs.bluebird": [
+"blue-jay.vs.bluebird-ac27559c.mp3",
+"A blue jay is big, with a crest and a black necklace. A bluebird is small, with a round head and an orange chest."
+],
+"blue-jay.vs.kingfisher": [
+"blue-jay.vs.kingfisher-7d0c8a5f.mp3",
+"A blue jay has a short beak and a neat crest. A kingfisher has a long, heavy beak and a shaggy crest, and lives by water."
+],
+"robin.find0": [
+"robin.find0-f69828ff.mp3",
+"Find the robin."
+],
+"robin.name0": [
+"robin.name0-97c58875.mp3",
+"Robin."
+],
+"robin.find1": [
+"robin.find1-c048a1da.mp3",
+"Find the American robin."
+],
+"robin.name1": [
+"robin.name1-ddb407a0.mp3",
+"American robin."
+],
+"robin.is": [
+"robin.is-c75b2272.mp3",
+"That's a robin."
+],
+"robin.meet": [
+"robin.meet-a9f94eac.mp3",
+"Meet the robin!"
+],
+"robin.spot": [
+"robin.spot-01758942.mp3",
+"Look for an orange-red chest, a dark gray back, and a yellow beak. It runs, stops, and tilts its head."
+],
+"robin.intro": [
+"robin.intro-4ed949c1.mp3",
+"Robin. Some people call it American robin."
+],
+"robin.fact": [
+"robin.fact-27cb6bd8.mp3",
+"It tilts its head to look for worms. Its eyes are on the sides!"
+],
+"robin.vs.towhee": [
+"robin.vs.towhee-d1fd61c4.mp3",
+"A robin has an orange chest. A towhee has a dark chest and a white belly, with orange only on its sides."
+],
+"robin.vs.baltimore-oriole": [
+"robin.vs.baltimore-oriole-c6484833.mp3",
+"A robin is brick orange with a gray back. A Baltimore oriole is bright orange with a black head and back."
+],
+"bluebird.find0": [
+"bluebird.find0-b37d49ee.mp3",
+"Find the bluebird."
+],
+"bluebird.name0": [
+"bluebird.name0-5b39d4a9.mp3",
+"Bluebird."
+],
+"bluebird.find1": [
+"bluebird.find1-18280fda.mp3",
+"Find the eastern bluebird."
+],
+"bluebird.name1": [
+"bluebird.name1-0cf1a425.mp3",
+"Eastern bluebird."
+],
+"bluebird.is": [
+"bluebird.is-40c13b3f.mp3",
+"That's a bluebird."
+],
+"bluebird.meet": [
+"bluebird.meet-ffab2fe1.mp3",
+"Meet the bluebird!"
+],
+"bluebird.spot": [
+"bluebird.spot-0d4c704d.mp3",
+"Look for a bright blue back, a rusty orange chest, and a white belly. It likes to sit up on wires and posts."
+],
+"bluebird.intro": [
+"bluebird.intro-7eca5e7d.mp3",
+"Bluebird. Some people call it eastern bluebird."
+],
+"bluebird.fact": [
+"bluebird.fact-874eee12.mp3",
+"Bluebirds move into nest boxes that people build for them."
+],
+"bluebird.vs.indigo-bunting": [
+"bluebird.vs.indigo-bunting-de8621f0.mp3",
+"A bluebird has an orange chest and a white belly. An indigo bunting is blue all over."
+],
+"bluebird.vs.robin": [
+"bluebird.vs.robin-7740ba1a.mp3",
+"A bluebird has a blue back. A robin is bigger, with a dark gray back."
+],
+"bluebird.vs.tree-swallow": [
+"bluebird.vs.tree-swallow-1721ed59.mp3",
+"A bluebird has an orange chest. A tree swallow is white underneath, from its chin to its tail."
+],
+"chickadee.find0": [
+"chickadee.find0-7bb40d1e.mp3",
+"Find the chickadee."
+],
+"chickadee.name0": [
+"chickadee.name0-21bf9a6c.mp3",
+"Chickadee."
+],
+"chickadee.find1": [
+"chickadee.find1-49eac40a.mp3",
+"Find the Carolina chickadee."
+],
+"chickadee.name1": [
+"chickadee.name1-6ba2be40.mp3",
+"Carolina chickadee."
+],
+"chickadee.is": [
+"chickadee.is-7959af8d.mp3",
+"That's a chickadee."
+],
+"chickadee.meet": [
+"chickadee.meet-d3b6eaa5.mp3",
+"Meet the chickadee!"
+],
+"chickadee.spot": [
+"chickadee.spot-e8890b6c.mp3",
+"Look for a tiny round bird with a black cap, a black bib, and white cheeks."
+],
+"chickadee.intro": [
+"chickadee.intro-7cec7e31.mp3",
+"Chickadee. Some people call it Carolina chickadee."
+],
+"chickadee.fact": [
+"chickadee.fact-b2d9003f.mp3",
+"It says its own name: chick-a-dee-dee-dee!"
+],
+"chickadee.vs.white-breasted-nuthatch": [
+"chickadee.vs.white-breasted-nuthatch-0c5792b5.mp3",
+"A chickadee has a black bib under its beak. A nuthatch has a white throat, and walks down trees headfirst."
+],
+"chickadee.vs.titmouse": [
+"chickadee.vs.titmouse-8c6abf41.mp3",
+"A chickadee has a black cap and bib. A titmouse is gray, with a pointy crest and no bib."
+],
+"chickadee.vs.brown-headed-nuthatch": [
+"chickadee.vs.brown-headed-nuthatch-0247b7ed.mp3",
+"A chickadee has a black cap and a long tail. A brown-headed nuthatch has a brown cap, a longer beak, and a stubby tail."
+],
+"goldfinch.find0": [
+"goldfinch.find0-46676af8.mp3",
+"Find the goldfinch."
+],
+"goldfinch.name0": [
+"goldfinch.name0-10e325f7.mp3",
+"Goldfinch."
+],
+"goldfinch.find1": [
+"goldfinch.find1-f6b3ff8a.mp3",
+"Find the American goldfinch."
+],
+"goldfinch.name1": [
+"goldfinch.name1-c11ba0aa.mp3",
+"American goldfinch."
+],
+"goldfinch.is": [
+"goldfinch.is-daace6b1.mp3",
+"That's a goldfinch."
+],
+"goldfinch.meet": [
+"goldfinch.meet-34be85b7.mp3",
+"Meet the goldfinch!"
+],
+"goldfinch.spot": [
+"goldfinch.spot-7e737db8.mp3",
+"In summer, males are lemon yellow with a black cap and black wings. In winter they turn plain olive brown. The beak is short and thick."
+],
+"goldfinch.intro": [
+"goldfinch.intro-ca128cf6.mp3",
+"Goldfinch. Some people call it American goldfinch."
+],
+"goldfinch.fact": [
+"goldfinch.fact-0c9852fc.mp3",
+"It bounces up and down when it flies, as if it were on a roller coaster."
+],
+"goldfinch.vs.yellow-warbler": [
+"goldfinch.vs.yellow-warbler-91148a77.mp3",
+"A goldfinch has black wings and a thick, cone-shaped beak. A yellow warbler has yellow wings and a thin beak."
+],
+"goldfinch.vs.pine-warbler": [
+"goldfinch.vs.pine-warbler-ede45f4a.mp3",
+"A goldfinch has a thick beak and black wings. A pine warbler has a thin beak and gray wings with two white bars."
+],
+"goldfinch.vs.baltimore-oriole": [
+"goldfinch.vs.baltimore-oriole-8d4b85b3.mp3",
+"A goldfinch is small and lemon yellow. A Baltimore oriole is bigger and orange, with a long, pointed beak."
+],
+"mallard.find0": [
+"mallard.find0-c79c18d5.mp3",
+"Find the mallard."
+],
+"mallard.name0": [
+"mallard.name0-a83e33a7.mp3",
+"Mallard."
+],
+"mallard.is": [
+"mallard.is-ef331523.mp3",
+"That's a mallard."
+],
+"mallard.meet": [
+"mallard.meet-344916d8.mp3",
+"Meet the mallard!"
+],
+"mallard.spot": [
+"mallard.spot-097a545a.mp3",
+"Males have a shiny green head, a yellow beak, and a white ring around the neck. Females are speckled brown. Both have a blue patch on the wing."
+],
+"mallard.intro": [
+"mallard.intro-a83e33a7.mp3",
+"Mallard."
+],
+"mallard.fact": [
+"mallard.fact-fc478f3e.mp3",
+"The loud quack comes from the females. Males make a soft, raspy sound."
+],
+"mallard.vs.shoveler": [
+"mallard.vs.shoveler-2d276783.mp3",
+"Look at the beak! A shoveler has a huge one, like a spoon. A mallard has a normal beak and a brown chest."
+],
+"mallard.vs.wood-duck": [
+"mallard.vs.wood-duck-37c2d24e.mp3",
+"A male mallard has a plain green head and a yellow beak. A male wood duck has white lines on his face and a red eye."
+],
+"red-tailed-hawk.find0": [
+"red-tailed-hawk.find0-47241fce.mp3",
+"Find the red-tailed hawk."
+],
+"red-tailed-hawk.name0": [
+"red-tailed-hawk.name0-945de421.mp3",
+"Red-tailed hawk."
+],
+"red-tailed-hawk.is": [
+"red-tailed-hawk.is-0caf968e.mp3",
+"That's a red-tailed hawk."
+],
+"red-tailed-hawk.meet": [
+"red-tailed-hawk.meet-a7bd7488.mp3",
+"Meet the red-tailed hawk!"
+],
+"red-tailed-hawk.spot": [
+"red-tailed-hawk.spot-13ef350a.mp3",
+"Look for a big, chunky hawk with a pale chest and a band of dark streaks across its belly. Grown-ups have a rusty red tail."
+],
+"red-tailed-hawk.intro": [
+"red-tailed-hawk.intro-945de421.mp3",
+"Red-tailed hawk."
+],
+"red-tailed-hawk.fact": [
+"red-tailed-hawk.fact-07774630.mp3",
+"When you hear an eagle scream in a movie, it is often really a red-tailed hawk!"
+],
+"red-tailed-hawk.vs.red-shouldered-hawk": [
+"red-tailed-hawk.vs.red-shouldered-hawk-f15fe8b0.mp3",
+"A red-tailed hawk has a pale chest with a streaky belt. A red-shouldered hawk has an orange chest, and white bands on a black tail."
+],
+"red-tailed-hawk.vs.osprey": [
+"red-tailed-hawk.vs.osprey-69ecb4a3.mp3",
+"A red-tailed hawk has a streaky belt on its belly. An osprey has a clean white belly, and a dark stripe through its eye."
+],
+"carolina-wren.find0": [
+"carolina-wren.find0-fb9f896c.mp3",
+"Find the Carolina wren."
+],
+"carolina-wren.name0": [
+"carolina-wren.name0-3202c40d.mp3",
+"Carolina wren."
+],
+"carolina-wren.is": [
+"carolina-wren.is-c5d6badc.mp3",
+"That's a Carolina wren."
+],
+"carolina-wren.meet": [
+"carolina-wren.meet-dc21880f.mp3",
+"Meet the Carolina wren!"
+],
+"carolina-wren.spot": [
+"carolina-wren.spot-791f85c6.mp3",
+"Look for a round, rusty brown bird with a bold white stripe over its eye. It holds its tail up high."
+],
+"carolina-wren.intro": [
+"carolina-wren.intro-3202c40d.mp3",
+"Carolina wren."
+],
+"carolina-wren.fact": [
+"carolina-wren.fact-2baaf9c8.mp3",
+"It is tiny but very loud. It may build its nest in a flowerpot or an old boot!"
+],
+"carolina-wren.vs.house-wren": [
+"carolina-wren.vs.house-wren-5b757d25.mp3",
+"A Carolina wren is rusty, with a bold white stripe over its eye. A house wren is smaller and plain brown."
+],
+"carolina-wren.vs.brown-thrasher": [
+"carolina-wren.vs.brown-thrasher-11c61bde.mp3",
+"A Carolina wren is small and round. A brown thrasher is long, with streaks on its chest and a very long tail."
+],
+"carolina-wren.vs.white-throated-sparrow": [
+"carolina-wren.vs.white-throated-sparrow-dfab250a.mp3",
+"A Carolina wren has a thin, curved beak and a plain back. A white-throated sparrow has a thick beak, and stripes on its back."
+],
+"ruby-throated-hummingbird.find0": [
+"ruby-throated-hummingbird.find0-b0a1fc37.mp3",
+"Find the ruby-throated hummingbird."
+],
+"ruby-throated-hummingbird.name0": [
+"ruby-throated-hummingbird.name0-e8d89b50.mp3",
+"Ruby-throated hummingbird."
+],
+"ruby-throated-hummingbird.is": [
+"ruby-throated-hummingbird.is-1e246bee.mp3",
+"That's a ruby-throated hummingbird."
+],
+"ruby-throated-hummingbird.meet": [
+"ruby-throated-hummingbird.meet-83077734.mp3",
+"Meet the ruby-throated hummingbird!"
+],
+"ruby-throated-hummingbird.spot": [
+"ruby-throated-hummingbird.spot-9c92dff3.mp3",
+"Look for a tiny bird with a shiny green back and a white belly. Males have a red throat that can look black in the shade."
+],
+"ruby-throated-hummingbird.intro": [
+"ruby-throated-hummingbird.intro-e8d89b50.mp3",
+"Ruby-throated hummingbird."
+],
+"ruby-throated-hummingbird.fact": [
+"ruby-throated-hummingbird.fact-769fef19.mp3",
+"Its heart can beat more than a thousand times in one minute."
+],
+"ruby-throated-hummingbird.vs.black-chinned-hummingbird": [
+"ruby-throated-hummingbird.vs.black-chinned-hummingbird-b6901e30.mp3",
+"These two are tricky, even for grown-ups! A male ruby-throated has a red throat. A male black-chinned has a black throat with a purple edge."
+],
+"ruby-throated-hummingbird.vs.rufous-hummingbird": [
+"ruby-throated-hummingbird.vs.rufous-hummingbird-29f08b19.mp3",
+"A ruby-throated hummingbird has a green back and a white belly. A male rufous hummingbird is orange, like a new penny."
+],
+"ruby-throated-hummingbird.vs.annas-hummingbird": [
+"ruby-throated-hummingbird.vs.annas-hummingbird-24652e34.mp3",
+"A male ruby-throated has red only on his throat. A male Anna's has pink on his throat and on top of his head."
+],
+"mockingbird.find0": [
+"mockingbird.find0-6de96ff0.mp3",
+"Find the mockingbird."
+],
+"mockingbird.name0": [
+"mockingbird.name0-d9b602af.mp3",
+"Mockingbird."
+],
+"mockingbird.find1": [
+"mockingbird.find1-52e5ae49.mp3",
+"Find the northern mockingbird."
+],
+"mockingbird.name1": [
+"mockingbird.name1-8bc5bec1.mp3",
+"Northern mockingbird."
+],
+"mockingbird.is": [
+"mockingbird.is-ad9464e0.mp3",
+"That's a mockingbird."
+],
+"mockingbird.meet": [
+"mockingbird.meet-28e214dc.mp3",
+"Meet the mockingbird!"
+],
+"mockingbird.spot": [
+"mockingbird.spot-bda5d8eb.mp3",
+"Look for a slim gray bird with a long tail. When it flies, white patches flash on its wings."
+],
+"mockingbird.intro": [
+"mockingbird.intro-91e0490c.mp3",
+"Mockingbird. Some people call it northern mockingbird."
+],
+"mockingbird.fact": [
+"mockingbird.fact-167a2381.mp3",
+"It copies other birds, and even car alarms! It may sing all night long."
+],
+"mockingbird.vs.catbird": [
+"mockingbird.vs.catbird-994812b3.mp3",
+"A mockingbird is pale gray with white wing patches. A catbird is dark gray all over, with a black cap."
+],
+"mockingbird.vs.brown-thrasher": [
+"mockingbird.vs.brown-thrasher-7cfba07e.mp3",
+"A mockingbird is gray, with a plain chest. A brown thrasher is reddish brown, with streaks on its chest."
+],
+"mockingbird.vs.mourning-dove": [
+"mockingbird.vs.mourning-dove-2c03443e.mp3",
+"A mockingbird is slim and gray, with white on its wings. A mourning dove is plump and tan, with a tiny head and black spots."
+],
+"titmouse.find0": [
+"titmouse.find0-aad41c3a.mp3",
+"Find the titmouse."
+],
+"titmouse.name0": [
+"titmouse.name0-2e16139e.mp3",
+"Titmouse."
+],
+"titmouse.find1": [
+"titmouse.find1-2b72a0cd.mp3",
+"Find the tufted titmouse."
+],
+"titmouse.name1": [
+"titmouse.name1-bf4f6032.mp3",
+"Tufted titmouse."
+],
+"titmouse.is": [
+"titmouse.is-9e83857e.mp3",
+"That's a titmouse."
+],
+"titmouse.meet": [
+"titmouse.meet-2c257183.mp3",
+"Meet the titmouse!"
+],
+"titmouse.spot": [
+"titmouse.spot-d1205cdb.mp3",
+"Look for a small gray bird with a pointy crest, big black eyes, and a peach patch on its side."
+],
+"titmouse.intro": [
+"titmouse.intro-6aced73e.mp3",
+"Titmouse. Some people call it tufted titmouse."
+],
+"titmouse.fact": [
+"titmouse.fact-ed704fc8.mp3",
+"It pulls hair from sleeping animals to make its nest soft!"
+],
+"titmouse.vs.cedar-waxwing": [
+"titmouse.vs.cedar-waxwing-d45c2901.mp3",
+"A titmouse is gray, with a plain face. A cedar waxwing is tan, with a black mask and a yellow tail tip."
+],
+"canada-goose.find0": [
+"canada-goose.find0-e17e4319.mp3",
+"Find the Canada goose."
+],
+"canada-goose.name0": [
+"canada-goose.name0-f28eb911.mp3",
+"Canada goose."
+],
+"canada-goose.is": [
+"canada-goose.is-e5093e10.mp3",
+"That's a Canada goose."
+],
+"canada-goose.meet": [
+"canada-goose.meet-486d02fd.mp3",
+"Meet the Canada goose!"
+],
+"canada-goose.spot": [
+"canada-goose.spot-04e04cd4.mp3",
+"Look for a long black neck and a white strap under the chin. The body is brown."
+],
+"canada-goose.intro": [
+"canada-goose.intro-f28eb911.mp3",
+"Canada goose."
+],
+"canada-goose.fact": [
+"canada-goose.fact-752c6fd4.mp3",
+"Geese take turns at the front of the V, because flying first is the hardest job."
+],
+"canada-goose.vs.brant": [
+"canada-goose.vs.brant-b3dd0804.mp3",
+"A Canada goose has a white strap under its chin. A brant is smaller, with a black face and a little white necklace."
+],
+"canada-goose.vs.snow-goose": [
+"canada-goose.vs.snow-goose-2090ce01.mp3",
+"A Canada goose has a black neck and a black beak. A snow goose has a white head and a pink beak."
+],
+"red-bellied-woodpecker.find0": [
+"red-bellied-woodpecker.find0-80128636.mp3",
+"Find the red-bellied woodpecker."
+],
+"red-bellied-woodpecker.name0": [
+"red-bellied-woodpecker.name0-6a025f32.mp3",
+"Red-bellied woodpecker."
+],
+"red-bellied-woodpecker.is": [
+"red-bellied-woodpecker.is-7ee1e036.mp3",
+"That's a red-bellied woodpecker."
+],
+"red-bellied-woodpecker.meet": [
+"red-bellied-woodpecker.meet-a8143a73.mp3",
+"Meet the red-bellied woodpecker!"
+],
+"red-bellied-woodpecker.spot": [
+"red-bellied-woodpecker.spot-28b53d50.mp3",
+"Look for black and white stripes across the back, like a zebra. Red runs over the top of its head and down its neck. The face is plain tan."
+],
+"red-bellied-woodpecker.intro": [
+"red-bellied-woodpecker.intro-6a025f32.mp3",
+"Red-bellied woodpecker."
+],
+"red-bellied-woodpecker.fact": [
+"red-bellied-woodpecker.fact-428da0d5.mp3",
+"The red on its belly is so pale that you may never see it."
+],
+"red-bellied-woodpecker.vs.red-headed-woodpecker": [
+"red-bellied-woodpecker.vs.red-headed-woodpecker-ecac2b6c.mp3",
+"A red-bellied woodpecker has a tan face, with red only on top and behind. A red-headed woodpecker has a head that is red all over."
+],
+"red-bellied-woodpecker.vs.flicker": [
+"red-bellied-woodpecker.vs.flicker-38720703.mp3",
+"A red-bellied woodpecker has a plain belly. A flicker is brown, with a spotted belly and a black bib."
+],
+"mourning-dove.find0": [
+"mourning-dove.find0-62972aed.mp3",
+"Find the mourning dove."
+],
+"mourning-dove.name0": [
+"mourning-dove.name0-2ff49a17.mp3",
+"Mourning dove."
+],
+"mourning-dove.is": [
+"mourning-dove.is-de2f3397.mp3",
+"That's a mourning dove."
+],
+"mourning-dove.meet": [
+"mourning-dove.meet-4d3c1a9b.mp3",
+"Meet the mourning dove!"
+],
+"mourning-dove.spot": [
+"mourning-dove.spot-72f7e339.mp3",
+"Look for a smooth, soft brown bird with a small head, black spots on its wings, and a long pointed tail."
+],
+"mourning-dove.intro": [
+"mourning-dove.intro-2ff49a17.mp3",
+"Mourning dove."
+],
+"mourning-dove.fact": [
+"mourning-dove.fact-0d1fa388.mp3",
+"Its wings whistle when it takes off."
+],
+"mourning-dove.vs.collared-dove": [
+"mourning-dove.vs.collared-dove-d1a0092d.mp3",
+"A mourning dove has black spots and a pointed tail. A collared dove is paler, with a black line on its neck and a square tail."
+],
+"mourning-dove.vs.pigeon": [
+"mourning-dove.vs.pigeon-0becfba8.mp3",
+"A mourning dove is slim and tan. A pigeon is chunky, with a shiny neck, and often two black bars on each wing."
+],
+"mourning-dove.vs.kestrel": [
+"mourning-dove.vs.kestrel-0ef0a0ce.mp3",
+"Both sit on wires! A mourning dove has a tiny head and a plain face. A kestrel has a hooked beak and dark stripes on its face."
+],
+"great-blue-heron.find0": [
+"great-blue-heron.find0-95e14ec0.mp3",
+"Find the great blue heron."
+],
+"great-blue-heron.name0": [
+"great-blue-heron.name0-074f9662.mp3",
+"Great blue heron."
+],
+"great-blue-heron.is": [
+"great-blue-heron.is-d01f760c.mp3",
+"That's a great blue heron."
+],
+"great-blue-heron.meet": [
+"great-blue-heron.meet-42667d6d.mp3",
+"Meet the great blue heron!"
+],
+"great-blue-heron.spot": [
+"great-blue-heron.spot-d3f36035.mp3",
+"Look for a very tall gray-blue bird with a long neck and a black stripe over its eye. It stands as still as a statue."
+],
+"great-blue-heron.intro": [
+"great-blue-heron.intro-074f9662.mp3",
+"Great blue heron."
+],
+"great-blue-heron.fact": [
+"great-blue-heron.fact-d0b9dacd.mp3",
+"It flies with its neck folded into an S."
+],
+"great-blue-heron.vs.sandhill-crane": [
+"great-blue-heron.vs.sandhill-crane-25965153.mp3",
+"A great blue heron has a black stripe over its eye. A sandhill crane has a red forehead and a fluffy back end."
+],
+"great-blue-heron.vs.green-heron": [
+"great-blue-heron.vs.green-heron-b225b420.mp3",
+"A great blue heron is as tall as a kid. A green heron is about as big as a crow, with short legs."
+],
+"barred-owl.find0": [
+"barred-owl.find0-8cbe9b8f.mp3",
+"Find the barred owl."
+],
+"barred-owl.name0": [
+"barred-owl.name0-8b928bd8.mp3",
+"Barred owl."
+],
+"barred-owl.is": [
+"barred-owl.is-8438b869.mp3",
+"That's a barred owl."
+],
+"barred-owl.meet": [
+"barred-owl.meet-cb0d1cfe.mp3",
+"Meet the barred owl!"
+],
+"barred-owl.spot": [
+"barred-owl.spot-0a9fc5d9.mp3",
+"Look for a round head with no ear tufts, big dark brown eyes, and brown streaks down its belly."
+],
+"barred-owl.intro": [
+"barred-owl.intro-8b928bd8.mp3",
+"Barred owl."
+],
+"barred-owl.fact": [
+"barred-owl.fact-c1822844.mp3",
+"It hoots: who cooks for you? Who cooks for you all?"
+],
+"barred-owl.vs.great-horned-owl": [
+"barred-owl.vs.great-horned-owl-9e4054a1.mp3",
+"A barred owl has a round head and brown eyes. A great horned owl has tall ear tufts and yellow eyes."
+],
+"barred-owl.vs.barn-owl": [
+"barred-owl.vs.barn-owl-93e56240.mp3",
+"A barred owl has a gray-brown face with rings, and a streaky belly. A barn owl has a white face shaped like a heart."
+],
+"house-finch.find0": [
+"house-finch.find0-e3c1751b.mp3",
+"Find the house finch."
+],
+"house-finch.name0": [
+"house-finch.name0-2e95dc01.mp3",
+"House finch."
+],
+"house-finch.is": [
+"house-finch.is-40369527.mp3",
+"That's a house finch."
+],
+"house-finch.meet": [
+"house-finch.meet-406d84eb.mp3",
+"Meet the house finch!"
+],
+"house-finch.spot": [
+"house-finch.spot-c0f22830.mp3",
+"Males have a red forehead and chest, and brown streaks on the belly. Females are plain brown and streaky."
+],
+"house-finch.intro": [
+"house-finch.intro-2e95dc01.mp3",
+"House finch."
+],
+"house-finch.fact": [
+"house-finch.fact-d12031e0.mp3",
+"The red comes from the food it eats."
+],
+"house-finch.vs.purple-finch": [
+"house-finch.vs.purple-finch-902b0f6d.mp3",
+"A house finch has brown streaks on its belly, and red mostly in front. A purple finch looks dipped in raspberry juice, even on its back."
+],
+"house-finch.vs.song-sparrow": [
+"house-finch.vs.song-sparrow-ef2b07f0.mp3",
+"A female house finch has a plain face and blurry streaks. A song sparrow has stripes on its face, and often one dark spot on its chest."
+],
+"downy-woodpecker.find0": [
+"downy-woodpecker.find0-96389ac6.mp3",
+"Find the downy woodpecker."
+],
+"downy-woodpecker.name0": [
+"downy-woodpecker.name0-68ef7c10.mp3",
+"Downy woodpecker."
+],
+"downy-woodpecker.is": [
+"downy-woodpecker.is-ad39b536.mp3",
+"That's a downy woodpecker."
+],
+"downy-woodpecker.meet": [
+"downy-woodpecker.meet-5e3dda00.mp3",
+"Meet the downy woodpecker!"
+],
+"downy-woodpecker.spot": [
+"downy-woodpecker.spot-11544bae.mp3",
+"Look for a very small woodpecker with a white stripe down its back and a tiny beak. Males have a red spot on the back of the head."
+],
+"downy-woodpecker.intro": [
+"downy-woodpecker.intro-68ef7c10.mp3",
+"Downy woodpecker."
+],
+"downy-woodpecker.fact": [
+"downy-woodpecker.fact-c5a7612e.mp3",
+"It can hang upside down from a twig to look for bugs."
+],
+"downy-woodpecker.vs.hairy-woodpecker": [
+"downy-woodpecker.vs.hairy-woodpecker-82724fd2.mp3",
+"Look at the beak! A downy woodpecker has a tiny one. A hairy woodpecker has a long one, almost as long as its head."
+],
+"downy-woodpecker.vs.red-bellied-woodpecker": [
+"downy-woodpecker.vs.red-bellied-woodpecker-b0ee9a1a.mp3",
+"A downy woodpecker has a white stripe down its back. A red-bellied woodpecker has zebra stripes across its back."
+],
+"crow.find0": [
+"crow.find0-48c16a0a.mp3",
+"Find the crow."
+],
+"crow.name0": [
+"crow.name0-4159e3b8.mp3",
+"Crow."
+],
+"crow.find1": [
+"crow.find1-cd489d49.mp3",
+"Find the American crow."
+],
+"crow.name1": [
+"crow.name1-8f769358.mp3",
+"American crow."
+],
+"crow.is": [
+"crow.is-c6b801db.mp3",
+"That's a crow."
+],
+"crow.meet": [
+"crow.meet-66a3fa48.mp3",
+"Meet the crow!"
+],
+"crow.spot": [
+"crow.spot-bd388f33.mp3",
+"Look for a big bird that is black all over, even its beak and legs. It says caw!"
+],
+"crow.intro": [
+"crow.intro-c7aaa958.mp3",
+"Crow. Some people call it American crow."
+],
+"crow.fact": [
+"crow.fact-0163e679.mp3",
+"Crows can remember the faces of people."
+],
+"crow.vs.grackle": [
+"crow.vs.grackle-130f3945.mp3",
+"A crow is big, with dark eyes and a short tail. A grackle is slimmer, with yellow eyes, a long tail, and shiny colors."
+],
+"wood-duck.find0": [
+"wood-duck.find0-f0a19a3d.mp3",
+"Find the wood duck."
+],
+"wood-duck.name0": [
+"wood-duck.name0-64a11d3c.mp3",
+"Wood duck."
+],
+"wood-duck.is": [
+"wood-duck.is-4ca03f01.mp3",
+"That's a wood duck."
+],
+"wood-duck.meet": [
+"wood-duck.meet-a5bc2fde.mp3",
+"Meet the wood duck!"
+],
+"wood-duck.spot": [
+"wood-duck.spot-f748e54c.mp3",
+"Males have a green head that looks painted, with white lines and a red eye. Females are gray-brown, with a white teardrop around the eye."
+],
+"wood-duck.intro": [
+"wood-duck.intro-64a11d3c.mp3",
+"Wood duck."
+],
+"wood-duck.fact": [
+"wood-duck.fact-bf8cf71c.mp3",
+"Ducklings jump out of a nest high in a tree when they are one day old!"
+],
+"wood-duck.vs.hooded-merganser": [
+"wood-duck.vs.hooded-merganser-445ce712.mp3",
+"A wood duck has a smooth crest that lies flat. A hooded merganser has a fan on its head that opens up, and a thin beak."
+],
+"red-winged-blackbird.find0": [
+"red-winged-blackbird.find0-aa5844fb.mp3",
+"Find the red-winged blackbird."
+],
+"red-winged-blackbird.name0": [
+"red-winged-blackbird.name0-e6bc8b8c.mp3",
+"Red-winged blackbird."
+],
+"red-winged-blackbird.is": [
+"red-winged-blackbird.is-b044aa76.mp3",
+"That's a red-winged blackbird."
+],
+"red-winged-blackbird.meet": [
+"red-winged-blackbird.meet-f3716dee.mp3",
+"Meet the red-winged blackbird!"
+],
+"red-winged-blackbird.spot": [
+"red-winged-blackbird.spot-fbfcf8fc.mp3",
+"Males are black, with a red and yellow patch on each shoulder. Females are brown and streaky."
+],
+"red-winged-blackbird.intro": [
+"red-winged-blackbird.intro-e6bc8b8c.mp3",
+"Red-winged blackbird."
+],
+"red-winged-blackbird.fact": [
+"red-winged-blackbird.fact-1bfece50.mp3",
+"He puffs up his red patches to say: this is my marsh!"
+],
+"red-winged-blackbird.vs.starling": [
+"red-winged-blackbird.vs.starling-84c63a44.mp3",
+"A male red-winged blackbird has red and yellow shoulders. A starling has a pointed beak, and often white dots."
+],
+"turkey-vulture.find0": [
+"turkey-vulture.find0-a41dc69e.mp3",
+"Find the turkey vulture."
+],
+"turkey-vulture.name0": [
+"turkey-vulture.name0-7d11e507.mp3",
+"Turkey vulture."
+],
+"turkey-vulture.find1": [
+"turkey-vulture.find1-dad2bfba.mp3",
+"Find the buzzard."
+],
+"turkey-vulture.name1": [
+"turkey-vulture.name1-a0243e34.mp3",
+"Buzzard."
+],
+"turkey-vulture.is": [
+"turkey-vulture.is-991e90c5.mp3",
+"That's a turkey vulture."
+],
+"turkey-vulture.meet": [
+"turkey-vulture.meet-1688d7b4.mp3",
+"Meet the turkey vulture!"
+],
+"turkey-vulture.spot": [
+"turkey-vulture.spot-af70d760.mp3",
+"Look for a big dark bird with a small, bare red head. It glides with its wings held up in a V, and tips from side to side."
+],
+"turkey-vulture.intro": [
+"turkey-vulture.intro-412607d4.mp3",
+"Turkey vulture. Some people call it buzzard."
+],
+"turkey-vulture.fact": [
+"turkey-vulture.fact-fe673979.mp3",
+"It can smell its food from high in the air."
+],
+"turkey-vulture.vs.black-vulture": [
+"turkey-vulture.vs.black-vulture-75b9483c.mp3",
+"A turkey vulture has a red head. A black vulture has a gray-black head, and white near the tips of its wings."
+],
+"white-breasted-nuthatch.find0": [
+"white-breasted-nuthatch.find0-c8131ac2.mp3",
+"Find the white-breasted nuthatch."
+],
+"white-breasted-nuthatch.name0": [
+"white-breasted-nuthatch.name0-7e3622fe.mp3",
+"White-breasted nuthatch."
+],
+"white-breasted-nuthatch.is": [
+"white-breasted-nuthatch.is-d306c4b2.mp3",
+"That's a white-breasted nuthatch."
+],
+"white-breasted-nuthatch.meet": [
+"white-breasted-nuthatch.meet-9b4c119f.mp3",
+"Meet the white-breasted nuthatch!"
+],
+"white-breasted-nuthatch.spot": [
+"white-breasted-nuthatch.spot-5e7d2383.mp3",
+"Look for a blue-gray back, a white face, and a dark cap. It walks down tree trunks headfirst!"
+],
+"white-breasted-nuthatch.intro": [
+"white-breasted-nuthatch.intro-7e3622fe.mp3",
+"White-breasted nuthatch."
+],
+"white-breasted-nuthatch.fact": [
+"white-breasted-nuthatch.fact-0c0045b4.mp3",
+"It pushes a nut into the bark, then hacks it open with its beak."
+],
+"white-breasted-nuthatch.vs.brown-headed-nuthatch": [
+"white-breasted-nuthatch.vs.brown-headed-nuthatch-cacdb871.mp3",
+"A white-breasted nuthatch has a white face and a black or gray cap. A brown-headed nuthatch is smaller, and its brown cap comes down to its eyes."
+],
+"towhee.find0": [
+"towhee.find0-7acb2512.mp3",
+"Find the towhee."
+],
+"towhee.name0": [
+"towhee.name0-8a364bbc.mp3",
+"Towhee."
+],
+"towhee.find1": [
+"towhee.find1-1a52a383.mp3",
+"Find the eastern towhee."
+],
+"towhee.name1": [
+"towhee.name1-a4d646d4.mp3",
+"Eastern towhee."
+],
+"towhee.is": [
+"towhee.is-2c148236.mp3",
+"That's a towhee."
+],
+"towhee.meet": [
+"towhee.meet-557c1d14.mp3",
+"Meet the towhee!"
+],
+"towhee.spot": [
+"towhee.spot-f36dd249.mp3",
+"Males have a black head and back, rusty orange sides, and a white belly. Females are brown where he is black."
+],
+"towhee.intro": [
+"towhee.intro-de918260.mp3",
+"Towhee. Some people call it eastern towhee."
+],
+"towhee.fact": [
+"towhee.fact-00b025c0.mp3",
+"It says: drink your tea!"
+],
+"towhee.vs.catbird": [
+"towhee.vs.catbird-b5b9ebde.mp3",
+"A towhee has orange sides and a white belly. A catbird is plain gray, with a black cap."
+],
+"indigo-bunting.find0": [
+"indigo-bunting.find0-e0bb07ba.mp3",
+"Find the indigo bunting."
+],
+"indigo-bunting.name0": [
+"indigo-bunting.name0-31f6d839.mp3",
+"Indigo bunting."
+],
+"indigo-bunting.is": [
+"indigo-bunting.is-e98aa523.mp3",
+"That's an indigo bunting."
+],
+"indigo-bunting.meet": [
+"indigo-bunting.meet-4956d382.mp3",
+"Meet the indigo bunting!"
+],
+"indigo-bunting.spot": [
+"indigo-bunting.spot-893e6faa.mp3",
+"In summer, males are blue all over, with a small beak. Females are plain brown."
+],
+"indigo-bunting.intro": [
+"indigo-bunting.intro-31f6d839.mp3",
+"Indigo bunting."
+],
+"indigo-bunting.fact": [
+"indigo-bunting.fact-db61ce35.mp3",
+"It flies at night, and uses the stars to find its way."
+],
+"indigo-bunting.vs.blue-grosbeak": [
+"indigo-bunting.vs.blue-grosbeak-f33aa584.mp3",
+"An indigo bunting has a small beak and plain wings. A blue grosbeak has a big, thick beak and rusty bars on its wings."
+],
+"painted-bunting.find0": [
+"painted-bunting.find0-b8c1110d.mp3",
+"Find the painted bunting."
+],
+"painted-bunting.name0": [
+"painted-bunting.name0-2439885d.mp3",
+"Painted bunting."
+],
+"painted-bunting.is": [
+"painted-bunting.is-346a57eb.mp3",
+"That's a painted bunting."
+],
+"painted-bunting.meet": [
+"painted-bunting.meet-1242961e.mp3",
+"Meet the painted bunting!"
+],
+"painted-bunting.spot": [
+"painted-bunting.spot-0f52fd5d.mp3",
+"Males have a blue head, a green back, and a red belly. Females and young birds are green all over."
+],
+"painted-bunting.intro": [
+"painted-bunting.intro-2439885d.mp3",
+"Painted bunting."
+],
+"painted-bunting.fact": [
+"painted-bunting.fact-33a8dfb8.mp3",
+"Its French name means the bird without equal."
+],
+"painted-bunting.vs.indigo-bunting": [
+"painted-bunting.vs.indigo-bunting-aa23cedd.mp3",
+"A painted bunting is blue, green and red. An indigo bunting is only blue."
+],
+"painted-bunting.vs.blue-grosbeak": [
+"painted-bunting.vs.blue-grosbeak-7a6576ae.mp3",
+"A painted bunting has a red belly. A blue grosbeak has a dark blue belly and rusty bars on its wings."
+],
+"painted-bunting.vs.summer-tanager": [
+"painted-bunting.vs.summer-tanager-7f6f06ef.mp3",
+"A painted bunting has a red belly and a blue head. A summer tanager is red all over."
+],
+"great-egret.find0": [
+"great-egret.find0-dc0fad70.mp3",
+"Find the great egret."
+],
+"great-egret.name0": [
+"great-egret.name0-030ddadc.mp3",
+"Great egret."
+],
+"great-egret.is": [
+"great-egret.is-390b84de.mp3",
+"That's a great egret."
+],
+"great-egret.meet": [
+"great-egret.meet-5c5c214c.mp3",
+"Meet the great egret!"
+],
+"great-egret.spot": [
+"great-egret.spot-c17d59c0.mp3",
+"Look for a tall white bird with a yellow beak and black legs. Its feet are black too."
+],
+"great-egret.intro": [
+"great-egret.intro-030ddadc.mp3",
+"Great egret."
+],
+"great-egret.fact": [
+"great-egret.fact-15eb42bb.mp3",
+"Long ago people hunted egrets for their fancy feathers. New laws saved them."
+],
+"great-egret.vs.snowy-egret": [
+"great-egret.vs.snowy-egret-c9c58618.mp3",
+"A great egret has a yellow beak and black feet. A snowy egret has a black beak and yellow feet."
+],
+"great-egret.vs.white-ibis": [
+"great-egret.vs.white-ibis-6fcd8b05.mp3",
+"A great egret has a straight yellow beak. A white ibis has a red beak that curves down."
+],
+"great-egret.vs.sandhill-crane": [
+"great-egret.vs.sandhill-crane-c8938b35.mp3",
+"A great egret is white, with a yellow beak. A sandhill crane is gray, with a red forehead."
+],
+"bald-eagle.find0": [
+"bald-eagle.find0-6a40a524.mp3",
+"Find the bald eagle."
+],
+"bald-eagle.name0": [
+"bald-eagle.name0-514c74d2.mp3",
+"Bald eagle."
+],
+"bald-eagle.is": [
+"bald-eagle.is-769bb711.mp3",
+"That's a bald eagle."
+],
+"bald-eagle.meet": [
+"bald-eagle.meet-4006b28d.mp3",
+"Meet the bald eagle!"
+],
+"bald-eagle.spot": [
+"bald-eagle.spot-ac367668.mp3",
+"Grown-ups have a white head, a white tail, and a big yellow beak. Young ones are brown all over for about four years."
+],
+"bald-eagle.intro": [
+"bald-eagle.intro-514c74d2.mp3",
+"Bald eagle."
+],
+"bald-eagle.fact": [
+"bald-eagle.fact-61a03d88.mp3",
+"An eagle nest can weigh as much as a car!"
+],
+"bald-eagle.vs.osprey": [
+"bald-eagle.vs.osprey-a9fd9398.mp3",
+"A bald eagle has a dark belly and a white head. An osprey has a white belly, and a dark stripe through its eye."
+],
+"bald-eagle.vs.turkey-vulture": [
+"bald-eagle.vs.turkey-vulture-9797433b.mp3",
+"An eagle holds its wings flat, like a board. A turkey vulture holds them up in a V, and wobbles."
+],
+"grackle.find0": [
+"grackle.find0-10f16734.mp3",
+"Find the grackle."
+],
+"grackle.name0": [
+"grackle.name0-7e3cb2ac.mp3",
+"Grackle."
+],
+"grackle.find1": [
+"grackle.find1-bf84fd34.mp3",
+"Find the common grackle."
+],
+"grackle.name1": [
+"grackle.name1-d4e34c76.mp3",
+"Common grackle."
+],
+"grackle.is": [
+"grackle.is-ab46570e.mp3",
+"That's a grackle."
+],
+"grackle.meet": [
+"grackle.meet-2b3deb45.mp3",
+"Meet the grackle!"
+],
+"grackle.spot": [
+"grackle.spot-f014ff82.mp3",
+"Look for a long tail, a yellow eye, and black feathers that shine purple and bronze in the sun."
+],
+"grackle.intro": [
+"grackle.intro-7d50ecf0.mp3",
+"Grackle. Some people call it common grackle."
+],
+"grackle.fact": [
+"grackle.fact-10eac15b.mp3",
+"It sounds like a squeaky, rusty gate."
+],
+"grackle.vs.starling": [
+"grackle.vs.starling-e8e70f0b.mp3",
+"A grackle has a long tail and yellow eyes. A starling has a short tail and dark eyes, and often white dots."
+],
+"grackle.vs.red-winged-blackbird": [
+"grackle.vs.red-winged-blackbird-bb41c977.mp3",
+"A grackle is shiny, with a yellow eye. A male red-winged blackbird has red and yellow shoulders, and a dark eye."
+],
+"pileated-woodpecker.find0": [
+"pileated-woodpecker.find0-fb0d9fb8.mp3",
+"Find the pileated woodpecker."
+],
+"pileated-woodpecker.name0": [
+"pileated-woodpecker.name0-478a9d2e.mp3",
+"Pileated woodpecker."
+],
+"pileated-woodpecker.is": [
+"pileated-woodpecker.is-9a499e02.mp3",
+"That's a pileated woodpecker."
+],
+"pileated-woodpecker.meet": [
+"pileated-woodpecker.meet-70a7f0e4.mp3",
+"Meet the pileated woodpecker!"
+],
+"pileated-woodpecker.spot": [
+"pileated-woodpecker.spot-a34a526f.mp3",
+"Look for a huge black woodpecker, almost as big as a crow, with a tall red crest and white stripes on its face."
+],
+"pileated-woodpecker.intro": [
+"pileated-woodpecker.intro-478a9d2e.mp3",
+"Pileated woodpecker."
+],
+"pileated-woodpecker.fact": [
+"pileated-woodpecker.fact-fe88a082.mp3",
+"It pecks holes shaped like rectangles, looking for ants."
+],
+"pileated-woodpecker.vs.red-headed-woodpecker": [
+"pileated-woodpecker.vs.red-headed-woodpecker-e54f1796.mp3",
+"A pileated woodpecker is huge, with a tall red crest and a striped face. A red-headed woodpecker has a round, all-red head."
+],
+"pileated-woodpecker.vs.crow": [
+"pileated-woodpecker.vs.crow-8635d388.mp3",
+"A pileated woodpecker has a red crest, and flashes white under its wings. A crow is black all over."
+],
+"catbird.find0": [
+"catbird.find0-d5089bd2.mp3",
+"Find the catbird."
+],
+"catbird.name0": [
+"catbird.name0-8e4b8099.mp3",
+"Catbird."
+],
+"catbird.find1": [
+"catbird.find1-50736541.mp3",
+"Find the gray catbird."
+],
+"catbird.name1": [
+"catbird.name1-f648740c.mp3",
+"Gray catbird."
+],
+"catbird.is": [
+"catbird.is-64af2cbd.mp3",
+"That's a catbird."
+],
+"catbird.meet": [
+"catbird.meet-064080bc.mp3",
+"Meet the catbird!"
+],
+"catbird.spot": [
+"catbird.spot-d6081387.mp3",
+"Look for a slim, dark gray bird with a black cap. Under its tail there is a rusty red patch."
+],
+"catbird.intro": [
+"catbird.intro-d3243b82.mp3",
+"Catbird. Some people call it gray catbird."
+],
+"catbird.fact": [
+"catbird.fact-9b940a55.mp3",
+"It meows like a cat!"
+],
+"great-horned-owl.find0": [
+"great-horned-owl.find0-48b36b82.mp3",
+"Find the great horned owl."
+],
+"great-horned-owl.name0": [
+"great-horned-owl.name0-f43a57ab.mp3",
+"Great horned owl."
+],
+"great-horned-owl.is": [
+"great-horned-owl.is-9dfc243e.mp3",
+"That's a great horned owl."
+],
+"great-horned-owl.meet": [
+"great-horned-owl.meet-332be9b1.mp3",
+"Meet the great horned owl!"
+],
+"great-horned-owl.spot": [
+"great-horned-owl.spot-b0f02260.mp3",
+"Look for a big owl with two tall ear tufts, big yellow eyes, and a white patch on its throat."
+],
+"great-horned-owl.intro": [
+"great-horned-owl.intro-f43a57ab.mp3",
+"Great horned owl."
+],
+"great-horned-owl.fact": [
+"great-horned-owl.fact-a101e720.mp3",
+"The tufts are only feathers. Its real ears are hidden on the sides of its head."
+],
+"great-horned-owl.vs.screech-owl": [
+"great-horned-owl.vs.screech-owl-82a49442.mp3",
+"Both have ear tufts and yellow eyes. A great horned owl is huge, with a white throat. A screech owl is about as tall as a coffee mug."
+],
+"osprey.find0": [
+"osprey.find0-1b8cb3fc.mp3",
+"Find the osprey."
+],
+"osprey.name0": [
+"osprey.name0-5b727135.mp3",
+"Osprey."
+],
+"osprey.is": [
+"osprey.is-7436e33a.mp3",
+"That's an osprey."
+],
+"osprey.meet": [
+"osprey.meet-02c7fda2.mp3",
+"Meet the osprey!"
+],
+"osprey.spot": [
+"osprey.spot-40259e5c.mp3",
+"Look for a brown back, a white belly, and a dark stripe through its eye. Its big nest is often on a pole over water."
+],
+"osprey.intro": [
+"osprey.intro-5b727135.mp3",
+"Osprey."
+],
+"osprey.fact": [
+"osprey.fact-9ad1f752.mp3",
+"It dives feet first and grabs fish. It carries each fish with the head pointing forward."
+],
+"summer-tanager.find0": [
+"summer-tanager.find0-f39ae705.mp3",
+"Find the summer tanager."
+],
+"summer-tanager.name0": [
+"summer-tanager.name0-1520d3e8.mp3",
+"Summer tanager."
+],
+"summer-tanager.is": [
+"summer-tanager.is-3ea877d7.mp3",
+"That's a summer tanager."
+],
+"summer-tanager.meet": [
+"summer-tanager.meet-03b0fd76.mp3",
+"Meet the summer tanager!"
+],
+"summer-tanager.spot": [
+"summer-tanager.spot-78ac17ed.mp3",
+"Males are red all over, with no crest and a pale beak. Females are mustard yellow."
+],
+"summer-tanager.intro": [
+"summer-tanager.intro-1520d3e8.mp3",
+"Summer tanager."
+],
+"summer-tanager.fact": [
+"summer-tanager.fact-a7a944e3.mp3",
+"It catches bees in the air, then rubs them on a branch to wipe off the sting."
+],
+"summer-tanager.vs.scarlet-tanager": [
+"summer-tanager.vs.scarlet-tanager-02ce8c8f.mp3",
+"Look at the wings! A summer tanager has red wings. A scarlet tanager has black wings."
+],
+"brown-thrasher.find0": [
+"brown-thrasher.find0-d2f3ad5a.mp3",
+"Find the brown thrasher."
+],
+"brown-thrasher.name0": [
+"brown-thrasher.name0-d815ef44.mp3",
+"Brown thrasher."
+],
+"brown-thrasher.is": [
+"brown-thrasher.is-5f3fdb2d.mp3",
+"That's a brown thrasher."
+],
+"brown-thrasher.meet": [
+"brown-thrasher.meet-18489682.mp3",
+"Meet the brown thrasher!"
+],
+"brown-thrasher.spot": [
+"brown-thrasher.spot-575ee564.mp3",
+"Look for a long, bright reddish brown bird with dark streaks on its chest, a yellow eye, and a very long tail."
+],
+"brown-thrasher.intro": [
+"brown-thrasher.intro-d815ef44.mp3",
+"Brown thrasher."
+],
+"brown-thrasher.fact": [
+"brown-thrasher.fact-76e0c18a.mp3",
+"It is the state bird of Georgia. It may know more than a thousand songs!"
+],
+"barn-swallow.find0": [
+"barn-swallow.find0-0992c82e.mp3",
+"Find the barn swallow."
+],
+"barn-swallow.name0": [
+"barn-swallow.name0-f80c3f13.mp3",
+"Barn swallow."
+],
+"barn-swallow.is": [
+"barn-swallow.is-1b5e0609.mp3",
+"That's a barn swallow."
+],
+"barn-swallow.meet": [
+"barn-swallow.meet-520601b5.mp3",
+"Meet the barn swallow!"
+],
+"barn-swallow.spot": [
+"barn-swallow.spot-60b43fbc.mp3",
+"Look for a dark blue back, a rusty throat, and a long tail with a deep fork."
+],
+"barn-swallow.intro": [
+"barn-swallow.intro-f80c3f13.mp3",
+"Barn swallow."
+],
+"barn-swallow.fact": [
+"barn-swallow.fact-eb1a8807.mp3",
+"It makes its nest from hundreds of little mouthfuls of mud."
+],
+"barn-swallow.vs.tree-swallow": [
+"barn-swallow.vs.tree-swallow-a197ad8a.mp3",
+"A barn swallow has a rusty throat and a long, forked tail. A tree swallow has a white throat and a short tail."
+],
+"barn-swallow.vs.bluebird": [
+"barn-swallow.vs.bluebird-4289c194.mp3",
+"A barn swallow has long, pointed wings and a forked tail. A bluebird is round, with a short tail."
+],
+"hooded-merganser.find0": [
+"hooded-merganser.find0-861b7e89.mp3",
+"Find the hooded merganser."
+],
+"hooded-merganser.name0": [
+"hooded-merganser.name0-7a6e1108.mp3",
+"Hooded merganser."
+],
+"hooded-merganser.is": [
+"hooded-merganser.is-dc9f4023.mp3",
+"That's a hooded merganser."
+],
+"hooded-merganser.meet": [
+"hooded-merganser.meet-27352781.mp3",
+"Meet the hooded merganser!"
+],
+"hooded-merganser.spot": [
+"hooded-merganser.spot-9a59ce7c.mp3",
+"Males have a black head with a big white fan that opens and closes. Females have a fluffy, cinnamon brown crest. The beak is thin."
+],
+"hooded-merganser.intro": [
+"hooded-merganser.intro-7a6e1108.mp3",
+"Hooded merganser."
+],
+"hooded-merganser.fact": [
+"hooded-merganser.fact-bf7f4ef1.mp3",
+"It has clear extra eyelids, like swim goggles."
+],
+"kestrel.find0": [
+"kestrel.find0-87e81f05.mp3",
+"Find the kestrel."
+],
+"kestrel.name0": [
+"kestrel.name0-b7222472.mp3",
+"Kestrel."
+],
+"kestrel.find1": [
+"kestrel.find1-dfc85e37.mp3",
+"Find the American kestrel."
+],
+"kestrel.name1": [
+"kestrel.name1-c4c55c0e.mp3",
+"American kestrel."
+],
+"kestrel.is": [
+"kestrel.is-0af562e7.mp3",
+"That's a kestrel."
+],
+"kestrel.meet": [
+"kestrel.meet-1949da20.mp3",
+"Meet the kestrel!"
+],
+"kestrel.spot": [
+"kestrel.spot-13c66ec0.mp3",
+"Look for a tiny falcon with two dark stripes down each side of its face and a rusty back. Males have blue-gray wings."
+],
+"kestrel.intro": [
+"kestrel.intro-480f1db8.mp3",
+"Kestrel. Some people call it American kestrel."
+],
+"kestrel.fact": [
+"kestrel.fact-ec5c85ed.mp3",
+"It is about as small as a robin, and it can hover in one place."
+],
+"kestrel.vs.peregrine-falcon": [
+"kestrel.vs.peregrine-falcon-fce3dc25.mp3",
+"A kestrel is tiny, with a rusty back and two thin stripes on its face. A peregrine is much bigger, with a gray back and one thick mustache."
+],
+"pine-warbler.find0": [
+"pine-warbler.find0-eca0b9a4.mp3",
+"Find the pine warbler."
+],
+"pine-warbler.name0": [
+"pine-warbler.name0-10ef57c3.mp3",
+"Pine warbler."
+],
+"pine-warbler.is": [
+"pine-warbler.is-f53cc145.mp3",
+"That's a pine warbler."
+],
+"pine-warbler.meet": [
+"pine-warbler.meet-c1372369.mp3",
+"Meet the pine warbler!"
+],
+"pine-warbler.spot": [
+"pine-warbler.spot-8ba57003.mp3",
+"Look for a yellow throat and chest, an olive green back, and two white bars on each wing."
+],
+"pine-warbler.intro": [
+"pine-warbler.intro-10ef57c3.mp3",
+"Pine warbler."
+],
+"pine-warbler.fact": [
+"pine-warbler.fact-0d5e2b3a.mp3",
+"Most warblers eat only bugs and fruit, but this one likes seeds from feeders too."
+],
+"pine-warbler.vs.yellow-warbler": [
+"pine-warbler.vs.yellow-warbler-3470bb90.mp3",
+"A pine warbler has white bars on its wings and a white belly. A yellow warbler is yellow all over."
+],
+"pine-warbler.vs.common-yellowthroat": [
+"pine-warbler.vs.common-yellowthroat-d3c2879f.mp3",
+"A pine warbler has white wing bars. A common yellowthroat has plain wings, and the male has a black mask."
+],
+"green-heron.find0": [
+"green-heron.find0-5e1525c2.mp3",
+"Find the green heron."
+],
+"green-heron.name0": [
+"green-heron.name0-000a18d6.mp3",
+"Green heron."
+],
+"green-heron.is": [
+"green-heron.is-76fc6b18.mp3",
+"That's a green heron."
+],
+"green-heron.meet": [
+"green-heron.meet-de1be11f.mp3",
+"Meet the green heron!"
+],
+"green-heron.spot": [
+"green-heron.spot-d1c72946.mp3",
+"Look for a small, hunched heron with a dark green back, a reddish brown neck, and yellow or orange legs."
+],
+"green-heron.intro": [
+"green-heron.intro-000a18d6.mp3",
+"Green heron."
+],
+"green-heron.fact": [
+"green-heron.fact-63c701ee.mp3",
+"It drops a feather or a twig on the water, to trick fish into coming close!"
+],
+"song-sparrow.find0": [
+"song-sparrow.find0-0a2ec569.mp3",
+"Find the song sparrow."
+],
+"song-sparrow.name0": [
+"song-sparrow.name0-b2724c33.mp3",
+"Song sparrow."
+],
+"song-sparrow.is": [
+"song-sparrow.is-aaf764bc.mp3",
+"That's a song sparrow."
+],
+"song-sparrow.meet": [
+"song-sparrow.meet-056dc591.mp3",
+"Meet the song sparrow!"
+],
+"song-sparrow.spot": [
+"song-sparrow.spot-2ea3de0a.mp3",
+"Look for brown streaks on a white chest. They often meet in one dark spot in the middle."
+],
+"song-sparrow.intro": [
+"song-sparrow.intro-b2724c33.mp3",
+"Song sparrow."
+],
+"song-sparrow.fact": [
+"song-sparrow.fact-32f5d8bc.mp3",
+"A male can know ten songs or more."
+],
+"cedar-waxwing.find0": [
+"cedar-waxwing.find0-5d09e3cb.mp3",
+"Find the cedar waxwing."
+],
+"cedar-waxwing.name0": [
+"cedar-waxwing.name0-5094b31d.mp3",
+"Cedar waxwing."
+],
+"cedar-waxwing.is": [
+"cedar-waxwing.is-8d685428.mp3",
+"That's a cedar waxwing."
+],
+"cedar-waxwing.meet": [
+"cedar-waxwing.meet-a74b7d59.mp3",
+"Meet the cedar waxwing!"
+],
+"cedar-waxwing.spot": [
+"cedar-waxwing.spot-ab381dec.mp3",
+"Look for a smooth tan bird with a crest, a black mask, and a yellow tip on its tail."
+],
+"cedar-waxwing.intro": [
+"cedar-waxwing.intro-5094b31d.mp3",
+"Cedar waxwing."
+],
+"cedar-waxwing.fact": [
+"cedar-waxwing.fact-ccb71f1a.mp3",
+"Friends sit in a row and pass a berry from beak to beak."
+],
+"screech-owl.find0": [
+"screech-owl.find0-144a5787.mp3",
+"Find the screech owl."
+],
+"screech-owl.name0": [
+"screech-owl.name0-b5da9dfc.mp3",
+"Screech owl."
+],
+"screech-owl.find1": [
+"screech-owl.find1-08c95c7e.mp3",
+"Find the eastern screech owl."
+],
+"screech-owl.name1": [
+"screech-owl.name1-38aa38ef.mp3",
+"Eastern screech owl."
+],
+"screech-owl.is": [
+"screech-owl.is-ca69dfcd.mp3",
+"That's a screech owl."
+],
+"screech-owl.meet": [
+"screech-owl.meet-30d7e8f8.mp3",
+"Meet the screech owl!"
+],
+"screech-owl.spot": [
+"screech-owl.spot-7e86629d.mp3",
+"Look for a very small owl with ear tufts and yellow eyes. It can be gray or rusty red."
+],
+"screech-owl.intro": [
+"screech-owl.intro-4d75bd2d.mp3",
+"Screech owl. Some people call it eastern screech owl."
+],
+"screech-owl.fact": [
+"screech-owl.fact-81259858.mp3",
+"It sits in a tree hole and looks just like bark. Its call is a shaky whistle, like a tiny horse."
+],
+"screech-owl.vs.barred-owl": [
+"screech-owl.vs.barred-owl-a08dc517.mp3",
+"A screech owl is little, with ear tufts and yellow eyes. A barred owl is big, with a round head and brown eyes."
+],
+"red-shouldered-hawk.find0": [
+"red-shouldered-hawk.find0-77bbd4ce.mp3",
+"Find the red-shouldered hawk."
+],
+"red-shouldered-hawk.name0": [
+"red-shouldered-hawk.name0-dc65c14b.mp3",
+"Red-shouldered hawk."
+],
+"red-shouldered-hawk.is": [
+"red-shouldered-hawk.is-e6f720de.mp3",
+"That's a red-shouldered hawk."
+],
+"red-shouldered-hawk.meet": [
+"red-shouldered-hawk.meet-e786f718.mp3",
+"Meet the red-shouldered hawk!"
+],
+"red-shouldered-hawk.spot": [
+"red-shouldered-hawk.spot-1e186507.mp3",
+"Look for a rusty orange chest with thin bars. The tail is black with narrow white bands."
+],
+"red-shouldered-hawk.intro": [
+"red-shouldered-hawk.intro-dc65c14b.mp3",
+"Red-shouldered hawk."
+],
+"red-shouldered-hawk.fact": [
+"red-shouldered-hawk.fact-8ef4dbaa.mp3",
+"It yells: kee-yer, kee-yer! Blue jays like to copy it."
+],
+"red-shouldered-hawk.vs.coopers-hawk": [
+"red-shouldered-hawk.vs.coopers-hawk-044c0e7b.mp3",
+"A red-shouldered hawk is chunky, with dark eyes and checkered wings. A Cooper's hawk is slim, with red or yellow eyes, plain gray wings, and a long tail."
+],
+"red-headed-woodpecker.find0": [
+"red-headed-woodpecker.find0-226ae44a.mp3",
+"Find the red-headed woodpecker."
+],
+"red-headed-woodpecker.name0": [
+"red-headed-woodpecker.name0-de859c95.mp3",
+"Red-headed woodpecker."
+],
+"red-headed-woodpecker.is": [
+"red-headed-woodpecker.is-b7ff5ebd.mp3",
+"That's a red-headed woodpecker."
+],
+"red-headed-woodpecker.meet": [
+"red-headed-woodpecker.meet-2f601148.mp3",
+"Meet the red-headed woodpecker!"
+],
+"red-headed-woodpecker.spot": [
+"red-headed-woodpecker.spot-3efd5130.mp3",
+"Look for a head that is red all over, like a hood. The body is white, and the wings are half black and half white."
+],
+"red-headed-woodpecker.intro": [
+"red-headed-woodpecker.intro-de859c95.mp3",
+"Red-headed woodpecker."
+],
+"red-headed-woodpecker.fact": [
+"red-headed-woodpecker.fact-88a1c02d.mp3",
+"It hides acorns, and even live grasshoppers, in cracks to eat later."
+],
+"kingfisher.find0": [
+"kingfisher.find0-21bc5309.mp3",
+"Find the kingfisher."
+],
+"kingfisher.name0": [
+"kingfisher.name0-d4f97a09.mp3",
+"Kingfisher."
+],
+"kingfisher.find1": [
+"kingfisher.find1-c683db5c.mp3",
+"Find the belted kingfisher."
+],
+"kingfisher.name1": [
+"kingfisher.name1-6ade9e9c.mp3",
+"Belted kingfisher."
+],
+"kingfisher.is": [
+"kingfisher.is-e0741a8b.mp3",
+"That's a kingfisher."
+],
+"kingfisher.meet": [
+"kingfisher.meet-b8027fdb.mp3",
+"Meet the kingfisher!"
+],
+"kingfisher.spot": [
+"kingfisher.spot-d6ce7b11.mp3",
+"Look for a shaggy blue crest, a huge head, a long beak, and a white collar."
+],
+"kingfisher.intro": [
+"kingfisher.intro-f0691849.mp3",
+"Kingfisher. Some people call it belted kingfisher."
+],
+"kingfisher.fact": [
+"kingfisher.fact-ea758a05.mp3",
+"Mothers are more colorful than fathers. They wear an extra rusty belt!"
+],
+"kingfisher.vs.green-heron": [
+"kingfisher.vs.green-heron-5ffafd2b.mp3",
+"A kingfisher has a shaggy blue crest and a white collar. A green heron has a longer neck, and long yellow or orange legs."
+],
+"prothonotary-warbler.find0": [
+"prothonotary-warbler.find0-e9d44eb6.mp3",
+"Find the prothonotary warbler."
+],
+"prothonotary-warbler.name0": [
+"prothonotary-warbler.name0-f91b2ba2.mp3",
+"Prothonotary warbler."
+],
+"prothonotary-warbler.find1": [
+"prothonotary-warbler.find1-c0abaa96.mp3",
+"Find the swamp canary."
+],
+"prothonotary-warbler.name1": [
+"prothonotary-warbler.name1-d5d72cb2.mp3",
+"Swamp canary."
+],
+"prothonotary-warbler.is": [
+"prothonotary-warbler.is-9fea8e0e.mp3",
+"That's a prothonotary warbler."
+],
+"prothonotary-warbler.meet": [
+"prothonotary-warbler.meet-1487f832.mp3",
+"Meet the prothonotary warbler!"
+],
+"prothonotary-warbler.spot": [
+"prothonotary-warbler.spot-65d5fab9.mp3",
+"Look for a golden yellow head and chest, blue-gray wings with no bars, and big black eyes."
+],
+"prothonotary-warbler.intro": [
+"prothonotary-warbler.intro-f0e63a75.mp3",
+"Prothonotary warbler. Some people call it swamp canary."
+],
+"prothonotary-warbler.fact": [
+"prothonotary-warbler.fact-859e6339.mp3",
+"It nests in holes in trees, right above the water."
+],
+"prothonotary-warbler.vs.yellow-warbler": [
+"prothonotary-warbler.vs.yellow-warbler-80f95d95.mp3",
+"A prothonotary warbler has blue-gray wings. A yellow warbler has yellow wings."
+],
+"prothonotary-warbler.vs.common-yellowthroat": [
+"prothonotary-warbler.vs.common-yellowthroat-bfe3c5c3.mp3",
+"A prothonotary warbler has a golden head. A common yellowthroat has an olive back, and the male has a black mask."
+],
+"baltimore-oriole.find0": [
+"baltimore-oriole.find0-1e9e1a2e.mp3",
+"Find the Baltimore oriole."
+],
+"baltimore-oriole.name0": [
+"baltimore-oriole.name0-224e5aef.mp3",
+"Baltimore oriole."
+],
+"baltimore-oriole.is": [
+"baltimore-oriole.is-6f6dd8a8.mp3",
+"That's a Baltimore oriole."
+],
+"baltimore-oriole.meet": [
+"baltimore-oriole.meet-061bf663.mp3",
+"Meet the Baltimore oriole!"
+],
+"baltimore-oriole.spot": [
+"baltimore-oriole.spot-b9550822.mp3",
+"Males are bright orange with a black head. Females are yellow-orange and gray. The beak is thin and pointed."
+],
+"baltimore-oriole.intro": [
+"baltimore-oriole.intro-224e5aef.mp3",
+"Baltimore oriole."
+],
+"baltimore-oriole.fact": [
+"baltimore-oriole.fact-e0a0a652.mp3",
+"It weaves a nest like a hanging sock."
+],
+"starling.find0": [
+"starling.find0-cf99798d.mp3",
+"Find the starling."
+],
+"starling.name0": [
+"starling.name0-bc4364bd.mp3",
+"Starling."
+],
+"starling.find1": [
+"starling.find1-f7324309.mp3",
+"Find the European starling."
+],
+"starling.name1": [
+"starling.name1-0f61ace0.mp3",
+"European starling."
+],
+"starling.is": [
+"starling.is-c32161fc.mp3",
+"That's a starling."
+],
+"starling.meet": [
+"starling.meet-b8fce40a.mp3",
+"Meet the starling!"
+],
+"starling.spot": [
+"starling.spot-20f7b808.mp3",
+"Look for a short tail and a chubby body. In winter it has white dots all over. In spring it is shiny, with a yellow beak."
+],
+"starling.intro": [
+"starling.intro-54698cc3.mp3",
+"Starling. Some people call it European starling."
+],
+"starling.fact": [
+"starling.fact-dddeed0f.mp3",
+"Huge flocks swirl in the sky like smoke."
+],
+"white-ibis.find0": [
+"white-ibis.find0-f124bff7.mp3",
+"Find the white ibis."
+],
+"white-ibis.name0": [
+"white-ibis.name0-5b9fd4d2.mp3",
+"White ibis."
+],
+"white-ibis.is": [
+"white-ibis.is-9347369b.mp3",
+"That's a white ibis."
+],
+"white-ibis.meet": [
+"white-ibis.meet-95dab696.mp3",
+"Meet the white ibis!"
+],
+"white-ibis.spot": [
+"white-ibis.spot-fb9dc844.mp3",
+"Look for a long red beak that curves down, red legs, and a white body. Young ones are brown and white."
+],
+"white-ibis.intro": [
+"white-ibis.intro-5b9fd4d2.mp3",
+"White ibis."
+],
+"white-ibis.fact": [
+"white-ibis.fact-87eb7956.mp3",
+"It pokes its beak deep into the mud to feel for crabs and bugs."
+],
+"coopers-hawk.find0": [
+"coopers-hawk.find0-80ec5805.mp3",
+"Find the Cooper's hawk."
+],
+"coopers-hawk.name0": [
+"coopers-hawk.name0-2ec56cff.mp3",
+"Cooper's hawk."
+],
+"coopers-hawk.is": [
+"coopers-hawk.is-708ebec4.mp3",
+"That's a Cooper's hawk."
+],
+"coopers-hawk.meet": [
+"coopers-hawk.meet-ef1a0c3d.mp3",
+"Meet the Cooper's hawk!"
+],
+"coopers-hawk.spot": [
+"coopers-hawk.spot-81d675e8.mp3",
+"Look for a slim hawk with a long, striped tail that is round at the end. Grown-ups have a gray back, orange bars on the chest, and red eyes."
+],
+"coopers-hawk.intro": [
+"coopers-hawk.intro-2ec56cff.mp3",
+"Cooper's hawk."
+],
+"coopers-hawk.fact": [
+"coopers-hawk.fact-10906c14.mp3",
+"It chases other birds through the trees at top speed."
+],
+"coopers-hawk.vs.peregrine-falcon": [
+"coopers-hawk.vs.peregrine-falcon-cea17484.mp3",
+"A Cooper's hawk has short, round wings and a long tail. A peregrine falcon has long, pointed wings and a dark hood."
+],
+"blue-grosbeak.find0": [
+"blue-grosbeak.find0-28f09453.mp3",
+"Find the blue grosbeak."
+],
+"blue-grosbeak.name0": [
+"blue-grosbeak.name0-76e7a0f4.mp3",
+"Blue grosbeak."
+],
+"blue-grosbeak.is": [
+"blue-grosbeak.is-086de7a8.mp3",
+"That's a blue grosbeak."
+],
+"blue-grosbeak.meet": [
+"blue-grosbeak.meet-56779368.mp3",
+"Meet the blue grosbeak!"
+],
+"blue-grosbeak.spot": [
+"blue-grosbeak.spot-b6873dfb.mp3",
+"Males are dark blue, with two rusty bars on each wing and a big, thick beak. Females are cinnamon brown."
+],
+"blue-grosbeak.intro": [
+"blue-grosbeak.intro-76e7a0f4.mp3",
+"Blue grosbeak."
+],
+"blue-grosbeak.fact": [
+"blue-grosbeak.fact-65b0e907.mp3",
+"Grosbeak means big beak! It is just right for cracking seeds."
+],
+"white-throated-sparrow.find0": [
+"white-throated-sparrow.find0-90ee473d.mp3",
+"Find the white-throated sparrow."
+],
+"white-throated-sparrow.name0": [
+"white-throated-sparrow.name0-e5d0cf20.mp3",
+"White-throated sparrow."
+],
+"white-throated-sparrow.is": [
+"white-throated-sparrow.is-92cf0711.mp3",
+"That's a white-throated sparrow."
+],
+"white-throated-sparrow.meet": [
+"white-throated-sparrow.meet-2b8b7a0d.mp3",
+"Meet the white-throated sparrow!"
+],
+"white-throated-sparrow.spot": [
+"white-throated-sparrow.spot-283e8c8c.mp3",
+"Look for a neat white throat, stripes on the head, and a yellow spot between the eye and the beak."
+],
+"white-throated-sparrow.intro": [
+"white-throated-sparrow.intro-e5d0cf20.mp3",
+"White-throated sparrow."
+],
+"white-throated-sparrow.fact": [
+"white-throated-sparrow.fact-52c76b41.mp3",
+"Its sweet whistle sounds like: Old Sam Peabody, Peabody!"
+],
+"white-throated-sparrow.vs.song-sparrow": [
+"white-throated-sparrow.vs.song-sparrow-6cf9f341.mp3",
+"A white-throated sparrow has a clean white throat and a yellow spot by its eye. A song sparrow has streaks on its chest."
+],
+"snowy-egret.find0": [
+"snowy-egret.find0-b092f3e0.mp3",
+"Find the snowy egret."
+],
+"snowy-egret.name0": [
+"snowy-egret.name0-a4ce7255.mp3",
+"Snowy egret."
+],
+"snowy-egret.is": [
+"snowy-egret.is-c44f9c6a.mp3",
+"That's a snowy egret."
+],
+"snowy-egret.meet": [
+"snowy-egret.meet-0adbb6ad.mp3",
+"Meet the snowy egret!"
+],
+"snowy-egret.spot": [
+"snowy-egret.spot-e90118f0.mp3",
+"Look for a small white heron with a thin black beak, black legs, and bright yellow feet."
+],
+"snowy-egret.intro": [
+"snowy-egret.intro-a4ce7255.mp3",
+"Snowy egret."
+],
+"snowy-egret.fact": [
+"snowy-egret.fact-461d0b4e.mp3",
+"It shuffles its yellow feet in the water to scare up fish."
+],
+"snowy-egret.vs.white-ibis": [
+"snowy-egret.vs.white-ibis-1df6927c.mp3",
+"A snowy egret has a straight black beak. A white ibis has a curved red beak."
+],
+"black-vulture.find0": [
+"black-vulture.find0-46254678.mp3",
+"Find the black vulture."
+],
+"black-vulture.name0": [
+"black-vulture.name0-833680c0.mp3",
+"Black vulture."
+],
+"black-vulture.is": [
+"black-vulture.is-8b1998e4.mp3",
+"That's a black vulture."
+],
+"black-vulture.meet": [
+"black-vulture.meet-77268a75.mp3",
+"Meet the black vulture!"
+],
+"black-vulture.spot": [
+"black-vulture.spot-c45f9d18.mp3",
+"Look for a bare gray-black head and a short tail. When it flies, you can see white near the tips of its wings."
+],
+"black-vulture.intro": [
+"black-vulture.intro-833680c0.mp3",
+"Black vulture."
+],
+"black-vulture.fact": [
+"black-vulture.fact-95065373.mp3",
+"It cannot smell very well, so it follows turkey vultures to dinner."
+],
+"black-vulture.vs.crow": [
+"black-vulture.vs.crow-475d8956.mp3",
+"A black vulture is huge, with a bare, wrinkly head. A crow is smaller, with feathers all over its head."
+],
+"flicker.find0": [
+"flicker.find0-f855e0a0.mp3",
+"Find the flicker."
+],
+"flicker.name0": [
+"flicker.name0-4c7cede6.mp3",
+"Flicker."
+],
+"flicker.find1": [
+"flicker.find1-eedfe8b5.mp3",
+"Find the northern flicker."
+],
+"flicker.name1": [
+"flicker.name1-c7ceb5b7.mp3",
+"Northern flicker."
+],
+"flicker.is": [
+"flicker.is-11a14d3d.mp3",
+"That's a flicker."
+],
+"flicker.meet": [
+"flicker.meet-72f5a997.mp3",
+"Meet the flicker!"
+],
+"flicker.spot": [
+"flicker.spot-98f11f96.mp3",
+"Look for a brown woodpecker with a spotted belly and a black bib. Yellow flashes under its wings when it flies."
+],
+"flicker.intro": [
+"flicker.intro-ce25f725.mp3",
+"Flicker. Some people call it northern flicker."
+],
+"flicker.fact": [
+"flicker.fact-4ff44dce.mp3",
+"It is a woodpecker that likes the ground, because it loves to eat ants."
+],
+"flicker.vs.red-headed-woodpecker": [
+"flicker.vs.red-headed-woodpecker-6b008278.mp3",
+"A flicker is brown, with spots. A red-headed woodpecker has a red head and big white patches on its wings."
+],
+"tree-swallow.find0": [
+"tree-swallow.find0-b8a210cb.mp3",
+"Find the tree swallow."
+],
+"tree-swallow.name0": [
+"tree-swallow.name0-6baf90e9.mp3",
+"Tree swallow."
+],
+"tree-swallow.is": [
+"tree-swallow.is-f3a7dbd4.mp3",
+"That's a tree swallow."
+],
+"tree-swallow.meet": [
+"tree-swallow.meet-adc1dea6.mp3",
+"Meet the tree swallow!"
+],
+"tree-swallow.spot": [
+"tree-swallow.spot-f0c30baa.mp3",
+"Look for a shiny blue-green back and a clean white belly. The tail has only a small notch."
+],
+"tree-swallow.intro": [
+"tree-swallow.intro-6baf90e9.mp3",
+"Tree swallow."
+],
+"tree-swallow.fact": [
+"tree-swallow.fact-8cabbf3d.mp3",
+"It lines its nest with feathers, and will chase one through the air like a game."
+],
+"yellow-warbler.find0": [
+"yellow-warbler.find0-527fb0f4.mp3",
+"Find the yellow warbler."
+],
+"yellow-warbler.name0": [
+"yellow-warbler.name0-a8d8cb69.mp3",
+"Yellow warbler."
+],
+"yellow-warbler.is": [
+"yellow-warbler.is-04d3fcca.mp3",
+"That's a yellow warbler."
+],
+"yellow-warbler.meet": [
+"yellow-warbler.meet-150c8e8c.mp3",
+"Meet the yellow warbler!"
+],
+"yellow-warbler.spot": [
+"yellow-warbler.spot-97487e52.mp3",
+"Look for a bird that is yellow all over, even under its tail. Males have thin red streaks on the chest."
+],
+"yellow-warbler.intro": [
+"yellow-warbler.intro-a8d8cb69.mp3",
+"Yellow warbler."
+],
+"yellow-warbler.fact": [
+"yellow-warbler.fact-cfa7d8f3.mp3",
+"It sings: sweet, sweet, sweet, I am so sweet!"
+],
+"common-yellowthroat.find0": [
+"common-yellowthroat.find0-9ac4bb22.mp3",
+"Find the common yellowthroat."
+],
+"common-yellowthroat.name0": [
+"common-yellowthroat.name0-6308ece3.mp3",
+"Common yellowthroat."
+],
+"common-yellowthroat.is": [
+"common-yellowthroat.is-42dc5e20.mp3",
+"That's a common yellowthroat."
+],
+"common-yellowthroat.meet": [
+"common-yellowthroat.meet-53a2749a.mp3",
+"Meet the common yellowthroat!"
+],
+"common-yellowthroat.spot": [
+"common-yellowthroat.spot-2a7daeba.mp3",
+"Males wear a black mask over a yellow throat. Females are plain olive with a yellow throat."
+],
+"common-yellowthroat.intro": [
+"common-yellowthroat.intro-6308ece3.mp3",
+"Common yellowthroat."
+],
+"common-yellowthroat.fact": [
+"common-yellowthroat.fact-8015b63b.mp3",
+"It sings: witchity, witchity, witchity!"
+],
+"bufflehead.find0": [
+"bufflehead.find0-8552d211.mp3",
+"Find the bufflehead."
+],
+"bufflehead.name0": [
+"bufflehead.name0-e1b84b85.mp3",
+"Bufflehead."
+],
+"bufflehead.is": [
+"bufflehead.is-10649eb4.mp3",
+"That's a bufflehead."
+],
+"bufflehead.meet": [
+"bufflehead.meet-5ffd8eee.mp3",
+"Meet the bufflehead!"
+],
+"bufflehead.spot": [
+"bufflehead.spot-1108406c.mp3",
+"Look for a tiny, round duck. Males have a big white patch wrapped around the back of a dark head. Females have one white spot on the cheek."
+],
+"bufflehead.intro": [
+"bufflehead.intro-e1b84b85.mp3",
+"Bufflehead."
+],
+"bufflehead.fact": [
+"bufflehead.fact-1397b5db.mp3",
+"It is so small that it can nest in an old woodpecker hole."
+],
+"bufflehead.vs.hooded-merganser": [
+"bufflehead.vs.hooded-merganser-293fb2c7.mp3",
+"A bufflehead has white all around the back of its head. A hooded merganser has a black edge around its white fan."
+],
+"bufflehead.vs.goldeneye": [
+"bufflehead.vs.goldeneye-1eac445c.mp3",
+"A bufflehead has a big white patch on the back of its head. A goldeneye has a yellow eye and a round white spot near its beak."
+],
+"peregrine-falcon.find0": [
+"peregrine-falcon.find0-bb5e848f.mp3",
+"Find the peregrine falcon."
+],
+"peregrine-falcon.name0": [
+"peregrine-falcon.name0-4040b873.mp3",
+"Peregrine falcon."
+],
+"peregrine-falcon.is": [
+"peregrine-falcon.is-63c931d7.mp3",
+"That's a peregrine falcon."
+],
+"peregrine-falcon.meet": [
+"peregrine-falcon.meet-57c12a10.mp3",
+"Meet the peregrine falcon!"
+],
+"peregrine-falcon.spot": [
+"peregrine-falcon.spot-f32ba7dc.mp3",
+"Look for a dark hood with a thick, dark mustache on each side, a blue-gray back, and long, pointed wings."
+],
+"peregrine-falcon.intro": [
+"peregrine-falcon.intro-4040b873.mp3",
+"Peregrine falcon."
+],
+"peregrine-falcon.fact": [
+"peregrine-falcon.fact-bfb02e62.mp3",
+"It is the fastest animal in the world. It dives faster than a race car!"
+],
+"scarlet-tanager.find0": [
+"scarlet-tanager.find0-f6349cc8.mp3",
+"Find the scarlet tanager."
+],
+"scarlet-tanager.name0": [
+"scarlet-tanager.name0-01003069.mp3",
+"Scarlet tanager."
+],
+"scarlet-tanager.is": [
+"scarlet-tanager.is-1947c4c9.mp3",
+"That's a scarlet tanager."
+],
+"scarlet-tanager.meet": [
+"scarlet-tanager.meet-c1d89a1c.mp3",
+"Meet the scarlet tanager!"
+],
+"scarlet-tanager.spot": [
+"scarlet-tanager.spot-af777066.mp3",
+"In spring and summer, males are bright red with black wings and a black tail. Females are olive yellow with darker wings."
+],
+"scarlet-tanager.intro": [
+"scarlet-tanager.intro-01003069.mp3",
+"Scarlet tanager."
+],
+"scarlet-tanager.fact": [
+"scarlet-tanager.fact-0073e4ad.mp3",
+"In fall, the males change from red to yellow-green."
+],
+"house-wren.find0": [
+"house-wren.find0-ccdc98a3.mp3",
+"Find the house wren."
+],
+"house-wren.name0": [
+"house-wren.name0-94478ad6.mp3",
+"House wren."
+],
+"house-wren.is": [
+"house-wren.is-93ab0ec9.mp3",
+"That's a house wren."
+],
+"house-wren.meet": [
+"house-wren.meet-89a138ad.mp3",
+"Meet the house wren!"
+],
+"house-wren.spot": [
+"house-wren.spot-78ee59a2.mp3",
+"Look for a tiny, plain brown bird with thin dark bars on its wings and tail. It has no bold stripe over its eye."
+],
+"house-wren.intro": [
+"house-wren.intro-94478ad6.mp3",
+"House wren."
+],
+"house-wren.fact": [
+"house-wren.fact-ce639bd5.mp3",
+"It fills a nest box with hundreds of little sticks."
+],
+"house-wren.vs.song-sparrow": [
+"house-wren.vs.song-sparrow-40d12cb4.mp3",
+"A house wren has a thin beak and a plain chest. A song sparrow has a thick beak and streaks on its chest."
+],
+"brown-headed-nuthatch.find0": [
+"brown-headed-nuthatch.find0-bfb1befa.mp3",
+"Find the brown-headed nuthatch."
+],
+"brown-headed-nuthatch.name0": [
+"brown-headed-nuthatch.name0-2b12c386.mp3",
+"Brown-headed nuthatch."
+],
+"brown-headed-nuthatch.is": [
+"brown-headed-nuthatch.is-46f288e7.mp3",
+"That's a brown-headed nuthatch."
+],
+"brown-headed-nuthatch.meet": [
+"brown-headed-nuthatch.meet-b56a7459.mp3",
+"Meet the brown-headed nuthatch!"
+],
+"brown-headed-nuthatch.spot": [
+"brown-headed-nuthatch.spot-658d2d6b.mp3",
+"Look for a tiny bird with a brown cap and a blue-gray back, climbing in a pine tree."
+],
+"brown-headed-nuthatch.intro": [
+"brown-headed-nuthatch.intro-2b12c386.mp3",
+"Brown-headed nuthatch."
+],
+"brown-headed-nuthatch.fact": [
+"brown-headed-nuthatch.fact-d1e88dbf.mp3",
+"It squeaks like a rubber duck! It uses a chip of bark as a tool to find bugs."
+],
+"purple-finch.find0": [
+"purple-finch.find0-c06055d5.mp3",
+"Find the purple finch."
+],
+"purple-finch.name0": [
+"purple-finch.name0-94e17022.mp3",
+"Purple finch."
+],
+"purple-finch.is": [
+"purple-finch.is-b0d94b15.mp3",
+"That's a purple finch."
+],
+"purple-finch.meet": [
+"purple-finch.meet-725f4219.mp3",
+"Meet the purple finch!"
+],
+"purple-finch.spot": [
+"purple-finch.spot-2ee4858b.mp3",
+"Males look as if they were dipped in raspberry juice, even on the back. Females have a bold white stripe over the eye."
+],
+"purple-finch.intro": [
+"purple-finch.intro-94e17022.mp3",
+"Purple finch."
+],
+"purple-finch.fact": [
+"purple-finch.fact-61b1e5a9.mp3",
+"It is not really purple. It is the color of raspberries."
+],
+"purple-finch.vs.song-sparrow": [
+"purple-finch.vs.song-sparrow-1ee578d5.mp3",
+"A female purple finch has a thick beak and a bold white stripe over the eye. A song sparrow has a smaller beak and a longer tail."
+],
+"hairy-woodpecker.find0": [
+"hairy-woodpecker.find0-f27c75a3.mp3",
+"Find the hairy woodpecker."
+],
+"hairy-woodpecker.name0": [
+"hairy-woodpecker.name0-a391c31d.mp3",
+"Hairy woodpecker."
+],
+"hairy-woodpecker.is": [
+"hairy-woodpecker.is-f523ce2b.mp3",
+"That's a hairy woodpecker."
+],
+"hairy-woodpecker.meet": [
+"hairy-woodpecker.meet-61bbad38.mp3",
+"Meet the hairy woodpecker!"
+],
+"hairy-woodpecker.spot": [
+"hairy-woodpecker.spot-42b53efd.mp3",
+"Look for a white stripe down its back and a long beak, almost as long as its head. Males have a red spot on the back of the head."
+],
+"hairy-woodpecker.intro": [
+"hairy-woodpecker.intro-a391c31d.mp3",
+"Hairy woodpecker."
+],
+"hairy-woodpecker.fact": [
+"hairy-woodpecker.fact-edf2cef2.mp3",
+"Its long tongue has a sharp tip for spearing bugs."
+],
+"hairy-woodpecker.vs.red-headed-woodpecker": [
+"hairy-woodpecker.vs.red-headed-woodpecker-db2c3a7a.mp3",
+"A hairy woodpecker has a striped face. A red-headed woodpecker has a head that is red all over."
+],
+"barn-owl.find0": [
+"barn-owl.find0-58de86ee.mp3",
+"Find the barn owl."
+],
+"barn-owl.name0": [
+"barn-owl.name0-d1895844.mp3",
+"Barn owl."
+],
+"barn-owl.is": [
+"barn-owl.is-3c858372.mp3",
+"That's a barn owl."
+],
+"barn-owl.meet": [
+"barn-owl.meet-489727ff.mp3",
+"Meet the barn owl!"
+],
+"barn-owl.spot": [
+"barn-owl.spot-d268a2e3.mp3",
+"Look for a white face shaped like a heart, dark eyes, and a pale golden back."
+],
+"barn-owl.intro": [
+"barn-owl.intro-d1895844.mp3",
+"Barn owl."
+],
+"barn-owl.fact": [
+"barn-owl.fact-abac94f1.mp3",
+"It can catch a mouse in total darkness, just by listening."
+],
+"barn-owl.vs.great-horned-owl": [
+"barn-owl.vs.great-horned-owl-6ba6201c.mp3",
+"A barn owl has a smooth white face and no tufts. A great horned owl has tall tufts and yellow eyes."
+],
+"sandhill-crane.find0": [
+"sandhill-crane.find0-b50a780f.mp3",
+"Find the sandhill crane."
+],
+"sandhill-crane.name0": [
+"sandhill-crane.name0-b1aa348d.mp3",
+"Sandhill crane."
+],
+"sandhill-crane.is": [
+"sandhill-crane.is-f750a062.mp3",
+"That's a sandhill crane."
+],
+"sandhill-crane.meet": [
+"sandhill-crane.meet-04b472c5.mp3",
+"Meet the sandhill crane!"
+],
+"sandhill-crane.spot": [
+"sandhill-crane.spot-1dc19789.mp3",
+"Look for a tall gray bird with a red forehead and a fluffy, bushy back end."
+],
+"sandhill-crane.intro": [
+"sandhill-crane.intro-b1aa348d.mp3",
+"Sandhill crane."
+],
+"sandhill-crane.fact": [
+"sandhill-crane.fact-98f956b3.mp3",
+"Cranes dance! They bow, jump, and throw sticks in the air."
+],
+"collared-dove.find0": [
+"collared-dove.find0-df18106e.mp3",
+"Find the collared dove."
+],
+"collared-dove.name0": [
+"collared-dove.name0-922d04d7.mp3",
+"Collared dove."
+],
+"collared-dove.find1": [
+"collared-dove.find1-88bcd77b.mp3",
+"Find the Eurasian collared dove."
+],
+"collared-dove.name1": [
+"collared-dove.name1-c8b72877.mp3",
+"Eurasian collared dove."
+],
+"collared-dove.is": [
+"collared-dove.is-e89d0a05.mp3",
+"That's a collared dove."
+],
+"collared-dove.meet": [
+"collared-dove.meet-a3215b05.mp3",
+"Meet the collared dove!"
+],
+"collared-dove.spot": [
+"collared-dove.spot-8c5444a3.mp3",
+"Look for a pale, sandy gray dove with a black line on the back of its neck. The tail is square at the end."
+],
+"collared-dove.intro": [
+"collared-dove.intro-fcdddbce.mp3",
+"Collared dove. Some people call it Eurasian collared dove."
+],
+"collared-dove.fact": [
+"collared-dove.fact-a7109978.mp3",
+"It came from far away, and spread across the country in only a few years."
+],
+"collared-dove.vs.pigeon": [
+"collared-dove.vs.pigeon-e086d54e.mp3",
+"A collared dove is pale all over, with a thin black line on its neck. A pigeon has a shiny green and purple neck."
+],
+"pigeon.find0": [
+"pigeon.find0-007ef552.mp3",
+"Find the pigeon."
+],
+"pigeon.name0": [
+"pigeon.name0-975dd14c.mp3",
+"Pigeon."
+],
+"pigeon.find1": [
+"pigeon.find1-f80424f2.mp3",
+"Find the rock pigeon."
+],
+"pigeon.name1": [
+"pigeon.name1-ad1e0a8f.mp3",
+"Rock pigeon."
+],
+"pigeon.is": [
+"pigeon.is-d28b32b7.mp3",
+"That's a pigeon."
+],
+"pigeon.meet": [
+"pigeon.meet-0febfdac.mp3",
+"Meet the pigeon!"
+],
+"pigeon.spot": [
+"pigeon.spot-91c456f1.mp3",
+"Look for a chunky gray bird with two black bars on each wing and a shiny green and purple neck. Pigeons can be many colors."
+],
+"pigeon.intro": [
+"pigeon.intro-1ece72c0.mp3",
+"Pigeon. Some people call it rock pigeon."
+],
+"pigeon.fact": [
+"pigeon.fact-df2eda03.mp3",
+"Pigeons can find their way home from hundreds of miles away."
+],
+"snow-goose.find0": [
+"snow-goose.find0-a3c2ec1a.mp3",
+"Find the snow goose."
+],
+"snow-goose.name0": [
+"snow-goose.name0-d7270b73.mp3",
+"Snow goose."
+],
+"snow-goose.is": [
+"snow-goose.is-57e2962f.mp3",
+"That's a snow goose."
+],
+"snow-goose.meet": [
+"snow-goose.meet-fd4c9079.mp3",
+"Meet the snow goose!"
+],
+"snow-goose.spot": [
+"snow-goose.spot-68e7a172.mp3",
+"Look for a white goose with black wing tips and a pink beak. Some have a dark body and a white head."
+],
+"snow-goose.intro": [
+"snow-goose.intro-d7270b73.mp3",
+"Snow goose."
+],
+"snow-goose.fact": [
+"snow-goose.fact-88852f1e.mp3",
+"It flies all the way to the Arctic to raise its babies."
+],
+"snow-goose.vs.brant": [
+"snow-goose.vs.brant-9ce6b22a.mp3",
+"A snow goose has a white head. A brant has a black head and chest."
+],
+"snow-goose.vs.white-ibis": [
+"snow-goose.vs.white-ibis-9fddfa09.mp3",
+"Both are white with black wing tips. A snow goose has a short pink beak. A white ibis has a long red beak that curves down."
+],
+"brant.find0": [
+"brant.find0-4a3b2449.mp3",
+"Find the brant."
+],
+"brant.name0": [
+"brant.name0-4c0908b8.mp3",
+"Brant."
+],
+"brant.is": [
+"brant.is-98ca2609.mp3",
+"That's a brant."
+],
+"brant.meet": [
+"brant.meet-f7a691a4.mp3",
+"Meet the brant!"
+],
+"brant.spot": [
+"brant.spot-352d5f6e.mp3",
+"Look for a small, dark goose with a black head and a little white necklace."
+],
+"brant.intro": [
+"brant.intro-4c0908b8.mp3",
+"Brant."
+],
+"brant.fact": [
+"brant.fact-ed22d61a.mp3",
+"It loves to eat eelgrass, a plant that grows under salt water."
+],
+"shoveler.find0": [
+"shoveler.find0-1fdaaa59.mp3",
+"Find the shoveler."
+],
+"shoveler.name0": [
+"shoveler.name0-7329b935.mp3",
+"Shoveler."
+],
+"shoveler.find1": [
+"shoveler.find1-eed669ed.mp3",
+"Find the northern shoveler."
+],
+"shoveler.name1": [
+"shoveler.name1-408b8204.mp3",
+"Northern shoveler."
+],
+"shoveler.is": [
+"shoveler.is-5886ec77.mp3",
+"That's a shoveler."
+],
+"shoveler.meet": [
+"shoveler.meet-390359ca.mp3",
+"Meet the shoveler!"
+],
+"shoveler.spot": [
+"shoveler.spot-7f2e9201.mp3",
+"Look for a beak shaped like a big spoon. Males have a green head, a white chest, and rusty sides."
+],
+"shoveler.intro": [
+"shoveler.intro-98744f60.mp3",
+"Shoveler. Some people call it northern shoveler."
+],
+"shoveler.fact": [
+"shoveler.fact-9e964cd0.mp3",
+"Its beak has a comb along the edge to strain tiny food from the water."
+],
+"shoveler.vs.wood-duck": [
+"shoveler.vs.wood-duck-0df5c117.mp3",
+"A shoveler has a beak like a big spoon. A wood duck has a small beak, and fancy white lines on its face."
+],
+"goldeneye.find0": [
+"goldeneye.find0-113b7baa.mp3",
+"Find the goldeneye."
+],
+"goldeneye.name0": [
+"goldeneye.name0-3c863e9e.mp3",
+"Goldeneye."
+],
+"goldeneye.find1": [
+"goldeneye.find1-6543847c.mp3",
+"Find the common goldeneye."
+],
+"goldeneye.name1": [
+"goldeneye.name1-6068c201.mp3",
+"Common goldeneye."
+],
+"goldeneye.is": [
+"goldeneye.is-6129aa3a.mp3",
+"That's a goldeneye."
+],
+"goldeneye.meet": [
+"goldeneye.meet-c9e9b107.mp3",
+"Meet the goldeneye!"
+],
+"goldeneye.spot": [
+"goldeneye.spot-046e26f5.mp3",
+"Look for a bright yellow eye. Males have a round white spot on the cheek. Females have a chocolate brown head."
+],
+"goldeneye.intro": [
+"goldeneye.intro-79d097a3.mp3",
+"Goldeneye. Some people call it common goldeneye."
+],
+"goldeneye.fact": [
+"goldeneye.fact-266f3093.mp3",
+"Its wings whistle when it flies."
+],
+"goldeneye.vs.hooded-merganser": [
+"goldeneye.vs.hooded-merganser-0b23a9e7.mp3",
+"A goldeneye has a round white spot on its cheek. A hooded merganser has a big white fan behind its eye."
+],
+"rufous-hummingbird.find0": [
+"rufous-hummingbird.find0-418325ae.mp3",
+"Find the rufous hummingbird."
+],
+"rufous-hummingbird.name0": [
+"rufous-hummingbird.name0-fe61bb25.mp3",
+"Rufous hummingbird."
+],
+"rufous-hummingbird.is": [
+"rufous-hummingbird.is-627d0bf5.mp3",
+"That's a rufous hummingbird."
+],
+"rufous-hummingbird.meet": [
+"rufous-hummingbird.meet-86fbd32d.mp3",
+"Meet the rufous hummingbird!"
+],
+"rufous-hummingbird.spot": [
+"rufous-hummingbird.spot-d5bcc40d.mp3",
+"Look for a tiny bird that glows orange, like a new penny. Males have an orange-red throat."
+],
+"rufous-hummingbird.intro": [
+"rufous-hummingbird.intro-fe61bb25.mp3",
+"Rufous hummingbird."
+],
+"rufous-hummingbird.fact": [
+"rufous-hummingbird.fact-0b06891c.mp3",
+"It flies from Mexico to Alaska, thousands of miles, and it weighs about as much as a penny!"
+],
+"annas-hummingbird.find0": [
+"annas-hummingbird.find0-55ac1730.mp3",
+"Find the Anna's hummingbird."
+],
+"annas-hummingbird.name0": [
+"annas-hummingbird.name0-4081145c.mp3",
+"Anna's hummingbird."
+],
+"annas-hummingbird.is": [
+"annas-hummingbird.is-0e75d879.mp3",
+"That's an Anna's hummingbird."
+],
+"annas-hummingbird.meet": [
+"annas-hummingbird.meet-9704dc9f.mp3",
+"Meet the Anna's hummingbird!"
+],
+"annas-hummingbird.spot": [
+"annas-hummingbird.spot-d194facb.mp3",
+"Look for a gray-green belly. Males have a bright pink head and throat."
+],
+"annas-hummingbird.intro": [
+"annas-hummingbird.intro-4081145c.mp3",
+"Anna's hummingbird."
+],
+"annas-hummingbird.fact": [
+"annas-hummingbird.fact-dd30635d.mp3",
+"Males dive from high up, and their tails make a loud chirp."
+],
+"annas-hummingbird.vs.black-chinned-hummingbird": [
+"annas-hummingbird.vs.black-chinned-hummingbird-fe220892.mp3",
+"A male Anna's has a bright pink head. A male black-chinned has a dark head and a purple edge on his throat."
+],
+"annas-hummingbird.vs.rufous-hummingbird": [
+"annas-hummingbird.vs.rufous-hummingbird-5ebe0181.mp3",
+"An Anna's hummingbird is green and gray. A male rufous hummingbird is orange."
+],
+"black-chinned-hummingbird.find0": [
+"black-chinned-hummingbird.find0-e6bb73af.mp3",
+"Find the black-chinned hummingbird."
+],
+"black-chinned-hummingbird.name0": [
+"black-chinned-hummingbird.name0-e118dfdc.mp3",
+"Black-chinned hummingbird."
+],
+"black-chinned-hummingbird.is": [
+"black-chinned-hummingbird.is-6d1fe7ec.mp3",
+"That's a black-chinned hummingbird."
+],
+"black-chinned-hummingbird.meet": [
+"black-chinned-hummingbird.meet-e5955f61.mp3",
+"Meet the black-chinned hummingbird!"
+],
+"black-chinned-hummingbird.spot": [
+"black-chinned-hummingbird.spot-54123cd5.mp3",
+"Look for a black throat with a thin purple band at the bottom. The purple only shows in the right light."
+],
+"black-chinned-hummingbird.intro": [
+"black-chinned-hummingbird.intro-e118dfdc.mp3",
+"Black-chinned hummingbird."
+],
+"black-chinned-hummingbird.fact": [
+"black-chinned-hummingbird.fact-e2cc84ad.mp3",
+"Its egg is about as big as a coffee bean."
+]
+}

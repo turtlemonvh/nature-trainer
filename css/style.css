@@ -10,6 +10,7 @@
   --display: Grandstander, "Trebuchet MS", sans-serif; --body: Atkinson, system-ui, sans-serif;
 }
 /* The herp house: warm sand, moss at the edge. */
+[data-place=birds] { --sky: #cfe6f7; --mist: #eaf5fc; --line: #a5c9e2; --soft: #3b5468; --bed: #b9d9ee; --bed-d: #7fa9c6; --edge: #7fb069; --fill: #f2b84b; --bedink: #14293a; }
 [data-place=herps] { --sky: #f3e3b8; --mist: #faf3df; --line: #d9c38c; --soft: #5d5236; --bed: #dcc48c; --bed-d: #b9995a; --edge: #6f9a4a; --fill: #e9b44c; --bedink: #2e2412; }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }

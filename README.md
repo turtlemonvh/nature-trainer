@@ -1,7 +1,8 @@
 # Nature Trainer
 
 A game for learning to recognize real plants and animals of the Southeast US: 50 flowers in the Garden, and 78 snakes, frogs,
-turtles, lizards, salamanders and crocodiles in the Herp house, a few of them lookalikes from farther away. Made for kids, including ones who can't read yet.
+turtles, lizards, salamanders and crocodiles in the Herp house, a few of them lookalikes from farther away.
+The Aviary has 78 birds. Made for kids, including ones who can't read yet.
 
 **Play:** https://turtlemonvh.github.io/nature-trainer/
 
@@ -46,7 +47,7 @@ To play through every game in a real browser, on a local or the live copy, point
     PLAYWRIGHT=/path/to/project node tools/browser_check.mjs https://turtlemonvh.github.io/nature-trainer/
 
 - `js/engine.js`: learning rules (pure functions). `js/main.js`: screens. `js/audio.js`: voice and sounds.
-- `js/cartoon.js`: the drawn flowers. `js/herps.js`: the drawn animals and their homes. `js/store.js`: saved profiles. `sw.js`: offline support.
+- `js/cartoon.js`: the drawn flowers. `js/herps.js` and `js/birds.js`: the drawn animals and birds, and their homes. `js/store.js`: saved profiles. `sw.js`: offline support.
 - `packs/<place>/`: everything about one place: its entries, wording (`words`), spoken lines (`say`), photos and clips.
   To add a place, make its pack and drawings, then add its id to `PLACES` in `js/main.js`, its colors to `css/style.css`,
   and its id to the lists in `credits.html`, `test/engine.test.js` and `tools/browser_check.mjs`.
@@ -58,7 +59,7 @@ To play through every game in a real browser, on a local or the live copy, point
    `python3 tools/fetch_candidates.py WORKDIR new-id` (`--random` gives more variety; for animals use
    `--animals --southeast`, since many change color from place to place);
    `tools/fetch_commons.py` searches Wikimedia Commons, which is better for garden varieties).
-2. Describe it in `packs/<place>/pack.json` and draw it in `js/cartoon.js` or `js/herps.js`.
+2. Describe it in `packs/<place>/pack.json` and draw it in `js/cartoon.js`, `js/herps.js` or `js/birds.js`.
 3. Look at `WORKDIR/new-id.jpg`. List six to eight good, varied ones in `tools/picks.json`, best first. Numbers refer
    to that sheet, so pick and build from the same WORKDIR: `python3 tools/build_photos.py WORKDIR new-id`.
    To choose the crop, write `[number, x, y, size]` in place of a number.

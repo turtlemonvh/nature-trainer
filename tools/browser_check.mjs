@@ -25,7 +25,7 @@ async function fits(p, name) { // no sideways scrolling, plus a screenshot if as
   if (shots) await p.screenshot({ path: path.join(shots, name + '.png') });
   ok(over <= 0, `${name} is ${over}px too wide`);
 }
-const PACKS = ['flowers', 'herps'];
+const PACKS = ['flowers', 'herps', 'birds'];
 async function join(p, reads = true, place = 'flowers') {
   await p.click('.gardener.add'); await p.fill('#nm', 'Test'); if (!reads) await p.click('.seg button:last-child');
   await p.click('button[type=submit]'); await go(p, place);
@@ -97,6 +97,16 @@ const checks = {
   } },
   herps: { view: PHONE, run: async (p, _, packs) => { await join(p, true, 'herps'); await fits(p, 'herps'); return round(p, 'find', packs.herps); } },
   'herps-name': { view: TABLET, run: async (p, _, packs) => { await join(p, false, 'herps'); await fits(p, 'herps-tablet'); return round(p, 'name', packs.herps); } },
+  birds: { view: PHONE, run: async (p, _, packs) => { await join(p, true, 'birds'); await fits(p, 'birds'); return round(p, 'find', packs.birds); } },
+  'birds-name': { view: TABLET, run: async (p, _, packs) => { await join(p, false, 'birds'); await fits(p, 'birds-tablet'); return round(p, 'name', packs.birds); } },
+  'birds-guide': { view: PHONE, run: async (p, _, packs) => {
+    await join(p, true, 'birds'); await p.click('.m-book'); await p.waitForSelector('.entry'); await fits(p, 'birds-guide'); await p.locator('.entry').first().click();
+    for (let i = 0; i < packs.birds.items.length; i++) {
+      await p.waitForFunction(() => document.querySelector('.stagepic img')?.naturalWidth > 0); const title = await p.textContent('h1'); await fits(p, 'birds-page');
+      await p.click('.pager .btn:last-child'); await p.waitForFunction(t => document.querySelector('h1').textContent !== t, title);
+    }
+    return `${packs.birds.items.length} pages`;
+  } },
   'herps-guide': { view: PHONE, run: async (p, _, packs) => { // the warning shows on venomous animals only
     await join(p, true, 'herps'); await p.click('.m-book'); await p.waitForSelector('.entry'); await fits(p, 'herps-guide');
     const n = packs.herps.items.length, venom = new Set(packs.herps.items.filter(x => x.venom).map(x => x.name.toLowerCase())); ok(await p.locator('.entry').count() === n, 'some animals are missing'); ok(await p.locator('.entry .mark').count() === venom.size, 'wrong number of venom marks');
@@ -113,10 +123,10 @@ const checks = {
       localStorage.setItem('naturetrainer.v1', JSON.stringify({ v: 1, profiles: [{ id: 'old', name: 'Old', badge: 'rose', reads: true, voice: true, sounds: true, device: false, voiceName: '', facts: { rose: f, tulip: f }, mix: { rose: { tulip: 1 } }, days: { '2027-01-01': { n: 8, c: 8 } }, goal: { n: 40, by: '2027-02-01' } }] })); });
     const before = await saved(p), order = () => p.$$eval('.place', e => e.map(x => x.dataset.place).join());
     await p.reload(); await p.click('.gardener:not(.add)'); await p.waitForSelector('.place'); await fits(p, 'map');
-    ok(await order() === 'flowers,herps', 'a new map should start with the garden'); ok(/2 in bloom/.test(await p.textContent('.place[data-place=flowers]')), 'the old blooms are gone');
-    await go(p, 'herps'); await p.click('[aria-label="Back to the map"]'); ok(await order() === 'flowers,herps', 'only looking should not reorder the map');
+    ok(await order() === 'flowers,herps,birds', 'a new map should start with the garden'); ok(/2 in bloom/.test(await p.textContent('.place[data-place=flowers]')), 'the old blooms are gone');
+    await go(p, 'herps'); await p.click('[aria-label="Back to the map"]'); ok(await order() === 'flowers,herps,birds', 'only looking should not reorder the map');
     await go(p, 'herps'); await p.click('.m-match'); await p.waitForSelector('.flip'); await p.click('[aria-label=Back]'); await p.waitForSelector('.bed'); await p.goBack(); await p.waitForSelector('.place');
-    ok(await order() === 'herps,flowers', 'the place just played should come first'); await go(p, 'flowers'); ok(/2 of 40 in bloom/.test(await p.textContent('.meter')), 'the old goal is gone');
+    ok(await order() === 'herps,flowers,birds', 'the place just played should come first'); await go(p, 'flowers'); ok(/2 of 40 in bloom/.test(await p.textContent('.meter')), 'the old goal is gone');
     const after = await saved(p); for (const k of ['facts', 'mix', 'days', 'goal']) ok(JSON.stringify(after[k]) === JSON.stringify(before[k]), `flower ${k} changed`);
     await p.click('[aria-label^="Grown-ups"]'); const [down] = await Promise.all([p.waitForEvent('download'), p.click('button:text-is("Save a backup")')]); await p.click('.seg button:text-is("Herp house")'); await fits(p, 'herps-grown-ups');
     await p.setInputFiles('input[type=file]', await down.path()); await p.waitForSelector('text=Added Old'); await p.setInputFiles('input[type=file]', { name: 'old.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({ app: 'nature-trainer', version: '0.3.0', profile: before })) });

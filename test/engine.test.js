@@ -7,7 +7,7 @@ import { hasCartoon } from '../js/cartoon.js';
 
 const read = f => JSON.parse(fs.readFileSync(new URL('../' + f, import.meta.url)));
 const open = id => { const p = read(`packs/${id}/pack.json`); p.byId = Object.fromEntries(p.items.map(x => [x.id, x])); return p; };
-const PACKS = ['flowers', 'herps'], pack = open('flowers');
+const PACKS = ['flowers', 'herps', 'birds'], pack = open('flowers');
 const T0 = new Date(2027, 0, 5, 10).getTime();
 const rng = (s = 1) => () => (s = (s * 16807) % 2147483647) / 2147483647;
 const learn = (p, id, t = T0) => { for (let i = 0; i < 4; i++) E.answer(p, id, id, 'photo' + i, t); };
@@ -67,14 +67,17 @@ test('choices hold the answer once, no duplicates, and start easy', () => {
   assert.ok(looks < 40, `lookalikes too common for beginners: ${looks}`);
 });
 test('animals are asked for among their own kind, so the name never gives the answer away', () => {
-  const pack = open('herps'), kind = id => pack.byId[id].kind, size = k => pack.items.filter(x => x.kind === k).length;
+  for (const place of ['birds', 'herps']) {
+  const pack = open(place), kind = id => pack.byId[id].kind, size = k => pack.items.filter(x => x.kind === k).length;
   for (const x of pack.items) { assert.ok(x.kind, x.id); assert.ok(size(x.kind) >= 4, x.kind);
     for (const box of [0, 1, 2, 4]) for (let s = 1; s < 20; s++) {
       const p = newProfile('A', 'rose', true); p.facts[x.id] = { ...E.fact(p, x.id), met: true, box };
       const c = E.choices(p, pack, x.id, rng(s * 97)), same = c.filter(y => kind(y) === kind(x.id)).length;
-      assert.equal(new Set(c).size, box ? 4 : 3); assert.ok(same >= c.length - 1 || Object.keys(x.twins).length, `${x.id}: ${c}`); assert.ok(same >= 2 || pack.near[x.id], `${x.id}: ${c}`); // the lizards with no legs belong among snakes
+      assert.equal(new Set(c).size, box ? 4 : 3); assert.ok(c.filter(y => kind(y) !== kind(x.id) && !x.twins[y] && !pack.byId[y].twins[x.id]).length <= 1, `${x.id}: ${c}`); assert.ok(same >= 2 || pack.near[x.id], `${x.id}: ${c}`); // the lizards with no legs belong among snakes
       for (const y of c) assert.ok(kind(y) === kind(x.id) || x.twins[y] || pack.byId[y].twins[x.id] || (pack.near[x.id] || pack.near[x.kind] || []).includes(kind(y)), `${x.id}: ${c}`);
     } }
+  }
+  const pack = open('herps'), kind = id => pack.byId[id].kind;
   const p = newProfile('A', 'rose', true); E.meet(p, 'bullfrog');
   for (let s = 1; s < 20; s++) assert.ok(E.chooseMatch(p, pack, 6, rng(s)).every(y => kind(y) === 'frog'));
   p.mix.bullfrog = { 'box-turtle': 2 }; p.facts.bullfrog.box = 2; let hits = 0; // a real mix-up still comes back, whatever its kind
@@ -89,8 +92,7 @@ test('lookalikes are sure to come: one after the first right answer, then two', 
       } } }
 });
 test('every animal has at least two lookalikes', () => {
-  const pack = open('herps');
-  for (const x of pack.items) assert.ok(pack.items.filter(y => x.twins[y.id] || y.twins[x.id]).length >= 2, x.id);
+  for (const place of ['herps', 'birds']) { const pack = open(place); for (const x of pack.items) assert.ok(pack.items.filter(y => x.twins[y.id] || y.twins[x.id]).length >= 2, x.id); }
 });
 test('Tricky Twins always has a pair to offer', () => {
   const p = newProfile('A', 'rose', true);
@@ -113,11 +115,11 @@ test('a profile or backup from before there were places still works', () => {
   const old = newProfile('A', 'rose', true); learn(old, 'rose'); delete old.places; delete old.played;
   const p = readBackup(JSON.stringify({ app: 'nature-trainer', version: '0.3.0', profile: old }));
   assert.equal(E.blooms(progress(p, 'flowers')), 1); assert.equal(E.blooms(peek(p, 'herps')), 0);
-  assert.deepEqual(p.places, {}, 'looking at a place must not open it'); assert.deepEqual(byPlayed(p, PACKS), ['flowers', 'herps']);
+  assert.deepEqual(p.places, {}, 'looking at a place must not open it'); assert.deepEqual(byPlayed(p, PACKS), ['flowers', 'herps', 'birds']);
 });
 test('the place played last comes first on the map', () => {
-  const p = newProfile('A', 'rose', true); p.played.herps = 5; assert.deepEqual(byPlayed(p, PACKS), ['herps', 'flowers']);
-  p.played.flowers = 9; assert.deepEqual(byPlayed(p, PACKS), ['flowers', 'herps']);
+  const p = newProfile('A', 'rose', true); p.played.herps = 5; assert.deepEqual(byPlayed(p, PACKS), ['herps', 'flowers', 'birds']);
+  p.played.flowers = 9; assert.deepEqual(byPlayed(p, PACKS), ['flowers', 'herps', 'birds']);
 });
 test('ids are never shared between places', () => {
   const ids = PACKS.flatMap(k => open(k).items.map(x => x.id)); assert.equal(new Set(ids).size, ids.length);

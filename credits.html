@@ -6,7 +6,7 @@
 <p>The voice is <a href="https://github.com/OHF-Voice/piper1-gpl">Piper</a> with the US English voice Kathleen, whose recordings are CC0. Fonts are Grandstander and Atkinson Hyperlegible, under the SIL Open Font License. The cartoons were drawn in code for this game.</p>
 <div id="list"></div></main>
 <script type="module">
-for (const id of ['flowers', 'herps']) {
+for (const id of ['flowers', 'herps', 'birds']) {
 const [pack, photos] = await Promise.all(['pack', 'photos'].map(f => fetch(`packs/${id}/${f}.json`).then(r => r.json())));
 for (const x of pack.items) { const h = document.createElement('h2'), ul = document.createElement('ul'); h.textContent = x.name[0].toUpperCase() + x.name.slice(1);
   photos[x.id].forEach((p, i) => { const li = document.createElement('li'), a = document.createElement('a'); a.href = p.source; a.textContent = `Photo ${i + 1}`; li.append(a, ` by ${p.by}, ${p.license}`); ul.append(li); }); document.getElementById('list').append(h, ul); }

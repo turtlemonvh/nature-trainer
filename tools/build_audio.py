@@ -16,7 +16,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SAY = {"coneflower": "cone flower", "mophead": "mop head", "hibiscus": "[[ haɪbˈɪskəs ]]",
        "echinacea": "[[ ˌɛkɪnˈeɪʃə ]]", "dahlia": "[[ dˈæljə ]]", "portulaca": "[[ pˌɔːɹtʃəlˈækə ]]",
        "anole": "[[ ənˈoʊli ]]", "gharial": "[[ ɡˈɛɹiəl ]]", "caiman": "[[ kˈeɪmən ]]",
-       "amphiuma": "[[ ˌæmfiˈuːmə ]]"}
+       "prothonotary": "[[ pɹəθˈɑːnətˌɛɹi ]]", "merganser": "[[ mɚɡˈænsɚ ]]", "mallard": "[[ mˈælɚd ]]",
+       "grosbeak": "[[ ɡɹˈoʊsbiːk ]]", "amphiuma": "[[ ˌæmfiˈuːmə ]]"}
 
 
 def lines(pack):
