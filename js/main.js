@@ -3,7 +3,7 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup } from './store.js';
 import { head, plant, butterfly } from './cartoon.js';
 
-const VERSION = '0.2.2', BASE = 'packs/flowers/';
+const VERSION = '0.3.0', BASE = 'packs/flowers/';
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, pack, photos, back = null;
 const now = () => Date.now();
@@ -71,7 +71,7 @@ function people() {
     db.profiles.length ? h('h2', null, "Who's playing?") : h('h2', null, 'Who will grow the first garden?'),
     h('div', { class: 'gardeners' }, db.profiles.map(p => h('button', { class: 'gardener', onclick: () => enter(p) }, h('span', { html: head(p.badge) }), h('b', null, p.name), h('small', null, E.blooms(p) + ' in bloom'))),
       h('button', { class: 'gardener add', onclick: addPerson }, h('span', { class: 'plus' }, '+'), h('b', null, 'New gardener'))),
-    h('p', { class: 'foot' }, 'Progress stays on this device. ', h('a', { href: 'credits.html' }, 'Photo and voice credits')));
+    h('p', { class: 'foot' }, 'Progress stays on this device. ', h('a', { href: 'credits.html' }, 'Photo and voice credits')), aboutLink(people));
 }
 const pickOne = (box, b) => [...box.children].forEach(x => x.setAttribute('aria-pressed', x === b));
 function badgePicker(current, onpick) {
@@ -315,7 +315,24 @@ function grownups() {
       h('h3', null, 'Mixes up most'), mx.length ? h('ul', { class: 'mix' }, mx.map(m => h('li', null, h('span', null, `${cap(item(m.a).name)} and ${item(m.b).name}`), h('button', { class: 'btn small', onclick: () => twins([m.a, m.b]) }, 'Practice')))) : h('p', { class: 'small' }, 'No mix-ups yet.')),
     h('section', { class: 'card wide' }, h('h2', null, 'Every flower, hardest first'), rows.length ? h('div', { class: 'scroll' }, h('table', null, h('thead', null, h('tr', null, ['Flower', 'Stage', 'First tries right', 'Next review'].map(t => h('th', null, t)))), h('tbody', null, rows.map(x => { const f = F(x.id); return h('tr', null, h('td', null, cap(x.name)), h('td', null, ['Seed', 'Sprout', 'Bud', 'Bloom'][E.stage(f)]), h('td', null, `${f.c} of ${f.n}`), h('td', null, !f.bloomed || f.due <= now() ? 'Now' : new Date(f.due).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }))); })))) : h('p', { class: 'small' }, 'Play a round and results show up here.')),
     h('section', { class: 'card wide' }, h('h2', null, 'Move or remove'), h('p', { class: 'small' }, 'Progress lives only in this browser. Save a backup to keep it safe or move it to another device.'), h('div', { class: 'row left' }, h('button', { class: 'btn small', onclick: () => { const u = URL.createObjectURL(new Blob([JSON.stringify({ app: 'nature-trainer', version: VERSION, saved: new Date().toISOString(), profile: me })], { type: 'application/json' })); h('a', { href: u, download: `nature-trainer-${me.name.replace(/\W+/g, '-').toLowerCase()}.json` }).click(); setTimeout(() => URL.revokeObjectURL(u), 5000); } }, 'Save a backup'), h('button', { class: 'btn small', onclick: () => file.click() }, 'Open a backup'), file), msg, h('div', { class: 'row left' }, del, delB),
-      h('p', { class: 'small' }, h('span', { id: 'offline' }, offlineText), ` · Version ${VERSION} · `, h('a', { href: 'credits.html' }, 'Credits')))));
+      h('p', { class: 'small' }, h('span', { id: 'offline' }, offlineText), ` · Version ${VERSION} · `, h('a', { href: 'credits.html' }, 'Credits')))), aboutLink(grownups));
+}
+
+// ---- about, for families. Back returns to the link that opened it.
+const aboutLink = from => h('button', { class: 'textlink', onclick: () => about(from) }, 'About this game');
+function about(from) {
+  back = () => { from(); const l = app.querySelector('.textlink'); l.focus(); l.scrollIntoView({ block: 'center' }); };
+  const part = (title, ...body) => h('section', { class: 'card' }, h('h2', null, title), ...body), p = (...t) => h('p', null, ...t);
+  show('about', topbar('About Nature Trainer', back),
+    p('Nature Trainer helps kids learn to recognize real flowers by growing a garden. It is free, with no ads and no accounts.'),
+    part('What kids learn', p(`${pack.items.length} flowers, from popular garden plants to a few wildflowers of the Southeast US. Each one has many photos, so kids learn the flower and not one picture. There are four games, and flowers that get mixed up come back for more practice.`),
+      p('Questions are read aloud, so kids who can\'t read yet can play too. The Field Guide tells how to spot each flower and how it differs from its lookalikes.')),
+    part('For grown-ups', p('Pick a gardener, then tap the gear at the top of the garden. You can change the voice, sounds, reading level and goal, and see which flowers your child knows well.'),
+      p('Flowers here are for looking and smelling. Some are poisonous, so please don\'t use the game to decide what is safe to eat or touch.')),
+    part('Privacy', p('Names and progress are saved only in this browser, on this device. They are never sent anywhere.')),
+    part('The project', p('You can see how the game is made on GitHub, a website where people share computer code. The page there starts with a list of files; scroll down to read about the game. You don\'t need an account to look.'),
+      h('a', { class: 'btn', href: 'https://github.com/turtlemonvh/nature-trainer', target: '_blank', rel: 'noopener' }, 'See the project on GitHub ↗'),
+      p('The photos and voice come from people who share their work. ', h('a', { href: 'credits.html' }, 'See the credits'))));
 }
 
 // ---- offline copy, fetched quietly once the first screen is up

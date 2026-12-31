@@ -147,3 +147,7 @@ dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin: 0; }
 /* a wide, short screen such as a tablet on its side or a laptop */
 @media (min-width: 760px) and (max-height: 820px) { .pics.n4 { grid-template-columns: repeat(4, 1fr); width: 100%; } .pics.n3 { grid-template-columns: repeat(3, 1fr); width: min(100%, 780px); } .pics.n3 .pic:last-child { grid-column: auto; width: auto; justify-self: stretch; } .mystery { width: 38dvh; } }
 @media (prefers-reduced-motion: reduce) { *, *::after { animation: none !important; transition: none !important; } }
+
+/* about */
+.textlink { align-self: center; min-height: 44px; padding: 10px 14px; color: var(--soft); text-decoration: underline; text-underline-offset: 3px; }
+.about { max-width: 760px; } .about p { max-width: 62ch; } .about a.btn { align-self: flex-start; text-decoration: none; }

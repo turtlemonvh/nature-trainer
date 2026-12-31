@@ -21,6 +21,8 @@ brings a butterfly.
 The gear opens the grown-up screen for that child: flower badge, voice, sounds, reading level, goal and date, most common
 mix-ups, results for every flower, and backups. The voice can be the recorded one or any voice the device offers.
 
+An About page, linked from the first screen and the bottom of the grown-up screen, tells families what the game is and links here.
+
 Progress is saved in the browser on each device. Nothing is sent anywhere.
 
 ## Development

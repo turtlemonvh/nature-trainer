@@ -95,6 +95,16 @@ const checks = {
     await p.click('[aria-label^="Grown-ups"]'); await fits(p, 'grown-ups'); await p.click('.badges [aria-label=Iris]');
     await p.reload(); await p.waitForSelector('.gardener'); const after = (await saved(p)).badge; ok(before !== 'iris' && after === 'iris', `badge went from ${before} to ${after}`);
   } },
+  about: { view: SMALL, run: async p => { // both links open it, and Back returns to the link
+    const there = async (name, home) => {
+      await p.click('.textlink'); await p.waitForSelector('.about'); await fits(p, name);
+      ok(await p.getAttribute('.about a.btn', 'href') === 'https://github.com/turtlemonvh/nature-trainer', 'the project link is wrong');
+      await p.click('[aria-label=Back]'); await p.waitForSelector(home);
+      ok(await p.evaluate(() => { const l = document.querySelector('.textlink'), r = l.getBoundingClientRect(); return document.activeElement === l && r.top >= 0 && r.bottom <= innerHeight; }), `Back from ${name} lost its place`);
+    };
+    await fits(p, 'people'); await there('about', '.people'); await join(p); await p.click('[aria-label^="Grown-ups"]'); await there('about-grown-ups', '.grown');
+    await p.click('.textlink'); await p.setViewportSize(TABLET); await fits(p, 'about-tablet'); await p.goBack(); await p.waitForSelector('.grown'); // the device's own back button
+  } },
   voices: { view: PHONE, before: () => { // a stand-in for the device's own voices
     window.spoken = []; const list = [['Google US English', 'en-US'], ['Google UK English Female', 'en-GB']].map(([name, lang]) => ({ name, lang, voiceURI: name, localService: false }));
     window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
