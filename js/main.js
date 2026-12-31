@@ -3,7 +3,7 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup, progress, peek, byPlayed } from './store.js';
 import { head, plant, butterfly, dragonfly } from './cartoon.js';
 
-const VERSION = '0.4.0', PLACES = ['flowers', 'herps']; // in the order a new gardener sees them
+const VERSION = '0.4.1', PLACES = ['flowers', 'herps']; // in the order a new gardener sees them
 const packs = {}; // place id -> its pack, with byId, photos and base
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, back = null;
@@ -220,8 +220,7 @@ function results(kind, right, total, grew) {
 // ---- Match Up: two different pictures of the same flower
 function match() {
   back = () => garden(); played();
-  const met = E.shuffle(pack.items.filter(x => F(x.id).met).map(x => x.id)), rest = pack.items.map(x => x.id).filter(x => !met.includes(x));
-  const ids = [...met, ...rest].slice(0, me.reads ? 6 : 4);
+  const ids = E.chooseMatch(my, pack, me.reads ? 6 : 4);
   const cards = E.shuffle(ids.flatMap((id, k) => { const two = E.shuffle(files(id)); return [{ id, pic: img(two[0]) }, { id, pic: k % 2 ? h('span', { class: 'toon', html: head(id) }) : img(two[1]) }]; }));
   let open = [], left = ids.length, turns = 0, busy = false;
   const count = h('span', { class: 'streak' }, '');

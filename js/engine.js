@@ -72,14 +72,29 @@ export function chooseRound(p, pack, now, size = 10, rnd = Math.random) {
   return { queue: out, fresh };
 }
 
-// Wrong choices: easy to tell apart at first, then lookalikes and this child's own mix-ups.
+// How well x fits beside id: 1 the same kind (both frogs), .2 a kind people confuse with it, 0 neither.
+// Names like "green tree frog" say the kind out loud, so other kinds would give the answer away.
+const fits = (pack, id, x) => {
+  const a = pack.byId[id].kind, b = pack.byId[x].kind; // flowers have no kinds: they all fit
+  return a === b ? 1 : (pack.near?.[id] || pack.near?.[a] || []).includes(b) ? .2 : 0;
+};
+
+// Wrong choices: the same kind from the start, then lookalikes and this child's own mix-ups.
 export function choices(p, pack, id, rnd = Math.random) {
   const box = fact(p, id).box, n = box === 0 ? 3 : 4, looks = lookalikes(pack, id), mix = p.mix[id] || {};
-  const pool = pack.items.map(x => x.id).filter(x => x !== id);
-  const k = pool.length / 25; // keep lookalikes and mix-ups as likely in a big pack as in a small one
-  const weight = x => (looks.includes(x) ? k * [.05, .6, 3, 6][Math.min(box, 3)] : 1) + (box ? k * 12 * (mix[x] || 0) : 0) + (fact(p, x).met ? .8 : 0);
+  const others = pack.items.map(x => x.id).filter(x => x !== id), fit = x => mix[x] || looks.includes(x) ? 1 : fits(pack, id, x);
+  const pool = others.filter(fit), rest = shuffle(others.filter(x => !fit(x)), rnd);
+  const k = pool.length / 25; // keep lookalikes and mix-ups as likely in a big pool as in a small one
+  const weight = x => fit(x) * ((looks.includes(x) ? k * [.05, 2, 5, 8][Math.min(box, 3)] : 1) + (box ? k * 12 * (mix[x] || 0) : 0) + (fact(p, x).met ? .8 : 0));
   const scored = pool.map(x => [Math.pow(rnd(), 1 / weight(x)), x]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
-  return shuffle([id, ...scored.slice(0, n - 1)], rnd);
+  const extra = scored.filter(x => fit(x) < 1).slice(1), first = scored.filter(x => !extra.includes(x)); // one of another kind at most, if there are enough
+  return shuffle([id, ...[...first, ...extra, ...rest].slice(0, n - 1)], rnd);
+}
+
+// Match Up: things of one kind where there are enough, so the pairs take a closer look. Met ones first.
+export function chooseMatch(p, pack, size, rnd = Math.random) {
+  const ids = shuffle(pack.items.map(x => x.id), rnd), met = x => fact(p, x).met ? 1 : 0, seed = ids.find(met) || ids[0];
+  return ids.sort((a, b) => (b === seed) - (a === seed) || fits(pack, seed, b) - fits(pack, seed, a) || met(b) - met(a)).slice(0, size);
 }
 
 // Prefer photos this child has not yet got right, so she learns the flower and not the picture.

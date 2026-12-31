@@ -28,7 +28,8 @@ Accounts, syncing between devices, timers, lives or losing progress.
   **Match Up** pairs two different pictures of the same flower. **Tricky Twins** sorts two lookalikes.
 - **Picking questions** (`js/engine.js`): flowers due for review and recently mixed-up pairs first,
   then flowers in progress, then up to three new ones. No more than six are in progress at once.
-  Wrong choices begin easy and become lookalikes as a flower is learned.
+  Wrong choices become lookalikes as a flower is learned. Animals have a `kind` (snake, frog, turtle, lizard, salamander), and
+  wrong choices are the same kind from the first question: "find the tree frog" among snakes is no question at all.
 - **Map (home).** One card per place, last played on top, so it is easy to pick back up. Starting a game moves a place up;
   only looking does not. Games stay in one place; Back returns to it, and its map button leads out.
 - **Herp house.** Same rules, other pictures: empty home, tracks, peeking out, moved in. A dragonfly stands in for the butterfly.
