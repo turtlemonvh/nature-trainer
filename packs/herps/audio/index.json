@@ -123,6 +123,10 @@
 "green-tree-frog.vs.green-frog-4da9dae6.mp3",
 "A green tree frog is small, with sticky round toes. A green frog is bigger, sits by the water, and has no toe pads."
 ],
+"green-tree-frog.vs.squirrel-tree-frog": [
+"green-tree-frog.vs.squirrel-tree-frog-b5ae9ff6.mp3",
+"A green tree frog has a crisp white stripe down its side. A squirrel tree frog is smaller, and its stripe is blurry or missing."
+],
 "box-turtle.find0": [
 "box-turtle.find0-d37010ad.mp3",
 "Find the box turtle."
@@ -307,6 +311,14 @@
 "green-anole.vs.brown-anole-c14fbe8e.mp3",
 "A green anole is plain green or plain brown, with a long pointed nose. A brown anole is never green, has a shorter nose, and often has a pattern on its back."
 ],
+"green-anole.vs.knight-anole": [
+"green-anole.vs.knight-anole-955763a8.mp3",
+"A green anole is small and slim. A knight anole is big, with a bony head and a light stripe on its shoulder."
+],
+"green-anole.vs.green-iguana": [
+"green-anole.vs.green-iguana-2ff3c202.mp3",
+"A green anole fits on a leaf, and its back is smooth. A green iguana is huge, with tall spines down its back."
+],
 "timber-rattlesnake.find0": [
 "timber-rattlesnake.find0-22ef7c46.mp3",
 "Find the timber rattlesnake."
@@ -419,6 +431,14 @@
 "american-toad.vs.bullfrog-325dafd6.mp3",
 "A toad is dry and bumpy, and lives on land. A bullfrog is smooth and wet, and stays by the water."
 ],
+"american-toad.vs.fowlers-toad": [
+"american-toad.vs.fowlers-toad-6318312d.mp3",
+"Count the warts in the dark spots! An American toad has one or two in each spot. Fowler's toad has three or more."
+],
+"american-toad.vs.spadefoot-toad": [
+"american-toad.vs.spadefoot-toad-a86e896e.mp3",
+"An American toad has bumpy skin and wide eyes. A spadefoot toad is smooth, with eyes like a cat."
+],
 "coral-snake.find0": [
 "coral-snake.find0-3cbf27ed.mp3",
 "Find the coral snake."
@@ -498,6 +518,18 @@
 "alligator.fact": [
 "alligator.fact-b69e0e14.mp3",
 "A mother alligator carries her babies to the water in her mouth, very gently."
+],
+"alligator.vs.american-crocodile": [
+"alligator.vs.american-crocodile-1360bd93.mp3",
+"An alligator has a wide, round snout, and its bottom teeth hide when its mouth is shut. A crocodile has a narrow snout, and a bottom tooth sticks up."
+],
+"alligator.vs.spectacled-caiman": [
+"alligator.vs.spectacled-caiman-795148f2.mp3",
+"A caiman is smaller, with a bony ridge between its eyes, like glasses. An alligator has no ridge there."
+],
+"alligator.vs.gharial": [
+"alligator.vs.gharial-0a5ed13e.mp3",
+"An alligator has a wide, round snout. A gharial has a snout as thin as a stick."
 ],
 "painted-turtle.find0": [
 "painted-turtle.find0-6fbf4d7c.mp3",
@@ -723,6 +755,10 @@
 "five-lined-skink.vs.fence-lizard-1580c326.mp3",
 "A skink is smooth and shiny, with stripes. A fence lizard is rough and spiky, with zigzags on its back."
 ],
+"five-lined-skink.vs.broad-headed-skink": [
+"five-lined-skink.vs.broad-headed-skink-9c106605.mp3",
+"These two are tricky, even for grown-ups! A broad-headed skink grows much bigger, and the male has a wide orange head. A five-lined skink stays small and slim."
+],
 "spotted-salamander.find0": [
 "spotted-salamander.find0-b1d9749e.mp3",
 "Find the spotted salamander."
@@ -854,6 +890,18 @@
 "rough-green-snake.fact": [
 "rough-green-snake.fact-e939c959.mp3",
 "It looks just like a vine. It eats caterpillars, crickets and spiders."
+],
+"rough-green-snake.vs.smooth-green-snake": [
+"rough-green-snake.vs.smooth-green-snake-a06165a7.mp3",
+"A rough green snake is long and skinny, and climbs in bushes. A smooth green snake is short and shiny, and stays in the grass."
+],
+"rough-green-snake.vs.green-vine-snake": [
+"rough-green-snake.vs.green-vine-snake-336b0ab8.mp3",
+"A rough green snake has a short, round nose. A green vine snake has a long nose, as pointy as a pencil."
+],
+"rough-green-snake.vs.green-tree-python": [
+"rough-green-snake.vs.green-tree-python-b656c565.mp3",
+"A rough green snake is as skinny as a shoelace. A green tree python is thick, and rests in loops on a branch."
 ],
 "bullfrog.find0": [
 "bullfrog.find0-609820f0.mp3",
@@ -1315,6 +1363,10 @@
 "kingsnake.fact-2930c9ab.mp3",
 "It eats other snakes, even venomous ones. That is why it is called the king."
 ],
+"kingsnake.vs.mud-snake": [
+"kingsnake.vs.mud-snake-4788a551.mp3",
+"A kingsnake has thin white or yellow bands on top. A mud snake is plain black on top, with red along its sides."
+],
 "musk-turtle.find0": [
 "musk-turtle.find0-10ac49c3.mp3",
 "Find the musk turtle."
@@ -1479,6 +1531,18 @@
 "softshell-turtle.fact-1679bef3.mp3",
 "It hides in the sand under the water, and pokes up its long nose to breathe."
 ],
+"softshell-turtle.vs.smooth-softshell": [
+"softshell-turtle.vs.smooth-softshell-5fa15c0a.mp3",
+"A spiny softshell has little bumps along the front of its shell, and spotty feet. A smooth softshell has a smooth front edge and plain feet."
+],
+"softshell-turtle.vs.pig-nosed-turtle": [
+"softshell-turtle.vs.pig-nosed-turtle-8e9aa6c8.mp3",
+"A softshell has a thin nose like a straw, and webbed feet. A pig-nosed turtle has a wide pig nose, and flippers."
+],
+"softshell-turtle.vs.snapping-turtle": [
+"softshell-turtle.vs.snapping-turtle-3066bf40.mp3",
+"A softshell is flat and smooth, with a skinny nose. A snapping turtle has a hard, rough shell and a hooked beak."
+],
 "scarlet-snake.find0": [
 "scarlet-snake.find0-c1780a96.mp3",
 "Find the scarlet snake."
@@ -1603,6 +1667,10 @@
 "gopher-tortoise.fact-63d9cb87.mp3",
 "It digs a long, deep burrow. Hundreds of other kinds of animals use it too!"
 ],
+"gopher-tortoise.vs.desert-tortoise": [
+"gopher-tortoise.vs.desert-tortoise-b57fe162.mp3",
+"They look very much alike! A gopher tortoise has a low, smooth shell, and lives in the Southeast. A desert tortoise has a taller, bumpier shell, and lives in the desert."
+],
 "coachwhip.find0": [
 "coachwhip.find0-fd82f010.mp3",
 "Find the coachwhip."
@@ -1691,6 +1759,14 @@
 "glass-lizard.vs.garter-snake-b02cea1e.mp3",
 "A glass lizard can blink, and it has ear holes. A garter snake has no eyelids and no ear holes."
 ],
+"glass-lizard.vs.ribbon-snake": [
+"glass-lizard.vs.ribbon-snake-8a47d606.mp3",
+"A glass lizard is stiff and shiny, and it can blink. A ribbon snake is thin and bendy, with three bright stripes."
+],
+"glass-lizard.vs.slow-worm": [
+"glass-lizard.vs.slow-worm-170eb3d6.mp3",
+"A glass lizard has a long groove along its side, and often stripes. A slow worm is smooth like polished metal, with no groove."
+],
 "pine-snake.find0": [
 "pine-snake.find0-4d5ea4ec.mp3",
 "Find the pine snake."
@@ -1722,6 +1798,18 @@
 "pine-snake.vs.corn-snake": [
 "pine-snake.vs.corn-snake-1ab22bfb.mp3",
 "A pine snake is white or tan with dark brown or black blotches. A corn snake is orange, with red blotches."
+],
+"pine-snake.vs.bullsnake": [
+"pine-snake.vs.bullsnake-e8d04662.mp3",
+"A pine snake is white or pale gray. A bullsnake is yellow, with a dark line from its eye to its jaw."
+],
+"pine-snake.vs.coachwhip": [
+"pine-snake.vs.coachwhip-365296d8.mp3",
+"A pine snake is thick, with blotches near its tail. A coachwhip is skinny and dark at the head, with no blotches."
+],
+"pine-snake.vs.rat-snake": [
+"pine-snake.vs.rat-snake-8ee21707.mp3",
+"A pine snake has a pointy nose and a pale, thick body. A rat snake has a flat, square nose, and is great at climbing."
 ],
 "cooter.find0": [
 "cooter.find0-763918b5.mp3",
@@ -1830,5 +1918,1005 @@
 "mud-snake.vs.cottonmouth": [
 "mud-snake.vs.cottonmouth-0bdf6e07.mp3",
 "A mud snake is smooth and shiny, with red on its sides. A cottonmouth has a blocky head, and no red."
+],
+"american-crocodile.find0": [
+"american-crocodile.find0-2bfe19f5.mp3",
+"Find the American crocodile."
+],
+"american-crocodile.name0": [
+"american-crocodile.name0-1aedf4b0.mp3",
+"American crocodile."
+],
+"american-crocodile.is": [
+"american-crocodile.is-9b54095f.mp3",
+"That's an American crocodile."
+],
+"american-crocodile.meet": [
+"american-crocodile.meet-4bff113f.mp3",
+"Meet the American crocodile!"
+],
+"american-crocodile.spot": [
+"american-crocodile.spot-5d8d5ccd.mp3",
+"Look for a long, narrow snout and grayish skin. When its mouth is shut, you can still see a big tooth sticking up on each side."
+],
+"american-crocodile.intro": [
+"american-crocodile.intro-1aedf4b0.mp3",
+"American crocodile."
+],
+"american-crocodile.fact": [
+"american-crocodile.fact-66f8d237.mp3",
+"South Florida is the only place in the world where alligators and crocodiles both live in the wild."
+],
+"american-crocodile.vs.spectacled-caiman": [
+"american-crocodile.vs.spectacled-caiman-96aabeeb.mp3",
+"A crocodile has a narrow snout with a tooth sticking up. A caiman has a rounder snout, and a ridge between its eyes."
+],
+"american-crocodile.vs.gharial": [
+"american-crocodile.vs.gharial-aab65158.mp3",
+"A crocodile snout gets thinner bit by bit. A gharial snout is thin all the way along, like a stick."
+],
+"spectacled-caiman.find0": [
+"spectacled-caiman.find0-b8d115db.mp3",
+"Find the spectacled caiman."
+],
+"spectacled-caiman.name0": [
+"spectacled-caiman.name0-b7c81321.mp3",
+"Spectacled caiman."
+],
+"spectacled-caiman.is": [
+"spectacled-caiman.is-a4e99d2b.mp3",
+"That's a spectacled caiman."
+],
+"spectacled-caiman.meet": [
+"spectacled-caiman.meet-ca45da9c.mp3",
+"Meet the spectacled caiman!"
+],
+"spectacled-caiman.spot": [
+"spectacled-caiman.spot-be0d9794.mp3",
+"Look for a bony ridge between the eyes, like the middle of a pair of glasses. It is smaller than an alligator, and often olive green."
+],
+"spectacled-caiman.intro": [
+"spectacled-caiman.intro-b7c81321.mp3",
+"Spectacled caiman."
+],
+"spectacled-caiman.fact": [
+"spectacled-caiman.fact-a3db538e.mp3",
+"Spectacles is an old word for glasses. That is how it got its name!"
+],
+"spectacled-caiman.vs.gharial": [
+"spectacled-caiman.vs.gharial-6577c80f.mp3",
+"A caiman has a short, rounded snout. A gharial has a long, skinny one."
+],
+"gharial.find0": [
+"gharial.find0-bf9472de.mp3",
+"Find the gharial."
+],
+"gharial.name0": [
+"gharial.name0-4c509c44.mp3",
+"Gharial."
+],
+"gharial.is": [
+"gharial.is-4858a07d.mp3",
+"That's a gharial."
+],
+"gharial.meet": [
+"gharial.meet-8b156808.mp3",
+"Meet the gharial!"
+],
+"gharial.spot": [
+"gharial.spot-b6192e7f.mp3",
+"Look for a very long, very thin snout, full of little sharp teeth. Grown males have a round bump on the tip of the nose."
+],
+"gharial.intro": [
+"gharial.intro-4c509c44.mp3",
+"Gharial."
+],
+"gharial.fact": [
+"gharial.fact-e7f534ad.mp3",
+"Its skinny snout swishes through the water to catch fish."
+],
+"smooth-green-snake.find0": [
+"smooth-green-snake.find0-7a627e78.mp3",
+"Find the smooth green snake."
+],
+"smooth-green-snake.name0": [
+"smooth-green-snake.name0-58704780.mp3",
+"Smooth green snake."
+],
+"smooth-green-snake.find1": [
+"smooth-green-snake.find1-6c163378.mp3",
+"Find the grass snake."
+],
+"smooth-green-snake.name1": [
+"smooth-green-snake.name1-273190bf.mp3",
+"Grass snake."
+],
+"smooth-green-snake.is": [
+"smooth-green-snake.is-39a9dad4.mp3",
+"That's a smooth green snake."
+],
+"smooth-green-snake.meet": [
+"smooth-green-snake.meet-706c3f51.mp3",
+"Meet the smooth green snake!"
+],
+"smooth-green-snake.spot": [
+"smooth-green-snake.spot-04d02628.mp3",
+"Look for a small, bright green snake with smooth, shiny scales and a white or pale yellow belly. It stays low in the grass."
+],
+"smooth-green-snake.intro": [
+"smooth-green-snake.intro-8f2fa383.mp3",
+"Smooth green snake. Some people call it grass snake."
+],
+"smooth-green-snake.fact": [
+"smooth-green-snake.fact-33b6596d.mp3",
+"Mothers sometimes share one nest and lay all their eggs together."
+],
+"smooth-green-snake.vs.green-vine-snake": [
+"smooth-green-snake.vs.green-vine-snake-9692ffb1.mp3",
+"A smooth green snake is small, with a round nose. A green vine snake is very long, with a sharp, pointy nose."
+],
+"green-vine-snake.find0": [
+"green-vine-snake.find0-cde64c0e.mp3",
+"Find the green vine snake."
+],
+"green-vine-snake.name0": [
+"green-vine-snake.name0-32d697ef.mp3",
+"Green vine snake."
+],
+"green-vine-snake.is": [
+"green-vine-snake.is-58e1cc64.mp3",
+"That's a green vine snake."
+],
+"green-vine-snake.meet": [
+"green-vine-snake.meet-318d303c.mp3",
+"Meet the green vine snake!"
+],
+"green-vine-snake.spot": [
+"green-vine-snake.spot-26f52b5e.mp3",
+"Look for a very long, pointed nose, like a pencil. The body is thin and leaf green, with a pale line along each side."
+],
+"green-vine-snake.intro": [
+"green-vine-snake.intro-32d697ef.mp3",
+"Green vine snake."
+],
+"green-vine-snake.fact": [
+"green-vine-snake.fact-b04f3a2a.mp3",
+"It can stick its tongue straight out and hold still, like a twig."
+],
+"green-tree-python.find0": [
+"green-tree-python.find0-bd56032b.mp3",
+"Find the green tree python."
+],
+"green-tree-python.name0": [
+"green-tree-python.name0-e9dded40.mp3",
+"Green tree python."
+],
+"green-tree-python.is": [
+"green-tree-python.is-89c4ae38.mp3",
+"That's a green tree python."
+],
+"green-tree-python.meet": [
+"green-tree-python.meet-8d9289c0.mp3",
+"Meet the green tree python!"
+],
+"green-tree-python.spot": [
+"green-tree-python.spot-eb946b96.mp3",
+"Look for a thick green snake looped over a branch, with its head resting in the middle. Many have white or yellow dots down the back."
+],
+"green-tree-python.intro": [
+"green-tree-python.intro-e9dded40.mp3",
+"Green tree python."
+],
+"green-tree-python.fact": [
+"green-tree-python.fact-2fd58301.mp3",
+"The babies are bright yellow or red. They turn green as they grow up."
+],
+"green-tree-python.vs.green-vine-snake": [
+"green-tree-python.vs.green-vine-snake-41c3edba.mp3",
+"A green tree python is thick, with a wide head. A green vine snake is thin, with a pointy head."
+],
+"bullsnake.find0": [
+"bullsnake.find0-077c38b4.mp3",
+"Find the bullsnake."
+],
+"bullsnake.name0": [
+"bullsnake.name0-18ddff38.mp3",
+"Bullsnake."
+],
+"bullsnake.find1": [
+"bullsnake.find1-c4f42a9c.mp3",
+"Find the gopher snake."
+],
+"bullsnake.name1": [
+"bullsnake.name1-2d86c72e.mp3",
+"Gopher snake."
+],
+"bullsnake.is": [
+"bullsnake.is-4e17607d.mp3",
+"That's a bullsnake."
+],
+"bullsnake.meet": [
+"bullsnake.meet-7633cbf7.mp3",
+"Meet the bullsnake!"
+],
+"bullsnake.spot": [
+"bullsnake.spot-7db78354.mp3",
+"Look for a big yellow-tan snake with dark blotches down its back and dark bands on its tail. A dark line runs from its eye to its jaw."
+],
+"bullsnake.intro": [
+"bullsnake.intro-f40bba8a.mp3",
+"Bullsnake. Some people call it gopher snake."
+],
+"bullsnake.fact": [
+"bullsnake.fact-1964bc1d.mp3",
+"When it is scared it hisses and shakes its tail, so it sounds just like a rattlesnake!"
+],
+"bullsnake.vs.diamondback-rattlesnake": [
+"bullsnake.vs.diamondback-rattlesnake-5a11021a.mp3",
+"A diamondback has diamonds, a wide head, and a rattle. A bullsnake has square blotches, a thin head, and a pointed tail."
+],
+"bullsnake.vs.corn-snake": [
+"bullsnake.vs.corn-snake-74526bed.mp3",
+"A bullsnake is yellow, with brown or black blotches. A corn snake is orange, with red blotches."
+],
+"queen-snake.find0": [
+"queen-snake.find0-68421822.mp3",
+"Find the queen snake."
+],
+"queen-snake.name0": [
+"queen-snake.name0-8c38998c.mp3",
+"Queen snake."
+],
+"queen-snake.is": [
+"queen-snake.is-9c34db35.mp3",
+"That's a queen snake."
+],
+"queen-snake.meet": [
+"queen-snake.meet-4b3dc76c.mp3",
+"Meet the queen snake!"
+],
+"queen-snake.spot": [
+"queen-snake.spot-fff31799.mp3",
+"Look for a thin brown snake with a pale yellow stripe low on each side. Its belly has brown stripes too."
+],
+"queen-snake.intro": [
+"queen-snake.intro-8c38998c.mp3",
+"Queen snake."
+],
+"queen-snake.fact": [
+"queen-snake.fact-074ceb3e.mp3",
+"It eats crayfish that have just shed their hard shells, while they are still soft."
+],
+"queen-snake.vs.garter-snake": [
+"queen-snake.vs.garter-snake-d260fe58.mp3",
+"A queen snake has a stripe low on each side, and none on top. A garter snake has one down the middle of its back too."
+],
+"queen-snake.vs.ribbon-snake": [
+"queen-snake.vs.ribbon-snake-13b44e86.mp3",
+"A queen snake has no bright stripe on top. A ribbon snake has three bright stripes and a very long tail."
+],
+"queen-snake.vs.water-snake": [
+"queen-snake.vs.water-snake-3bbdca40.mp3",
+"A queen snake is thin, with a pale stripe on each side. A water snake is thick, with dark bands."
+],
+"alligator-snapping-turtle.find0": [
+"alligator-snapping-turtle.find0-cf8a36bc.mp3",
+"Find the alligator snapping turtle."
+],
+"alligator-snapping-turtle.name0": [
+"alligator-snapping-turtle.name0-d62a253f.mp3",
+"Alligator snapping turtle."
+],
+"alligator-snapping-turtle.is": [
+"alligator-snapping-turtle.is-adda6263.mp3",
+"That's an alligator snapping turtle."
+],
+"alligator-snapping-turtle.meet": [
+"alligator-snapping-turtle.meet-93bbf8b4.mp3",
+"Meet the alligator snapping turtle!"
+],
+"alligator-snapping-turtle.spot": [
+"alligator-snapping-turtle.spot-44adb9e3.mp3",
+"Look for three rows of tall spikes along the shell, a huge head, and a sharp hooked beak."
+],
+"alligator-snapping-turtle.intro": [
+"alligator-snapping-turtle.intro-d62a253f.mp3",
+"Alligator snapping turtle."
+],
+"alligator-snapping-turtle.fact": [
+"alligator-snapping-turtle.fact-97b5d7b9.mp3",
+"Its tongue has a pink bit that wiggles like a worm. Fish swim right in to look!"
+],
+"alligator-snapping-turtle.vs.snapping-turtle": [
+"alligator-snapping-turtle.vs.snapping-turtle-0c97ab87.mp3",
+"An alligator snapping turtle has three rows of tall spikes on its shell. A snapping turtle has a smoother shell, and spikes on its tail."
+],
+"alligator-snapping-turtle.vs.musk-turtle": [
+"alligator-snapping-turtle.vs.musk-turtle-4767d0b8.mp3",
+"An alligator snapping turtle has a spiky shell and a hooked beak. A musk turtle is tiny, with a smooth shell and stripes on its face."
+],
+"mud-turtle.find0": [
+"mud-turtle.find0-37501d61.mp3",
+"Find the mud turtle."
+],
+"mud-turtle.name0": [
+"mud-turtle.name0-9e71eb53.mp3",
+"Mud turtle."
+],
+"mud-turtle.find1": [
+"mud-turtle.find1-f50344de.mp3",
+"Find the eastern mud turtle."
+],
+"mud-turtle.name1": [
+"mud-turtle.name1-b4540221.mp3",
+"Eastern mud turtle."
+],
+"mud-turtle.is": [
+"mud-turtle.is-9bf7434c.mp3",
+"That's a mud turtle."
+],
+"mud-turtle.meet": [
+"mud-turtle.meet-e64e6e64.mp3",
+"Meet the mud turtle!"
+],
+"mud-turtle.spot": [
+"mud-turtle.spot-7e774c4e.mp3",
+"Look for a small, smooth, plain brown shell. The head has yellow spots or smudges, not neat stripes."
+],
+"mud-turtle.intro": [
+"mud-turtle.intro-4299fa89.mp3",
+"Mud turtle. Some people call it eastern mud turtle."
+],
+"mud-turtle.fact": [
+"mud-turtle.fact-2b0b6b3b.mp3",
+"When the pond dries up, it digs into the mud and waits for rain."
+],
+"mud-turtle.vs.musk-turtle": [
+"mud-turtle.vs.musk-turtle-f258a73b.mp3",
+"A mud turtle has yellow spots on its head. A musk turtle has two neat stripes on its face."
+],
+"mud-turtle.vs.box-turtle": [
+"mud-turtle.vs.box-turtle-9e6852be.mp3",
+"A mud turtle has a flatter, plain brown shell. A box turtle has a tall, round shell with yellow or orange marks."
+],
+"mud-turtle.vs.snapping-turtle": [
+"mud-turtle.vs.snapping-turtle-e4bdd761.mp3",
+"A mud turtle is small, with a short tail and a smooth shell. A snapping turtle has a long tail with spikes, like a dinosaur."
+],
+"spotted-turtle.find0": [
+"spotted-turtle.find0-8c454678.mp3",
+"Find the spotted turtle."
+],
+"spotted-turtle.name0": [
+"spotted-turtle.name0-a6308aea.mp3",
+"Spotted turtle."
+],
+"spotted-turtle.is": [
+"spotted-turtle.is-5b8388cf.mp3",
+"That's a spotted turtle."
+],
+"spotted-turtle.meet": [
+"spotted-turtle.meet-90f3ba4d.mp3",
+"Meet the spotted turtle!"
+],
+"spotted-turtle.spot": [
+"spotted-turtle.spot-8fd47b20.mp3",
+"Look for a small, smooth black shell with bright yellow polka dots."
+],
+"spotted-turtle.intro": [
+"spotted-turtle.intro-a6308aea.mp3",
+"Spotted turtle."
+],
+"spotted-turtle.fact": [
+"spotted-turtle.fact-eb937c42.mp3",
+"It likes cool water. You might see one out in the sun while it is still winter."
+],
+"spotted-turtle.vs.box-turtle": [
+"spotted-turtle.vs.box-turtle-db05c555.mp3",
+"A spotted turtle has neat yellow dots on a flat black shell. A box turtle has a tall shell with yellow streaks."
+],
+"spotted-turtle.vs.painted-turtle": [
+"spotted-turtle.vs.painted-turtle-91d2b989.mp3",
+"A spotted turtle has yellow dots on its shell. A painted turtle has no dots, and red marks around the edge."
+],
+"spotted-turtle.vs.mud-turtle": [
+"spotted-turtle.vs.mud-turtle-05ed6353.mp3",
+"A spotted turtle is black, with yellow dots on its shell. A mud turtle is brown, with a plain shell."
+],
+"smooth-softshell.find0": [
+"smooth-softshell.find0-4f4a9374.mp3",
+"Find the smooth softshell."
+],
+"smooth-softshell.name0": [
+"smooth-softshell.name0-014402ed.mp3",
+"Smooth softshell."
+],
+"smooth-softshell.is": [
+"smooth-softshell.is-a520381e.mp3",
+"That's a smooth softshell."
+],
+"smooth-softshell.meet": [
+"smooth-softshell.meet-609e13a2.mp3",
+"Meet the smooth softshell!"
+],
+"smooth-softshell.spot": [
+"smooth-softshell.spot-808ce5ab.mp3",
+"Look for a flat, leathery shell with a smooth front edge and plain feet. The nose is long, like a snorkel."
+],
+"smooth-softshell.intro": [
+"smooth-softshell.intro-014402ed.mp3",
+"Smooth softshell."
+],
+"smooth-softshell.fact": [
+"smooth-softshell.fact-d0211f97.mp3",
+"It is one of the fastest turtles, in the water and on land."
+],
+"smooth-softshell.vs.pig-nosed-turtle": [
+"smooth-softshell.vs.pig-nosed-turtle-bd8a71ec.mp3",
+"A smooth softshell is as flat as a pancake, with feet. A pig-nosed turtle has a rounder shell, with flippers."
+],
+"pig-nosed-turtle.find0": [
+"pig-nosed-turtle.find0-c9dfe947.mp3",
+"Find the pig-nosed turtle."
+],
+"pig-nosed-turtle.name0": [
+"pig-nosed-turtle.name0-893c174d.mp3",
+"Pig-nosed turtle."
+],
+"pig-nosed-turtle.find1": [
+"pig-nosed-turtle.find1-5aa0de6d.mp3",
+"Find the fly river turtle."
+],
+"pig-nosed-turtle.name1": [
+"pig-nosed-turtle.name1-fdd0302b.mp3",
+"Fly river turtle."
+],
+"pig-nosed-turtle.is": [
+"pig-nosed-turtle.is-3847edbc.mp3",
+"That's a pig-nosed turtle."
+],
+"pig-nosed-turtle.meet": [
+"pig-nosed-turtle.meet-bce6e2b9.mp3",
+"Meet the pig-nosed turtle!"
+],
+"pig-nosed-turtle.spot": [
+"pig-nosed-turtle.spot-cd11bdc1.mp3",
+"Look for a wide nose like a pig, and front legs like the flippers of a sea turtle."
+],
+"pig-nosed-turtle.intro": [
+"pig-nosed-turtle.intro-b27683fe.mp3",
+"Pig-nosed turtle. Some people call it fly river turtle."
+],
+"pig-nosed-turtle.fact": [
+"pig-nosed-turtle.fact-1098783e.mp3",
+"It flaps its flippers and seems to fly through the water."
+],
+"desert-tortoise.find0": [
+"desert-tortoise.find0-849e59c6.mp3",
+"Find the desert tortoise."
+],
+"desert-tortoise.name0": [
+"desert-tortoise.name0-65effe90.mp3",
+"Desert tortoise."
+],
+"desert-tortoise.is": [
+"desert-tortoise.is-f10b83e3.mp3",
+"That's a desert tortoise."
+],
+"desert-tortoise.meet": [
+"desert-tortoise.meet-2c38f49d.mp3",
+"Meet the desert tortoise!"
+],
+"desert-tortoise.spot": [
+"desert-tortoise.spot-38f4892a.mp3",
+"Look for a tall, bumpy shell with rings on each piece, and thick legs. It lives in dry, rocky desert."
+],
+"desert-tortoise.intro": [
+"desert-tortoise.intro-65effe90.mp3",
+"Desert tortoise."
+],
+"desert-tortoise.fact": [
+"desert-tortoise.fact-ee7ad123.mp3",
+"It can go a whole year without a drink of water."
+],
+"red-footed-tortoise.find0": [
+"red-footed-tortoise.find0-0701c455.mp3",
+"Find the red-footed tortoise."
+],
+"red-footed-tortoise.name0": [
+"red-footed-tortoise.name0-9bfc87ec.mp3",
+"Red-footed tortoise."
+],
+"red-footed-tortoise.is": [
+"red-footed-tortoise.is-8ae4192b.mp3",
+"That's a red-footed tortoise."
+],
+"red-footed-tortoise.meet": [
+"red-footed-tortoise.meet-5becbf41.mp3",
+"Meet the red-footed tortoise!"
+],
+"red-footed-tortoise.spot": [
+"red-footed-tortoise.spot-32198629.mp3",
+"Look for bright red or orange scales on the legs. The shell is dark, with a yellow spot in the middle of each piece."
+],
+"red-footed-tortoise.intro": [
+"red-footed-tortoise.intro-9bfc87ec.mp3",
+"Red-footed tortoise."
+],
+"red-footed-tortoise.fact": [
+"red-footed-tortoise.fact-fea72cb6.mp3",
+"It loves fruit and flowers that fall from the trees."
+],
+"red-footed-tortoise.vs.gopher-tortoise": [
+"red-footed-tortoise.vs.gopher-tortoise-ab1fcff7.mp3",
+"A red-footed tortoise has red scales on its legs. A gopher tortoise has plain gray legs."
+],
+"red-footed-tortoise.vs.desert-tortoise": [
+"red-footed-tortoise.vs.desert-tortoise-0191d26a.mp3",
+"A red-footed tortoise has a dark shell with yellow spots, and red legs. A desert tortoise is brown and dusty all over."
+],
+"red-footed-tortoise.vs.box-turtle": [
+"red-footed-tortoise.vs.box-turtle-305e3674.mp3",
+"A red-footed tortoise has thick legs like an elephant, with red scales. A box turtle is small, with thin legs and toes."
+],
+"squirrel-tree-frog.find0": [
+"squirrel-tree-frog.find0-4bac9cc0.mp3",
+"Find the squirrel tree frog."
+],
+"squirrel-tree-frog.name0": [
+"squirrel-tree-frog.name0-a40d3f0c.mp3",
+"Squirrel tree frog."
+],
+"squirrel-tree-frog.is": [
+"squirrel-tree-frog.is-444a2f79.mp3",
+"That's a squirrel tree frog."
+],
+"squirrel-tree-frog.meet": [
+"squirrel-tree-frog.meet-f0d18784.mp3",
+"Meet the squirrel tree frog!"
+],
+"squirrel-tree-frog.spot": [
+"squirrel-tree-frog.spot-7b50c86a.mp3",
+"Look for a small, smooth frog that can be green or brown. If it has a stripe on its side, the edge is blurry."
+],
+"squirrel-tree-frog.intro": [
+"squirrel-tree-frog.intro-a40d3f0c.mp3",
+"Squirrel tree frog."
+],
+"squirrel-tree-frog.fact": [
+"squirrel-tree-frog.fact-9f0a9f73.mp3",
+"When rain is coming, it chatters from the trees like a squirrel!"
+],
+"squirrel-tree-frog.vs.gray-tree-frog": [
+"squirrel-tree-frog.vs.gray-tree-frog-8e152e1d.mp3",
+"A squirrel tree frog is small and smooth. A gray tree frog is bumpy, with a white spot under each eye."
+],
+"squirrel-tree-frog.vs.spring-peeper": [
+"squirrel-tree-frog.vs.spring-peeper-52a379b4.mp3",
+"A spring peeper has a dark X on its back. A squirrel tree frog has no X."
+],
+"fowlers-toad.find0": [
+"fowlers-toad.find0-dadebdf5.mp3",
+"Find the Fowler's toad."
+],
+"fowlers-toad.name0": [
+"fowlers-toad.name0-046d3920.mp3",
+"Fowler's toad."
+],
+"fowlers-toad.is": [
+"fowlers-toad.is-ba53c84f.mp3",
+"That's a Fowler's toad."
+],
+"fowlers-toad.meet": [
+"fowlers-toad.meet-ac43b104.mp3",
+"Meet the Fowler's toad!"
+],
+"fowlers-toad.spot": [
+"fowlers-toad.spot-d368436b.mp3",
+"Look at the dark spots on its back. Each big spot has three or more little warts in it."
+],
+"fowlers-toad.intro": [
+"fowlers-toad.intro-046d3920.mp3",
+"Fowler's toad."
+],
+"fowlers-toad.fact": [
+"fowlers-toad.fact-70662db1.mp3",
+"Its call sounds like a crying baby, or a sheep."
+],
+"fowlers-toad.vs.spadefoot-toad": [
+"fowlers-toad.vs.spadefoot-toad-aa045311.mp3",
+"Fowler's toad has dark spots full of warts. A spadefoot toad is smooth, with two curvy yellow lines and eyes like a cat."
+],
+"spadefoot-toad.find0": [
+"spadefoot-toad.find0-9dd55347.mp3",
+"Find the spadefoot toad."
+],
+"spadefoot-toad.name0": [
+"spadefoot-toad.name0-c01c8bf9.mp3",
+"Spadefoot toad."
+],
+"spadefoot-toad.find1": [
+"spadefoot-toad.find1-ffc3c5ce.mp3",
+"Find the eastern spadefoot."
+],
+"spadefoot-toad.name1": [
+"spadefoot-toad.name1-3ec43ba2.mp3",
+"Eastern spadefoot."
+],
+"spadefoot-toad.is": [
+"spadefoot-toad.is-a67ceba1.mp3",
+"That's a spadefoot toad."
+],
+"spadefoot-toad.meet": [
+"spadefoot-toad.meet-f945a607.mp3",
+"Meet the spadefoot toad!"
+],
+"spadefoot-toad.spot": [
+"spadefoot-toad.spot-c18873f7.mp3",
+"Look at its eyes: the dark part is a tall slit, like a cat. The skin is smooth, with two curvy yellow lines down the back."
+],
+"spadefoot-toad.intro": [
+"spadefoot-toad.intro-361a49f8.mp3",
+"Spadefoot toad. Some people call it eastern spadefoot."
+],
+"spadefoot-toad.fact": [
+"spadefoot-toad.fact-31fcddf6.mp3",
+"It has a hard little shovel on each back foot, and it digs itself in backwards."
+],
+"green-iguana.find0": [
+"green-iguana.find0-e8976665.mp3",
+"Find the green iguana."
+],
+"green-iguana.name0": [
+"green-iguana.name0-2ac0f0a3.mp3",
+"Green iguana."
+],
+"green-iguana.is": [
+"green-iguana.is-d3b20fda.mp3",
+"That's a green iguana."
+],
+"green-iguana.meet": [
+"green-iguana.meet-4cabc20c.mp3",
+"Meet the green iguana!"
+],
+"green-iguana.spot": [
+"green-iguana.spot-d7b21e8b.mp3",
+"Look for a very big lizard with a row of tall spines down its back and one big round scale on its cheek. The tail has dark bands."
+],
+"green-iguana.intro": [
+"green-iguana.intro-2ac0f0a3.mp3",
+"Green iguana."
+],
+"green-iguana.fact": [
+"green-iguana.fact-eea2f630.mp3",
+"On cold mornings in Florida, chilly iguanas can fall right out of the trees!"
+],
+"knight-anole.find0": [
+"knight-anole.find0-4d6745ad.mp3",
+"Find the knight anole."
+],
+"knight-anole.name0": [
+"knight-anole.name0-a851cb66.mp3",
+"Knight anole."
+],
+"knight-anole.find1": [
+"knight-anole.find1-47f21398.mp3",
+"Find the Cuban knight anole."
+],
+"knight-anole.name1": [
+"knight-anole.name1-91b89037.mp3",
+"Cuban knight anole."
+],
+"knight-anole.is": [
+"knight-anole.is-9ad1572e.mp3",
+"That's a knight anole."
+],
+"knight-anole.meet": [
+"knight-anole.meet-27e8341a.mp3",
+"Meet the knight anole!"
+],
+"knight-anole.spot": [
+"knight-anole.spot-245549c0.mp3",
+"Look for a big green lizard with a large, bony head, a yellow or white stripe on its shoulder, and another under its eye."
+],
+"knight-anole.intro": [
+"knight-anole.intro-2ed072f3.mp3",
+"Knight anole. Some people call it Cuban knight anole."
+],
+"knight-anole.fact": [
+"knight-anole.fact-d07679bd.mp3",
+"It is the biggest anole of all. It came to Florida from Cuba."
+],
+"knight-anole.vs.green-iguana": [
+"knight-anole.vs.green-iguana-9df2c61d.mp3",
+"A knight anole has a light stripe on its shoulder. A green iguana has tall spines, and a big round scale on its cheek."
+],
+"house-gecko.find0": [
+"house-gecko.find0-a342d3a2.mp3",
+"Find the house gecko."
+],
+"house-gecko.name0": [
+"house-gecko.name0-13559d60.mp3",
+"House gecko."
+],
+"house-gecko.find1": [
+"house-gecko.find1-0733013a.mp3",
+"Find the Mediterranean gecko."
+],
+"house-gecko.name1": [
+"house-gecko.name1-93bcd3c8.mp3",
+"Mediterranean gecko."
+],
+"house-gecko.is": [
+"house-gecko.is-b19988ce.mp3",
+"That's a house gecko."
+],
+"house-gecko.meet": [
+"house-gecko.meet-b98c3e2d.mp3",
+"Meet the house gecko!"
+],
+"house-gecko.spot": [
+"house-gecko.spot-a0cb2702.mp3",
+"Look for a small, pale, bumpy lizard with big eyes and wide toes. The tail often has dark rings."
+],
+"house-gecko.intro": [
+"house-gecko.intro-846299b9.mp3",
+"House gecko. Some people call it Mediterranean gecko."
+],
+"house-gecko.fact": [
+"house-gecko.fact-79cf1e39.mp3",
+"It has no eyelids that blink, so it cleans its eyes with its tongue!"
+],
+"house-gecko.vs.brown-anole": [
+"house-gecko.vs.brown-anole-f818df6a.mp3",
+"A house gecko is pale and bumpy, with huge eyes and wide toes. A brown anole has smaller eyes and a pointy nose, and likes the sun."
+],
+"house-gecko.vs.fence-lizard": [
+"house-gecko.vs.fence-lizard-af71e209.mp3",
+"A house gecko is pale, with wide sticky toes, and comes out at night. A fence lizard has spiky scales and thin toes, and likes the sun."
+],
+"broad-headed-skink.find0": [
+"broad-headed-skink.find0-e304e095.mp3",
+"Find the broad-headed skink."
+],
+"broad-headed-skink.name0": [
+"broad-headed-skink.name0-3e9b8140.mp3",
+"Broad-headed skink."
+],
+"broad-headed-skink.is": [
+"broad-headed-skink.is-f0cdb39f.mp3",
+"That's a broad-headed skink."
+],
+"broad-headed-skink.meet": [
+"broad-headed-skink.meet-a96b78da.mp3",
+"Meet the broad-headed skink!"
+],
+"broad-headed-skink.spot": [
+"broad-headed-skink.spot-17e8ad69.mp3",
+"Look for a big, smooth, shiny skink. Grown males have a wide orange head with puffy cheeks."
+],
+"broad-headed-skink.intro": [
+"broad-headed-skink.intro-3e9b8140.mp3",
+"Broad-headed skink."
+],
+"broad-headed-skink.fact": [
+"broad-headed-skink.fact-2c3dc6ea.mp3",
+"It is a great climber, and spends lots of time high up in trees."
+],
+"broad-headed-skink.vs.fence-lizard": [
+"broad-headed-skink.vs.fence-lizard-2393114f.mp3",
+"A broad-headed skink is smooth and shiny. A fence lizard is rough and spiky."
+],
+"racerunner.find0": [
+"racerunner.find0-64565cce.mp3",
+"Find the six-lined racerunner."
+],
+"racerunner.name0": [
+"racerunner.name0-cbda013e.mp3",
+"Six-lined racerunner."
+],
+"racerunner.is": [
+"racerunner.is-ff66ef7a.mp3",
+"That's a six-lined racerunner."
+],
+"racerunner.meet": [
+"racerunner.meet-59fa5586.mp3",
+"Meet the six-lined racerunner!"
+],
+"racerunner.spot": [
+"racerunner.spot-eb0c46ac.mp3",
+"Look for six thin light stripes on a slim body with a very long tail. The front half is often bright green."
+],
+"racerunner.intro": [
+"racerunner.intro-cbda013e.mp3",
+"Six-lined racerunner."
+],
+"racerunner.fact": [
+"racerunner.fact-10c9a051.mp3",
+"It can run as fast as a car driving down a quiet street!"
+],
+"racerunner.vs.five-lined-skink": [
+"racerunner.vs.five-lined-skink-f711c7f1.mp3",
+"A racerunner has six stripes and dull skin, and often a green front half. A five-lined skink has five stripes and shiny skin."
+],
+"racerunner.vs.fence-lizard": [
+"racerunner.vs.fence-lizard-5fb5207d.mp3",
+"A racerunner has long, straight stripes. A fence lizard has zigzags and spiky scales."
+],
+"slow-worm.find0": [
+"slow-worm.find0-553b16ce.mp3",
+"Find the slow worm."
+],
+"slow-worm.name0": [
+"slow-worm.name0-e8494fee.mp3",
+"Slow worm."
+],
+"slow-worm.is": [
+"slow-worm.is-28ca6d7d.mp3",
+"That's a slow worm."
+],
+"slow-worm.meet": [
+"slow-worm.meet-5fb5287e.mp3",
+"Meet the slow worm!"
+],
+"slow-worm.spot": [
+"slow-worm.spot-e5ec59a7.mp3",
+"It is a lizard with no legs. Look for smooth, shiny skin like bronze or copper, and eyes that can blink."
+],
+"slow-worm.intro": [
+"slow-worm.intro-e8494fee.mp3",
+"Slow worm."
+],
+"slow-worm.fact": [
+"slow-worm.fact-e5d11933.mp3",
+"It is not slow, and it is not a worm. One lived in a zoo for more than fifty years!"
+],
+"slow-worm.vs.worm-snake": [
+"slow-worm.vs.worm-snake-859881da.mp3",
+"A slow worm can blink, and it is as shiny as metal. A worm snake cannot blink, and its belly is pink."
+],
+"cave-salamander.find0": [
+"cave-salamander.find0-fd7fd512.mp3",
+"Find the cave salamander."
+],
+"cave-salamander.name0": [
+"cave-salamander.name0-6ca45554.mp3",
+"Cave salamander."
+],
+"cave-salamander.is": [
+"cave-salamander.is-f228fe44.mp3",
+"That's a cave salamander."
+],
+"cave-salamander.meet": [
+"cave-salamander.meet-1f969c81.mp3",
+"Meet the cave salamander!"
+],
+"cave-salamander.spot": [
+"cave-salamander.spot-355dca10.mp3",
+"Look for a slim orange salamander with black dots, big eyes, and a tail longer than its body."
+],
+"cave-salamander.intro": [
+"cave-salamander.intro-6ca45554.mp3",
+"Cave salamander."
+],
+"cave-salamander.fact": [
+"cave-salamander.fact-03e5e459.mp3",
+"It climbs damp rock walls, and lives where the light of a cave starts to fade."
+],
+"cave-salamander.vs.red-eft": [
+"cave-salamander.vs.red-eft-3b45f443.mp3",
+"A cave salamander is smooth, with lots of black dots and a very long tail. A red eft is rough, with a few red dots."
+],
+"cave-salamander.vs.red-salamander": [
+"cave-salamander.vs.red-salamander-41e44f0b.mp3",
+"A cave salamander is slim, with big dark eyes and a very long tail. A red salamander is chubby, with yellow eyes and a short tail."
+],
+"california-newt.find0": [
+"california-newt.find0-51263096.mp3",
+"Find the California newt."
+],
+"california-newt.name0": [
+"california-newt.name0-7b339cbc.mp3",
+"California newt."
+],
+"california-newt.is": [
+"california-newt.is-3fbfa22f.mp3",
+"That's a California newt."
+],
+"california-newt.meet": [
+"california-newt.meet-41f0f356.mp3",
+"Meet the California newt!"
+],
+"california-newt.spot": [
+"california-newt.spot-3e7254f0.mp3",
+"Look for rough brown skin on top and a bright orange belly."
+],
+"california-newt.intro": [
+"california-newt.intro-7b339cbc.mp3",
+"California newt."
+],
+"california-newt.fact": [
+"california-newt.fact-c56a5428.mp3",
+"If it is scared, it bends up to show its orange belly. That means: my skin is poison!"
+],
+"california-newt.vs.red-eft": [
+"california-newt.vs.red-eft-67686876.mp3",
+"A California newt is brown on top, with an orange belly. A red eft is orange all over, with red dots."
+],
+"california-newt.vs.red-salamander": [
+"california-newt.vs.red-salamander-57000cbd.mp3",
+"A California newt has rough brown skin and no dots. A red salamander is slimy and red, with black specks."
+],
+"tiger-salamander.find0": [
+"tiger-salamander.find0-5d6dd62f.mp3",
+"Find the tiger salamander."
+],
+"tiger-salamander.name0": [
+"tiger-salamander.name0-d7f714e5.mp3",
+"Tiger salamander."
+],
+"tiger-salamander.is": [
+"tiger-salamander.is-187f9846.mp3",
+"That's a tiger salamander."
+],
+"tiger-salamander.meet": [
+"tiger-salamander.meet-3b7564ef.mp3",
+"Meet the tiger salamander!"
+],
+"tiger-salamander.spot": [
+"tiger-salamander.spot-8776c44d.mp3",
+"Look for a big, thick salamander with yellow or tan blotches in all different shapes, even low on its sides."
+],
+"tiger-salamander.intro": [
+"tiger-salamander.intro-d7f714e5.mp3",
+"Tiger salamander."
+],
+"tiger-salamander.fact": [
+"tiger-salamander.fact-b635f53e.mp3",
+"It is one of the biggest salamanders that live on land."
+],
+"tiger-salamander.vs.spotted-salamander": [
+"tiger-salamander.vs.spotted-salamander-8aa9171b.mp3",
+"A tiger salamander has blotches in all shapes, even on its sides. A spotted salamander has round dots, in two rows on its back."
+],
+"fire-salamander.find0": [
+"fire-salamander.find0-be7a3a3d.mp3",
+"Find the fire salamander."
+],
+"fire-salamander.name0": [
+"fire-salamander.name0-638131a4.mp3",
+"Fire salamander."
+],
+"fire-salamander.is": [
+"fire-salamander.is-ccec88f4.mp3",
+"That's a fire salamander."
+],
+"fire-salamander.meet": [
+"fire-salamander.meet-097ad476.mp3",
+"Meet the fire salamander!"
+],
+"fire-salamander.spot": [
+"fire-salamander.spot-ee855ea5.mp3",
+"Look for shiny black skin with bright yellow patches or stripes. There is a yellow patch behind each eye."
+],
+"fire-salamander.intro": [
+"fire-salamander.intro-638131a4.mp3",
+"Fire salamander."
+],
+"fire-salamander.fact": [
+"fire-salamander.fact-19da9d95.mp3",
+"It hides in old logs. Long ago, people saw it crawl out of their firewood and thought it was born from fire!"
+],
+"fire-salamander.vs.spotted-salamander": [
+"fire-salamander.vs.spotted-salamander-a213de30.mp3",
+"A fire salamander has big yellow patches or stripes. A spotted salamander has round dots in two rows."
+],
+"fire-salamander.vs.tiger-salamander": [
+"fire-salamander.vs.tiger-salamander-47412f6f.mp3",
+"A fire salamander is shiny black, with bright yellow behind each eye. A tiger salamander is duller, with muddy yellow blotches."
+],
+"fire-salamander.vs.marbled-salamander": [
+"fire-salamander.vs.marbled-salamander-1633a3d0.mp3",
+"A fire salamander is black and yellow. A marbled salamander is black, with white or silver bands."
 ]
 }

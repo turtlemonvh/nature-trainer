@@ -1,7 +1,7 @@
 # Nature Trainer
 
-A game for learning to recognize real plants and animals of the Southeast US: 50 flowers in the Garden, and 50 snakes, frogs,
-turtles, lizards and salamanders in the Herp house. Made for kids, including ones who can't read yet.
+A game for learning to recognize real plants and animals of the Southeast US: 50 flowers in the Garden, and 78 snakes, frogs,
+turtles, lizards, salamanders and crocodiles in the Herp house, a few of them lookalikes from farther away. Made for kids, including ones who can't read yet.
 
 **Play:** https://turtlemonvh.github.io/nature-trainer/
 

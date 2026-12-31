@@ -3,7 +3,7 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup, progress, peek, byPlayed } from './store.js';
 import { head, plant, butterfly, dragonfly } from './cartoon.js';
 
-const VERSION = '0.4.1', PLACES = ['flowers', 'herps']; // in the order a new gardener sees them
+const VERSION = '0.5.0', PLACES = ['flowers', 'herps']; // in the order a new gardener sees them
 const packs = {}; // place id -> its pack, with byId, photos and base
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, back = null;
@@ -359,7 +359,7 @@ function about(from) {
   const part = (title, ...body) => h('section', { class: 'card' }, h('h2', null, title), ...body), p = (...t) => h('p', null, ...t);
   show('about', topbar('About Nature Trainer', back),
     p('Nature Trainer helps kids learn to recognize the real plants and animals around them. It is free, with no ads and no accounts.'),
-    part('What kids learn', p(`In the garden, ${packs.flowers.items.length} flowers, from popular garden plants to a few wildflowers. In the herp house, ${packs.herps.items.length} snakes, frogs, turtles, lizards and salamanders. (A herp is a reptile or an amphibian.) All of them can be found in the Southeast US.`),
+    part('What kids learn', p(`In the garden, ${packs.flowers.items.length} flowers, from popular garden plants to a few wildflowers. In the herp house, ${packs.herps.items.length} snakes, frogs, turtles, lizards, salamanders and crocodiles. (A herp is a reptile or an amphibian.) Most can be found in the Southeast US. A few from farther away are there because they look so much like ours.`),
       p('Each one has many photos, so kids learn the real thing and not one picture. There are four games, and anything that gets mixed up comes back for more practice.'),
       p('Questions are read aloud, so kids who can\'t read yet can play too. The Field Guide tells how to spot each one and how it differs from its lookalikes.')),
     part('For grown-ups', p('Pick a player and a place, then tap the gear at the top. You can change the voice, sounds, reading level and goals, and see what your child knows well. Each place has its own goal.'),

@@ -68,17 +68,29 @@ test('choices hold the answer once, no duplicates, and start easy', () => {
 });
 test('animals are asked for among their own kind, so the name never gives the answer away', () => {
   const pack = open('herps'), kind = id => pack.byId[id].kind, size = k => pack.items.filter(x => x.kind === k).length;
-  for (const x of pack.items) { assert.ok(x.kind, x.id); if (size(x.kind) < 5) continue; // salamanders and the alligator need some company
+  for (const x of pack.items) { assert.ok(x.kind, x.id); assert.ok(size(x.kind) >= 4, x.kind);
     for (const box of [0, 1, 2, 4]) for (let s = 1; s < 20; s++) {
       const p = newProfile('A', 'rose', true); p.facts[x.id] = { ...E.fact(p, x.id), met: true, box };
       const c = E.choices(p, pack, x.id, rng(s * 97)), same = c.filter(y => kind(y) === kind(x.id)).length;
-      assert.equal(new Set(c).size, box ? 4 : 3); assert.ok(same >= c.length - 1 || Object.keys(x.twins).length, `${x.id}: ${c}`); assert.ok(same >= 2, `${x.id}: ${c}`);
+      assert.equal(new Set(c).size, box ? 4 : 3); assert.ok(same >= c.length - 1 || Object.keys(x.twins).length, `${x.id}: ${c}`); assert.ok(same >= 2 || pack.near[x.id], `${x.id}: ${c}`); // the lizards with no legs belong among snakes
       for (const y of c) assert.ok(kind(y) === kind(x.id) || x.twins[y] || pack.byId[y].twins[x.id] || (pack.near[x.id] || pack.near[x.kind] || []).includes(kind(y)), `${x.id}: ${c}`);
     } }
   const p = newProfile('A', 'rose', true); E.meet(p, 'bullfrog');
   for (let s = 1; s < 20; s++) assert.ok(E.chooseMatch(p, pack, 6, rng(s)).every(y => kind(y) === 'frog'));
   p.mix.bullfrog = { 'box-turtle': 2 }; p.facts.bullfrog.box = 2; let hits = 0; // a real mix-up still comes back, whatever its kind
   for (let s = 1; s <= 100; s++) hits += E.choices(p, pack, 'bullfrog', rng(s)).includes('box-turtle'); assert.ok(hits > 70, `${hits}`);
+});
+test('lookalikes are sure to come: one after the first right answer, then two', () => {
+  for (const place of PACKS) { const pack = open(place);
+    for (const x of pack.items) { const looks = pack.items.filter(y => x.twins[y.id] || y.twins[x.id]).map(y => y.id);
+      for (const box of [1, 2, 4]) for (let s = 1; s < 9; s++) {
+        const p = newProfile('A', 'rose', true); p.facts[x.id] = { ...E.fact(p, x.id), met: true, box };
+        const c = E.choices(p, pack, x.id, rng(s * 31)); assert.ok(c.filter(y => looks.includes(y)).length >= Math.min(box, 2, looks.length), `${x.id}: ${c}`);
+      } } }
+});
+test('every animal has at least two lookalikes', () => {
+  const pack = open('herps');
+  for (const x of pack.items) assert.ok(pack.items.filter(y => x.twins[y.id] || y.twins[x.id]).length >= 2, x.id);
 });
 test('Tricky Twins always has a pair to offer', () => {
   const p = newProfile('A', 'rose', true);
@@ -112,7 +124,7 @@ test('ids are never shared between places', () => {
 });
 test('venomous animals are marked, and no words call an animal safe to touch', () => {
   const p = open('herps'), marked = p.items.filter(x => x.venom).map(x => x.id).sort();
-  assert.deepEqual(marked, ['copperhead', 'coral-snake', 'cottonmouth', 'diamondback-rattlesnake', 'pygmy-rattlesnake', 'timber-rattlesnake']);
+  assert.deepEqual(marked, ['copperhead', 'coral-snake', 'cottonmouth', 'diamondback-rattlesnake', 'green-vine-snake', 'pygmy-rattlesnake', 'timber-rattlesnake']);
   for (const x of p.items) assert.doesNotMatch([x.spot, x.fact, ...Object.values(x.twins)].join(' '), /harmless|safe to|friendly|pick (it|one) up|not venomous/i, x.id);
 });
 for (const place of PACKS) test(`${place}: every entry has text, a cartoon, enough credited photos and every spoken line`, () => {

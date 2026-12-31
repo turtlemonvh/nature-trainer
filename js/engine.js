@@ -88,7 +88,8 @@ export function choices(p, pack, id, rnd = Math.random) {
   const weight = x => fit(x) * ((looks.includes(x) ? k * [.05, 2, 5, 8][Math.min(box, 3)] : 1) + (box ? k * 12 * (mix[x] || 0) : 0) + (fact(p, x).met ? .8 : 0));
   const scored = pool.map(x => [Math.pow(rnd(), 1 / weight(x)), x]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
   const extra = scored.filter(x => fit(x) < 1).slice(1), first = scored.filter(x => !extra.includes(x)); // one of another kind at most, if there are enough
-  return shuffle([id, ...[...first, ...extra, ...rest].slice(0, n - 1)], rnd);
+  const hard = first.filter(x => looks.includes(x) || mix[x]).slice(0, Math.min(box, 2)); // sure to be there: one after the first right answer, then two
+  return shuffle([id, ...[...new Set([...hard, ...first, ...extra, ...rest])].slice(0, n - 1)], rnd);
 }
 
 // Match Up: things of one kind where there are enough, so the pairs take a closer look. Met ones first.

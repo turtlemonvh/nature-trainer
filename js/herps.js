@@ -60,6 +60,12 @@ function lizard({ skin, edge, marks = '', under = '', tail = 'M66 60C84 66 96 58
     + (legs ? leg('M33 56L28 68L33 78') + toes(33, 78) + leg('M58 62L56 74L60 84') + toes(60, 84) : '') + eye(17, 39, 2.6, eyes) + line('M6 45Q14 48 22 46', edge, 1.4);
 }
 
+// ---- alligators and their cousins: one body, different snouts
+function croc({ skin = '#4d5b3e', dark = '#3f4a34', ridge = '#36422c', nose = 'M2 58C10 52 22 54 30 50', jaw = 'L4 66C0 64 0 60 2 58Z', extra = dot(5, 56, 2, '#36422c'), long }) {
+  const s = p('M66 58C84 56 96 66 99 80C88 74 78 78 68 78Z', dark) + p(`${nose}C38 44 60 46 74 58C82 66 80 78 68 80H34C26 78 24 70 18 68${jaw}`, skin) + p('M4 66L20 68C26 74 28 78 36 80H64C50 76 36 72 26 66Z', '#dcd6a6') + p('M34 47L38 40L42 46L47 39L51 46L57 40L61 48L68 44L71 54L79 52L80 62L88 62L87 70Z', ridge) + p('M36 76L30 90H44L48 78ZM62 76L64 90H78L74 74Z', dark) + line('M3 62L26 63', '#26301e', 1.500) + p('M6 62.500L8 67L10 62.500L13 67L15 63L18 67.500L20 63Z', '#fff') + dot(28, 50, 5, skin) + eye(28, 49, 2.600, '#e2b93a') + extra;
+  return long ? g('translate(16 14) scale(.84)', s) : s; // make room for a long snout
+}
+
 // ---- salamanders, seen from above, curving down to the right
 function salamander({ skin, edge, marks = '', legs = edge }) {
   const L = (d) => line(d, legs, 5.4);
@@ -110,7 +116,10 @@ const HERPS = {
   'five-lined-skink': () => lizard({ skin: '#1f1d22', edge: '#0d0c10', tailc: '#2f7fe8', marks: line('M10 36C28 32 52 42 68 56M12 46C30 48 48 58 66 62M20 34C40 36 56 44 69 55', '#f3dc7a', 1.700) }),
   'fence-lizard': () => lizard({ skin: '#8f8778', edge: '#4c463c', under: p('M26 53C34 60 48 67 60 66C50 62 40 58 32 52Z', '#2f7fd0'), marks: line('M34 40L38 46L42 42M44 43L48 50L52 46M54 47L57 54L62 51', '#3b352c', 2.200) + line('M78 60L80 54M88 57L87 50', '#3b352c', 2) }),
   'glass-lizard': () => snake({ pose: 's', w: 11, base: '#c9a86a', edge: '#6a5228', marks: [['#4a3a1e', 1.800], ['#e6d29a', 11, '1 5'], ['#6a5228', 4, '1 5', -2]], size: .95, top: line('M-8 -4V2', '#4a3a1e', 2.200) }),
-  alligator: () => p('M66 58C84 56 96 66 99 80C88 74 78 78 68 78Z', '#3f4a34') + p('M2 58C10 52 22 54 30 50C38 44 60 46 74 58C82 66 80 78 68 80H34C26 78 24 70 18 68L4 66C0 64 0 60 2 58Z', '#4d5b3e') + p('M4 66L20 68C26 74 28 78 36 80H64C50 76 36 72 26 66Z', '#dcd6a6') + p('M34 47L38 40L42 46L47 39L51 46L57 40L61 48L68 44L71 54L79 52L80 62L88 62L87 70Z', '#36422c') + p('M36 76L30 90H44L48 78ZM62 76L64 90H78L74 74Z', '#3f4a34') + line('M3 62L26 63', '#26301e', 1.500) + p('M6 62.500L8 67L10 62.500L13 67L15 63L18 67.500L20 63Z', '#fff') + dot(28, 50, 5, '#4d5b3e') + eye(28, 49, 2.600, '#e2b93a') + dot(5, 56, 2, '#36422c'),
+  alligator: () => croc({}),
+  'american-crocodile': () => croc({ long: 1, skin: '#9da088', dark: '#74775f', ridge: '#5c5f4c', nose: 'M-9 60C-2 57 2 60 8 59C18 58 24 54 30 50', jaw: 'L-6 67.500C-13 67 -13 62 -9 60Z', extra: line('M-10 63.500L6 63', '#26301e', 1.500) + p('M-6 63L-4 67L-2 63Z', '#fff') + p('M0 68L2.500 55L5.500 68Z', '#fff', 'stroke="#5c5f4c" stroke-width=".8"') }),
+  'spectacled-caiman': () => croc({ skin: '#7d8a4a', dark: '#5c6836', ridge: '#4a552b', extra: line('M22 48C24 43 32 43 34 47', '#4a552b', 3.4) + line('M58 56V68M66 58V70M50 54V66', '#4a552b', 3) }),
+  gharial: () => croc({ long: 1, skin: '#8a8a5c', dark: '#6b6b44', ridge: '#585838', nose: 'M-15 61.500L16 60.500C22 58 26 53 30 50', jaw: 'L-15 66.500C-18 66 -18 62 -15 61.500Z', extra: line('M-16 64L10 63.500', '#26301e', 1.300) + p('M-12 64L-11 67L-9.500 64L-7 67L-5.500 64L-3 67L-1.500 64L1 67L2.500 64L5 67L7 64Z', '#fff') + dot(-14.500, 60.500, 4, '#6b6b44') }),
 
   'green-tree-frog': () => frog({ skin: '#6cc13c', dark: '#4e9a2c', belly: '#eef6cf', pads: '#8bd45c', side: line('M22 50C27 60 28 70 27 80M78 50C73 60 72 70 73 80', '#fbf7d8', 3.600) }),
   'gray-tree-frog': () => frog({ skin: '#a5aa9c', dark: '#7c8274', belly: '#f1efe4', pads: '#c3c7ba', back: p('M40 34L50 40L60 34L64 44L56 50L50 46L42 51L36 44Z', '#6d7365'), side: p('M24 70L32 78L24 82ZM76 70L68 78L76 82Z', '#f2a32a'), face: dot(31, 41, 2.600, '#f4f4ee') + dot(69, 41, 2.600, '#f4f4ee') }),
@@ -124,6 +133,35 @@ const HERPS = {
   'spotted-salamander': () => salamander({ skin: '#2f3540', edge: '#171a20', marks: SPINE.map(([x, y], i) => dot(x + (i % 2 ? 4 : -4), y + (i % 2 ? -3 : 2), i ? 3.600 : 3, '#ffd21f')).join('') }),
   'red-salamander': () => salamander({ skin: '#e2452e', edge: '#9a2a1c', marks: SPINE.flatMap(([x, y], i) => [[x - 3, y - 2], [x + 4, y + 1], [x, y + 4]]).map(([x, y], i) => dot(x, y, i % 2 ? 1.200 : .9, '#3b120c')).join('') }),
   'marbled-salamander': () => salamander({ skin: '#25262c', edge: '#0f1014', marks: SPINE.slice(1).map(([x, y], i) => line(`M${x - 6} ${y + 4}Q${x} ${y - 3} ${x + 6} ${y - 5}`, '#e8ebee', 4)).join('') }),
+  'smooth-green-snake': () => snake({ pose: 'wave', w: 8.500, base: '#8ddc5a', edge: '#3f8a2a', belly: '#fbfae0', size: .82, marks: [['#a9ea7c', 2.400]] }),
+  'green-vine-snake': () => snake({ pose: 'climb', w: 6.500, base: '#58b83a', edge: '#2c6e20', belly: '#f3f0b0', size: .01 }) + g('translate(40 21)', line('M-32 4L-40 4', '#5aa53a', 1.6) + p('M6 -5C-6 -8 -16 -4 -34 3C-22 7 -8 8 6 5Z', '#58b83a', 'stroke="#2c6e20" stroke-width="1.2"') + line('M-30 4L4 3', '#f3f0b0', 1.800) + eye(-9, -1.500, 2.200, '#f0c43c')),
+  'green-tree-python': () => snake({ w: 15, base: '#4fb648', edge: '#1f6e34', kind: 'viper', eyes: '#e8e4b0', belly: '#d9e87a', marks: [['#fdfdf0', 3.400, '.1 13', 0, 1]] }),
+  bullsnake: () => snake({ w: 13, base: '#e6c46a', edge: '#7a5a24', marks: [['#5c3a1c', 11, '8 7', 0], ['#7d5628', 5, '3 12', -2]], head: '#dcb75c', top: line('M-14 -2L-8 7M-19 -5L-9 -8', '#4a2e16', 2.200) }),
+  'queen-snake': () => snake({ pose: 'wave', w: 8.500, base: '#6e5a40', edge: '#42341f', belly: '#efdc8c', size: .82, top: line('M-22 3L4 5', '#efdc8c', 2) }),
+
+  'alligator-snapping-turtle': () => turtle({ shell: '#4d4433', rim: '#372f22', skin: '#665a44', dome: 40, tail: 'M84 72L100 68L88 79Z', top: p('M20 60L26 42L36 50L42 30L52 42L60 28L68 42L78 33L82 50L92 48L92 66L18 70Z', '#5f5440', 'stroke="#2f281c" stroke-width="1.400"') + line('M36 50L40 66M52 42L54 66M68 42L68 66M82 50L80 66', '#2f281c', 1.600), face: p('M5 42L-4 48L-2 57L4 53L8 58Z', '#665a44') + spots([[20, 60], [26, 58]], 1.500, '#372f22') }),
+  'mud-turtle': () => g('translate(9 16) scale(.82)', turtle({ shell: '#7a5c36', rim: '#c29a52', skin: '#4a3e30', dome: 30, top: scutes('#5a4226', 1.500, 35), face: spots([[20, 50], [23, 56], [16, 58], [21, 44], [27, 62]], 1.700, '#e6c95a') })),
+  'spotted-turtle': () => turtle({ shell: '#23262b', rim: '#14161a', skin: '#2e3034', dome: 34, face: spots([[21, 50], [17, 42], [24, 58]], 2, '#f7a833'), top: spots([[30, 58], [40, 46], [46, 62], [55, 40], [60, 55], [70, 45], [75, 62], [84, 57], [35, 68], [67, 68]], 2.600, '#ffd92e') }),
+  'smooth-softshell': () => p('M86 72L98 76L86 80Z', '#a48a66') + p('M26 74L14 88H34L42 78ZM68 78L74 90H90L84 74Z', '#b59a74') + p('M30 66C20 58 14 50 10 46L-1 42L1 37L14 38C26 40 32 52 42 62Z', '#b59a74') + p('M20 72C22 58 40 52 58 52C80 52 96 60 97 72C96 82 24 82 20 72Z', '#c9a87c', 'stroke="#8a6c48" stroke-width="1.500"') + p('M24 75C40 81 78 81 94 75C90 84 30 84 24 75Z', '#f3e6cc') + line('M40 62L46 60M62 60H68M78 66L84 68M52 68H58', '#a5835a', 2) + line('M10 42L26 48', '#5c4630', 1.800) + eye(13, 41, 2.400, '#e0c060'),
+  'pig-nosed-turtle': () => turtle({ shell: '#7f8a7c', rim: '#5f6b5e', skin: '#8f9a8c', dome: 34, legs: 'M34 70C24 78 12 88 4 92C18 96 36 92 46 76ZM70 74C74 84 84 90 94 90C92 82 88 76 84 72Z', face: p('M6 42L-4 43C-6 47 -6 51 -3 53L6 52Z', '#a9b3a2') + dot(-3, 46.500, 1.200, '#3a4238') + dot(-3, 50, 1.200, '#3a4238') + line('M16 40L24 45', '#dfe5d6', 2.400), top: line('M34 50C46 42 66 42 78 50', '#6b776a', 2) }),
+  'desert-tortoise': () => turtle({ shell: '#a07d48', rim: '#b8935a', skin: '#8a7458', dome: 14, legs: 'M22 68L16 92H36L44 74ZM66 74L68 92H86L84 70Z', tail: 'M90 76L95 80L89 80Z', top: [[36, 52], [55, 34], [75, 52], [55, 60]].map(([x, y]) => oval(x, y, 9, 8, '#8a6636') + oval(x, y, 5.500, 5, '#b5925a') + oval(x, y, 2.400, 2, '#7a5830')).join('') + line('M18 91L17 95M24 91V95M30 91V95M72 91V95M80 91V95', '#5a4a36', 2.400) }),
+  'red-footed-tortoise': () => turtle({ shell: '#2e2822', rim: '#1f1a16', skin: '#4a4038', dome: 20, legs: 'M22 68L16 92H36L44 74ZM66 74L68 92H86L84 70Z', tail: 'M90 76L95 80L89 80Z', top: [[34, 54], [55, 34], [76, 54], [55, 60]].map(([x, y]) => oval(x, y, 5.500, 4.500, '#e0b04a')).join('') + spots([[23, 76], [28, 82], [21, 85], [33, 78], [73, 78], [79, 83], [74, 88], [82, 76]], 2.300, '#e8412a'), face: spots([[17, 42], [22, 46]], 2.200, '#f0982e') }),
+
+  'squirrel-tree-frog': () => frog({ size: .84, skin: '#a9b94e', dark: '#7f9038', belly: '#f3efd4', pads: '#c4d06e', back: spots([[43, 38], [58, 36], [51, 45]], 2.200, '#7a6a34'), side: line('M23 54C27 62 28 68 28 74M77 54C73 62 72 68 72 74', '#d9dc9a', 3) }),
+  'fowlers-toad': () => frog({ skin: '#b5a07a', dark: '#8f7c5a', belly: '#f1e8d2', eyes: '#d9b04a', back: line('M50 28V56', '#f0e6c4', 3) + [[39, 41], [61, 41], [27, 60], [73, 60]].map(([x, y]) => oval(x, y, 6.500, 5, '#54452e') + spots([[x - 3, y], [x + 3, y - 1], [x, y + 2.500]], 1.300, '#c9b48a')).join('') }),
+  'spadefoot-toad': () => frog({ size: .92, skin: '#6e5a3c', dark: '#54432c', belly: '#efe9da', eyes: '#f0d23c', back: line('M40 30C46 40 34 50 30 66M60 30C54 40 66 50 70 66', '#e6d25a', 3.200), face: [31, 69].map(x => dot(x, 30, 6, '#f0d23c') + oval(x, 30, 1.700, 5, '#1b1512')).join('') }),
+
+  'green-iguana': () => p('M22 34L20 24L27 31L28 21L34 32L38 24L42 36L48 29L51 41L58 36L60 47L66 44L68 54Z', '#4a7a34') + lizard({ skin: '#7fae4e', edge: '#41662a', under: p('M12 51C10 68 26 74 34 57Z', '#8fbb5e', 'stroke="#41662a" stroke-width="1"') + dot(22, 48, 3.600, '#d4e0a8', 'stroke="#41662a" stroke-width="1"'), marks: line('M80 62L79 55M88 60L85 53M94 54L88 49M97 44L90 43', '#33451f', 2.600) }),
+  'knight-anole': () => lizard({ skin: '#58b03a', edge: '#2c6a22', under: p('M14 51C8 70 28 76 34 57Z', '#f3a6b4'), marks: line('M14 44.500L27 46', '#f6ee9a', 2.600) + line('M34 47L46 54', '#f6ee9a', 4) }),
+  'house-gecko': () => lizard({ skin: '#e6c9b0', edge: '#a07c62', eyes: '#d8b45a', marks: spots([[30, 42], [37, 46], [43, 45], [48, 52], [55, 52], [60, 58], [40, 53], [26, 45]], 1.900, '#8a6248') + line('M76 62L77 55M85 61L83 54M93 56L88 50M97 46L90 45', '#8a6248', 3) }) + dot(17, 39, 5, '#e0b85a') + oval(17, 39, 1.500, 4.400, '#1b1512') + [[33, 79], [60, 85], [44, 83], [70, 83]].map(([x, y]) => dot(x - 5, y + 2, 2.200, '#e6c9b0', 'stroke="#a07c62" stroke-width="1"') + dot(x + 2, y + 3, 2.200, '#e6c9b0', 'stroke="#a07c62" stroke-width="1"')).join(''),
+  'broad-headed-skink': () => lizard({ skin: '#a5814e', edge: '#5c4424', marks: p('M3 43C7 28 26 26 33 38C32 50 28 56 20 57C10 57 3 51 3 43Z', '#ee6f2c', 'stroke="#a54414" stroke-width="1.400"') + line('M40 45C50 48 60 54 68 60', '#c9a670', 2) + eye(16, 38, 2.600) + line('M4 46Q13 50 22 47', '#a54414', 1.400) }),
+  racerunner: () => lizard({ skin: '#5e5136', edge: '#33290f', tailc: '#8a7a58', marks: p('M9 42C14 35 24 34 31 40C36 42 42 44 46 47L40 54C32 52 28 50 24 50C16 50 10 48 9 42Z', '#7cc24a') + line('M26 37C44 40 58 48 68 57M24 43C42 45 56 53 67 61M26 49C38 51 50 58 60 64', '#f6eeb0', 1.700) + eye(17, 39, 2.600) }),
+  'slow-worm': () => snake({ pose: 'wave', w: 10, base: '#b98a4e', edge: '#6b4a24', size: .8, marks: [['#e2be82', 3], ['#7a5630', 1, '', 0]] }),
+
+  'cave-salamander': () => salamander({ skin: '#f08a34', edge: '#b0541a', marks: SPINE.flatMap(([x, y], i) => [[x - 4, y - 1], [x + 4, y + 2]]).map(([x, y]) => dot(x, y, 1.900, '#24150e')).join('') }),
+  'california-newt': () => salamander({ skin: '#7a4e30', edge: '#ee8a2c', legs: '#d9782a', marks: line('M26 30C34 42 46 54 64 74', '#8f6242', 3) }),
+  'tiger-salamander': () => salamander({ skin: '#4a4434', edge: '#27231a', marks: SPINE.map(([x, y], i) => oval(x + (i % 2 ? 3 : -3), y, i % 3 ? 5 : 3.400, i % 2 ? 3 : 4.400, '#d9b83e', `transform="rotate(${i * 47} ${x} ${y})"`)).join('') }),
+  'fire-salamander': () => salamander({ skin: '#1c1b20', edge: '#0a0a0c', marks: dot(12, 26, 2.800, '#ffd21f') + dot(28, 22, 2.800, '#ffd21f') + line('M26 32L30 40M36 45L46 58M52 58L58 68M62 75L74 84', '#ffd21f', 5) + line('M42 47L48 52M60 66L66 74', '#ffd21f', 3.400) }),
 };
 // The mud snake's red belly climbs its sides in bars.
 function POSEBARS(c) { return `<path d="${POSE.s.d}" transform="translate(0 4.500)" fill="none" stroke="${c}" stroke-width="5" stroke-dasharray="4 5"/>`; }
@@ -132,8 +170,9 @@ export const isHerp = id => id in HERPS;
 export const herp = id => HERPS[id]();
 
 // ---- homes
-const POND = new Set(['cottonmouth', 'water-snake', 'mud-snake', 'ribbon-snake', 'alligator', 'painted-turtle', 'slider', 'cooter', 'snapping-turtle', 'musk-turtle', 'softshell-turtle', 'bullfrog', 'green-frog', 'leopard-frog', 'green-tree-frog', 'spring-peeper']);
-const SNAKY = new Set(Object.keys(HERPS).filter(id => /snake|copperhead|cottonmouth|racer|coachwhip|glass/.test(id)));
+const POND = new Set(['cottonmouth', 'water-snake', 'mud-snake', 'ribbon-snake', 'alligator', 'painted-turtle', 'slider', 'cooter', 'snapping-turtle', 'musk-turtle', 'softshell-turtle', 'bullfrog', 'green-frog', 'leopard-frog', 'green-tree-frog', 'spring-peeper',
+  'american-crocodile', 'spectacled-caiman', 'gharial', 'queen-snake', 'alligator-snapping-turtle', 'mud-turtle', 'spotted-turtle', 'smooth-softshell', 'pig-nosed-turtle', 'california-newt']);
+const SNAKY = new Set(Object.keys(HERPS).filter(id => /snake|copperhead|cottonmouth|black-racer|coachwhip|glass|python|slow-worm/.test(id)));
 const leaf = (x, y, r, s, c) => p('M0 0C-12 -8 -10 -26 0 -34C10 -26 12 -8 0 0Z', c, `transform="translate(${x} ${y}) rotate(${r}) scale(${s})"`);
 const bush = (x, y, s, a, b) => [-70, -40, -12, 16, 44, 72].map((r, i) => leaf(x, y, r, s, i % 2 ? a : b)).join('');
 const reeds = [[8, -6], [14, 4], [90, 5]].map(([x, r]) => g(`translate(${x} 138) rotate(${r})`, line('M0 0V-44', '#5c8f3a', 3) + `<rect x="-3" y="-50" width="6" height="15" rx="3" fill="#7a4a26"/>`)).join('');

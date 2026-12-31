@@ -15,7 +15,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # Words the voice gets wrong: respelled, or as sounds in [[ ]].
 SAY = {"coneflower": "cone flower", "mophead": "mop head", "hibiscus": "[[ haɪbˈɪskəs ]]",
        "echinacea": "[[ ˌɛkɪnˈeɪʃə ]]", "dahlia": "[[ dˈæljə ]]", "portulaca": "[[ pˌɔːɹtʃəlˈækə ]]",
-       "anole": "[[ ənˈoʊli ]]", "amphiuma": "[[ ˌæmfiˈuːmə ]]"}
+       "anole": "[[ ənˈoʊli ]]", "gharial": "[[ ɡˈɛɹiəl ]]", "caiman": "[[ kˈeɪmən ]]",
+       "amphiuma": "[[ ˌæmfiˈuːmə ]]"}
 
 
 def lines(pack):
