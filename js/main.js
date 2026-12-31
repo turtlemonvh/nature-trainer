@@ -3,7 +3,7 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup } from './store.js';
 import { head, plant, butterfly } from './cartoon.js';
 
-const VERSION = '0.2.1', BASE = 'packs/flowers/';
+const VERSION = '0.2.2', BASE = 'packs/flowers/';
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, pack, photos, back = null;
 const now = () => Date.now();

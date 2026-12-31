@@ -12,7 +12,9 @@ import onnxruntime
 from piper_tts import PiperVoice, SynthesisConfig
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SAY = {"echinacea": "[[ ˌɛkɪnˈeɪʃə ]]", "dahlia": "[[ dˈæljə ]]", "portulaca": "[[ pˌɔːɹtʃəlˈækə ]]"}  # sounds for words the voice gets wrong
+# Words the voice gets wrong: respelled, or as sounds in [[ ]].
+SAY = {"coneflower": "cone flower", "mophead": "mop head", "hibiscus": "[[ haɪbˈɪskəs ]]",
+       "echinacea": "[[ ˌɛkɪnˈeɪʃə ]]", "dahlia": "[[ dˈæljə ]]", "portulaca": "[[ pˌɔːɹtʃəlˈækə ]]"}
 
 
 def lines(pack):
@@ -34,7 +36,9 @@ def lines(pack):
 
 
 def spoken(text):
-    return re.sub(r"\b(" + "|".join(SAY) + r")\b", lambda m: SAY[m[0].lower()], text, flags=re.I)
+    text = re.sub(r"\b(" + "|".join(SAY) + r")\b", lambda m: SAY[m[0].lower()], text, flags=re.I)
+    # Punctuation goes inside the brackets: left outside, "!" is read aloud as "exclamation".
+    return re.sub(r" \]\]([.,!?;:])", r"\1 ]]", text)
 
 
 def start(path):
