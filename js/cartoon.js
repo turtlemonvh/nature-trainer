@@ -1,3 +1,4 @@
+import { isHerp, herp, home } from './herps.js';
 // Cartoon flowers, drawn in code. head(id) is the flower alone in a 100x100 box;
 // plant(id, stage) is the whole plant for the garden in a 100x150 box.
 const G = '#4c8c3f', GD = '#2f6b34', GL = '#7cb558';
@@ -74,15 +75,16 @@ const HEADS = {
 function ringPts(n, r) { return Array.from({ length: n }, (_, i) => [Math.sin(i * 2 * Math.PI / n) * r, -Math.cos(i * 2 * Math.PI / n) * r]); }
 
 const fallback = () => c(rays(8, 44, 14, '#f5a81c', { edge: '#c97f08' }) + circ(0, 0, 11, '#7a4a1f'));
-export const hasCartoon = id => id in HEADS;
-const inner = id => (HEADS[id] || fallback)();
+export const hasCartoon = id => id in HEADS || isHerp(id);
+const inner = id => isHerp(id) ? herp(id) : (HEADS[id] || fallback)();
 export const head = (id, cls = 'cartoon') => `<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true">${inner(id)}</svg>`;
 
 const leaf = (x, y, r, s = 1) => g(`translate(${x} ${y}) rotate(${r}) scale(${s})`, petal(26, 9, G, 1));
 const blade = (x, r, l) => g(`translate(${x} 146) rotate(${r})`, petal(l, 5, G, 1));
 const BLADES = new Set(['daylily', 'iris', 'daffodil', 'tulip', 'hyacinth', 'lavender', 'dianthus', 'calla-lily']), BUSH = new Set(['hydrangea', 'azalea', 'camellia', 'rose', 'gardenia', 'magnolia', 'lantana', 'crape-myrtle', 'peony', 'mandevilla', 'moss-rose', 'morning-glory', 'honeysuckle', 'million-bells', 'cineraria', 'poinsettia', 'phlox', 'dogwood']);
-// Garden plant by stage: 0 seed, 1 sprout, 2 bud, 3 bloom.
+// Garden plant by stage: 0 seed, 1 sprout, 2 bud, 3 bloom. Animals: 0 empty home, 1 clues, 2 peeking out, 3 moved in.
 export function plant(id, stage) {
+  if (isHerp(id)) return `<svg class="plant home" viewBox="0 0 100 150" aria-hidden="true">${home(id, stage)}</svg>`;
   const stem = (top, w = 4) => `<path d="M50 146C48 ${f((146 + top) / 2)} 52 ${f((146 + top) / 2)} 50 ${top}" stroke="${G}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
   let s;
   if (stage === 0) s = '<ellipse cx="50" cy="142" rx="13" ry="5" fill="#7c3218"/><ellipse cx="50" cy="138" rx="4.5" ry="6" fill="#e9cf9a" transform="rotate(28 50 138)"/>';
@@ -96,4 +98,5 @@ export function plant(id, stage) {
   }
   return `<svg class="plant" viewBox="0 0 100 150" aria-hidden="true">${s}</svg>`;
 }
+export const dragonfly = '<svg class="butterfly" viewBox="0 0 40 32" aria-hidden="true"><path d="M20 11C12 2 1 3 3 8C5 12 14 13 20 12C14 14 5 16 6 20C8 24 16 18 20 13C24 18 32 24 34 20C35 16 26 14 20 12C26 13 35 12 37 8C39 3 28 2 20 11Z" fill="#a9dcee" stroke="#3f8fb8"/><path d="M20 10V29" stroke="#1f6f8f" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="8" r="3.4" fill="#1f6f8f"/></svg>';
 export const butterfly = '<svg class="butterfly" viewBox="0 0 40 32" aria-hidden="true"><path d="M20 16C12 0 0 2 3 12C5 18 14 18 20 16C14 19 6 22 10 28C14 32 19 24 20 16Z" fill="#f08a24"/><path d="M20 16C28 0 40 2 37 12C35 18 26 18 20 16C26 19 34 22 30 28C26 32 21 24 20 16Z" fill="#f7a63c"/><path d="M20 10V24" stroke="#3b2416" stroke-width="2.4" stroke-linecap="round"/></svg>';

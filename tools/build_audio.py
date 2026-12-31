@@ -14,10 +14,13 @@ from piper_tts import PiperVoice, SynthesisConfig
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # Words the voice gets wrong: respelled, or as sounds in [[ ]].
 SAY = {"coneflower": "cone flower", "mophead": "mop head", "hibiscus": "[[ haɪbˈɪskəs ]]",
-       "echinacea": "[[ ˌɛkɪnˈeɪʃə ]]", "dahlia": "[[ dˈæljə ]]", "portulaca": "[[ pˌɔːɹtʃəlˈækə ]]"}
+       "echinacea": "[[ ˌɛkɪnˈeɪʃə ]]", "dahlia": "[[ dˈæljə ]]", "portulaca": "[[ pˌɔːɹtʃəlˈækə ]]",
+       "anole": "[[ ənˈoʊli ]]", "amphiuma": "[[ ˌæmfiˈuːmə ]]"}
 
 
 def lines(pack):
+    for k, text in pack.get("say", {}).items():  # what this place says instead of audio/phrases.json
+        yield f"{pack['id']}.{k}", text
     for i in pack["items"]:
         names = [i["name"], *i["aka"]]
         for n, name in enumerate(names):

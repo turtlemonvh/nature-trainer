@@ -17,7 +17,12 @@ ROOT = pathlib.Path(__file__).parent
 WANT, COLS, CELL = 30, 6, 230
 # Pass --random to sample at random instead of most-liked first, for more colors and settings.
 ORDER = "random" if "--random" in sys.argv else "votes"
-sys.argv = [a for a in sys.argv if a != "--random"]
+# Pass --animals to prefer photos marked as showing a live animal, in place of an open flower.
+FIRST = {"term_id": 17, "term_value_id": 18} if "--animals" in sys.argv else {"term_id": 12, "term_value_id": 13}
+sys.argv = [a for a in sys.argv if a not in ("--random", "--animals")]
+# Pass --southeast to look in the Southeast US before looking everywhere: many animals change color from place to place.
+BOX = {"swlat": 24.4, "swlng": -92, "nelat": 37, "nelng": -75.4} if "--southeast" in sys.argv else {}
+sys.argv = [a for a in sys.argv if a != "--southeast"]
 
 
 def get(url, tries=4):
@@ -49,14 +54,14 @@ def candidates(names):
     ids = [(n, taxon(n)) for n in names]
     print("   taxa", ids, flush=True)
     ids = [i for i in ids if i[1]]
-    # Annotated as flowering first; then anything, for garden plants few people annotate.
-    for extra in ({"term_id": 12, "term_value_id": 13}, {}):
+    # Annotated as flowering (or alive) first; then anything, as many photos are not annotated.
+    for extra in ([{**FIRST, **BOX}, BOX] if BOX else []) + [FIRST, {}]:
         for name, tid in ids:
             if len(out) >= WANT:
                 return out[:WANT]
             res = api("observations", taxon_id=tid, photo_license="cc0,cc-by", photos="true",
                       per_page=100, order_by=ORDER, **extra)["results"]
-            quota = -(-WANT // len(ids)) if extra else WANT
+            quota = -(-WANT // len(ids)) if "term_id" in extra else WANT
             n = 0
             for o in res:
                 u = o["user"]["login"]

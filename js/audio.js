@@ -2,9 +2,11 @@
 // that once a tap has started it), or the browser's own speech. Sound effects use Web Audio.
 const el = new Audio(), synth = window.speechSynthesis; let queue = [], ctx, onIdle, token = 0, utter, guard;
 export const on = { voice: true, sounds: true, device: false, name: '' }; // device: use browser speech
-const clips = {}; // key -> { url, text }
-export async function loadIndex(prefix, base) { const r = await fetch(base + 'index.json'); for (const [k, [f, text]] of Object.entries(await r.json())) clips[prefix + k] = { url: base + f, text }; }
-export const urls = () => Object.values(clips).map(c => c.url);
+const clips = {}; // key -> { url, text, set }
+export async function loadIndex(prefix, base, set) { const r = await fetch(base + 'index.json'); for (const [k, [f, text]] of Object.entries(await r.json())) clips[prefix + k] = { url: base + f, text, set }; }
+export const urls = set => Object.values(clips).filter(c => c.set === set).map(c => c.url);
+export const has = key => key in clips;
+export const url = key => clips[key].url;
 
 export const canSpeak = () => !!synth && typeof SpeechSynthesisUtterance === 'function';
 // English voices, those stored on the device first: they also work offline.

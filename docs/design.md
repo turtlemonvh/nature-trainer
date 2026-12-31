@@ -10,7 +10,7 @@ particular pictures.
 - Several children on one device, each with their own progress, goal and goal date.
 - Extra practice on the flowers each child mixes up.
 - Common names treated as equals (chrysanthemum and mum).
-- Works offline as an installed app. Room for birds, trees and other packs later.
+- Works offline as an installed app. Birds come next, in an Aviary.
 
 ## Not goals
 Accounts, syncing between devices, timers, lives or losing progress.
@@ -29,7 +29,20 @@ Accounts, syncing between devices, timers, lives or losing progress.
 - **Picking questions** (`js/engine.js`): flowers due for review and recently mixed-up pairs first,
   then flowers in progress, then up to three new ones. No more than six are in progress at once.
   Wrong choices begin easy and become lookalikes as a flower is learned.
+- **Map (home).** One card per place, last played on top, so it is easy to pick back up. Starting a game moves a place up;
+  only looking does not. Games stay in one place; Back returns to it, and its map button leads out.
+- **Herp house.** Same rules, other pictures: empty home, tracks, peeking out, moved in. A dragonfly stands in for the butterfly.
+  It leans towards snakes, above all the venomous ones, because kids should know those by sight. Tricky Twins pairs them with
+  their lookalikes, but the message is always the same: look, don't touch.
 - **Field guide**: photos, names, how to spot it, how it differs from its lookalikes, a fact, read aloud.
+
+## Saved progress
+Flower progress stays where it has always been, on the profile itself. Each new place keeps its own facts, mix-ups, days and
+goal in `profile.places[id]`, in the same shape, so the learning rules work on either. `profile.played[id]` is when a place was
+last played. Nothing is moved or converted, and old backups open as before.
+
+Other ways considered: everything in one pile (one goal and one history for all, which muddles both), or moving flowers into
+`places` too (tidier, but it means converting every child's progress, and an older cached copy of the game could lose it).
 
 ## Media
 Photos are openly licensed, from iNaturalist and (for garden varieties) Wikimedia Commons, picked by eye from contact sheets. Speech is made ahead

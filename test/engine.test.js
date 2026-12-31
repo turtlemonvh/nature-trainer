@@ -2,11 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import * as E from '../js/engine.js';
-import { newProfile, readBackup } from '../js/store.js';
+import { newProfile, readBackup, progress, peek, byPlayed } from '../js/store.js';
 import { hasCartoon } from '../js/cartoon.js';
 
 const read = f => JSON.parse(fs.readFileSync(new URL('../' + f, import.meta.url)));
-const pack = read('packs/flowers/pack.json'); pack.byId = Object.fromEntries(pack.items.map(x => [x.id, x]));
+const open = id => { const p = read(`packs/${id}/pack.json`); p.byId = Object.fromEntries(p.items.map(x => [x.id, x])); return p; };
+const PACKS = ['flowers', 'herps'], pack = open('flowers');
 const T0 = new Date(2027, 0, 5, 10).getTime();
 const rng = (s = 1) => () => (s = (s * 16807) % 2147483647) / 2147483647;
 const learn = (p, id, t = T0) => { for (let i = 0; i < 4; i++) E.answer(p, id, id, 'photo' + i, t); };
@@ -74,16 +75,44 @@ test('backups round-trip and junk is refused', () => {
   assert.equal(E.blooms(readBackup(JSON.stringify({ app: 'nature-trainer', profile: p }))), 1);
   assert.throws(() => readBackup('{}'), /not a Nature Trainer/); assert.throws(() => readBackup('hello'), /not a Nature Trainer/);
 });
-test('pack: every flower has text, a cartoon, enough credited photos and every spoken line', () => {
-  const photos = read('packs/flowers/photos.json'), audio = read('packs/flowers/audio/index.json'), phrases = read('audio/phrases.json'), pi = read('audio/index.json');
+test('each place keeps its own progress, and flower progress stays where it always was', () => {
+  const p = newProfile('A', 'rose', true); learn(p, 'rose'); const h = progress(p, 'herps');
+  learn(h, 'copperhead'); learn(h, 'box-turtle'); h.goal.n = 12;
+  assert.equal(E.blooms(progress(p, 'flowers')), 1); assert.equal(E.blooms(progress(p, 'herps')), 2);
+  assert.ok(p.facts.rose && !p.facts.copperhead); assert.equal(p.goal.n, 50); assert.equal(progress(p, 'herps'), h);
+  const q = readBackup(JSON.stringify({ app: 'nature-trainer', profile: p }));
+  assert.equal(E.blooms(peek(q, 'herps')), 2); assert.equal(peek(q, 'herps').goal.n, 12);
+});
+test('a profile or backup from before there were places still works', () => {
+  const old = newProfile('A', 'rose', true); learn(old, 'rose'); delete old.places; delete old.played;
+  const p = readBackup(JSON.stringify({ app: 'nature-trainer', version: '0.3.0', profile: old }));
+  assert.equal(E.blooms(progress(p, 'flowers')), 1); assert.equal(E.blooms(peek(p, 'herps')), 0);
+  assert.deepEqual(p.places, {}, 'looking at a place must not open it'); assert.deepEqual(byPlayed(p, PACKS), ['flowers', 'herps']);
+});
+test('the place played last comes first on the map', () => {
+  const p = newProfile('A', 'rose', true); p.played.herps = 5; assert.deepEqual(byPlayed(p, PACKS), ['herps', 'flowers']);
+  p.played.flowers = 9; assert.deepEqual(byPlayed(p, PACKS), ['flowers', 'herps']);
+});
+test('ids are never shared between places', () => {
+  const ids = PACKS.flatMap(k => open(k).items.map(x => x.id)); assert.equal(new Set(ids).size, ids.length);
+});
+test('venomous animals are marked, and no words call an animal safe to touch', () => {
+  const p = open('herps'), marked = p.items.filter(x => x.venom).map(x => x.id).sort();
+  assert.deepEqual(marked, ['copperhead', 'coral-snake', 'cottonmouth', 'diamondback-rattlesnake', 'pygmy-rattlesnake', 'timber-rattlesnake']);
+  for (const x of p.items) assert.doesNotMatch([x.spot, x.fact, ...Object.values(x.twins)].join(' '), /harmless|safe to|friendly|pick (it|one) up|not venomous/i, x.id);
+});
+for (const place of PACKS) test(`${place}: every entry has text, a cartoon, enough credited photos and every spoken line`, () => {
+  const pack = open(place), dir = `packs/${place}/`, photos = read(dir + 'photos.json'), audio = read(dir + 'audio/index.json'), phrases = read('audio/phrases.json'), pi = read('audio/index.json');
   const exists = f => fs.existsSync(new URL('../' + f, import.meta.url));
+  assert.deepEqual(Object.keys(pack.words).filter(k => k !== 'venom').sort(), Object.keys(open('flowers').words).sort(), 'every place needs the same words');
   for (const k in phrases) assert.ok(exists('audio/' + pi[k]?.[0]) && pi[k][1], k);
+  for (const k in pack.say) assert.ok(exists(dir + 'audio/' + audio[`${place}.${k}`]?.[0]), k);
   for (const x of pack.items) {
     for (const k of ['name', 'sci', 'when', 'where', 'spot', 'fact']) assert.ok(x[k], x.id + ' ' + k);
     assert.ok(hasCartoon(x.id), x.id); assert.ok(photos[x.id]?.length >= 6, x.id + ' photos');
-    for (const ph of photos[x.id]) assert.ok(ph.by && ph.license && ph.source && exists('packs/flowers/' + ph.file), ph.file);
+    for (const ph of photos[x.id]) assert.ok(ph.by && ph.license && ph.source && exists(dir + ph.file), ph.file);
     const keys = ['is', 'meet', 'spot', 'intro', 'fact', ...[x.name, ...x.aka].flatMap((_, i) => ['find' + i, 'name' + i]), ...Object.keys(x.twins).map(t => 'vs.' + t)];
-    for (const k of keys) assert.ok(exists('packs/flowers/audio/' + audio[x.id + '.' + k]?.[0]), x.id + '.' + k);
+    for (const k of keys) assert.ok(exists(dir + 'audio/' + audio[x.id + '.' + k]?.[0]), x.id + '.' + k);
     for (const t in x.twins) assert.ok(pack.byId[t], t);
   }
 });

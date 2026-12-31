@@ -1,0 +1,1834 @@
+{
+"herps.place": [
+"herps.place-12eb7429.mp3",
+"The herp house."
+],
+"herps.bloom": [
+"herps.bloom-d020919b.mp3",
+"It moved in! A new animal in your herp house!"
+],
+"herps.butterfly": [
+"herps.butterfly-bb6e0b9c.mp3",
+"You remembered! A dragonfly came to visit."
+],
+"herps.same": [
+"herps.same-9d3c2da6.mp3",
+"They're the same animal!"
+],
+"herps.home": [
+"herps.home-3213ecc2.mp3",
+"Welcome to your herp house! Tap the big button to play."
+],
+"herps.match": [
+"herps.match-02b05602.mp3",
+"Match Up. Find two pictures of the same animal."
+],
+"herps.twins": [
+"herps.twins-56a6baef.mp3",
+"Tricky Twins. Sort two animals that look alike."
+],
+"herps.guide": [
+"herps.guide-66670487.mp3",
+"Field guide. Tap an animal to learn about it."
+],
+"herps.whatis": [
+"herps.whatis-424bab05.mp3",
+"What animal is this?"
+],
+"herps.done": [
+"herps.done-42fee911.mp3",
+"All done! Look who is getting closer!"
+],
+"herps.safe": [
+"herps.safe-df863e75.mp3",
+"Wild animals are for looking, not touching. If you see a snake, stop, step back, and tell a grown-up."
+],
+"herps.venom": [
+"herps.venom-e587733a.mp3",
+"This animal is venomous. Look from far away, never touch, and tell a grown-up."
+],
+"copperhead.find0": [
+"copperhead.find0-804f1a21.mp3",
+"Find the copperhead."
+],
+"copperhead.name0": [
+"copperhead.name0-f9e1b65a.mp3",
+"Copperhead."
+],
+"copperhead.is": [
+"copperhead.is-a0cede7c.mp3",
+"That's a copperhead."
+],
+"copperhead.meet": [
+"copperhead.meet-248f7043.mp3",
+"Meet the copperhead!"
+],
+"copperhead.spot": [
+"copperhead.spot-ade54ca4.mp3",
+"Look for dark bands shaped like an hourglass: skinny on top of the back, and wide on the sides. The head is a plain coppery brown."
+],
+"copperhead.intro": [
+"copperhead.intro-f9e1b65a.mp3",
+"Copperhead."
+],
+"copperhead.fact": [
+"copperhead.fact-b2975645.mp3",
+"Baby copperheads have a bright yellow tail tip. They wiggle it like a worm to bring frogs close."
+],
+"copperhead.vs.corn-snake": [
+"copperhead.vs.corn-snake-7e6f6cfa.mp3",
+"A copperhead has bands shaped like an hourglass and a plain head. A corn snake has red blotches with black edges, and lines on its head."
+],
+"copperhead.vs.water-snake": [
+"copperhead.vs.water-snake-0c5d7b8c.mp3",
+"On a copperhead, the dark bands are skinny on top of the back. On a water snake, they are wide on top."
+],
+"copperhead.vs.cottonmouth": [
+"copperhead.vs.cottonmouth-01b8c34e.mp3",
+"A copperhead is tan and coppery. A grown cottonmouth is dark, with a dark stripe through its eye."
+],
+"green-tree-frog.find0": [
+"green-tree-frog.find0-58a0f4f0.mp3",
+"Find the green tree frog."
+],
+"green-tree-frog.name0": [
+"green-tree-frog.name0-4f308db2.mp3",
+"Green tree frog."
+],
+"green-tree-frog.is": [
+"green-tree-frog.is-074e2dc8.mp3",
+"That's a green tree frog."
+],
+"green-tree-frog.meet": [
+"green-tree-frog.meet-b5270a2a.mp3",
+"Meet the green tree frog!"
+],
+"green-tree-frog.spot": [
+"green-tree-frog.spot-16986892.mp3",
+"Look for a smooth, bright green frog with a white stripe down each side. Round sticky pads on its toes help it climb."
+],
+"green-tree-frog.intro": [
+"green-tree-frog.intro-4f308db2.mp3",
+"Green tree frog."
+],
+"green-tree-frog.fact": [
+"green-tree-frog.fact-a33cbf1c.mp3",
+"On summer nights they call over and over. It sounds like a honking duck, or a cowbell!"
+],
+"green-tree-frog.vs.gray-tree-frog": [
+"green-tree-frog.vs.gray-tree-frog-f0763aae.mp3",
+"A green tree frog is smooth, with a white stripe down its side. A gray tree frog is bumpy, with a white spot under each eye."
+],
+"green-tree-frog.vs.green-frog": [
+"green-tree-frog.vs.green-frog-4da9dae6.mp3",
+"A green tree frog is small, with sticky round toes. A green frog is bigger, sits by the water, and has no toe pads."
+],
+"box-turtle.find0": [
+"box-turtle.find0-d37010ad.mp3",
+"Find the box turtle."
+],
+"box-turtle.name0": [
+"box-turtle.name0-466dc574.mp3",
+"Box turtle."
+],
+"box-turtle.is": [
+"box-turtle.is-331aabd6.mp3",
+"That's a box turtle."
+],
+"box-turtle.meet": [
+"box-turtle.meet-c645121b.mp3",
+"Meet the box turtle!"
+],
+"box-turtle.spot": [
+"box-turtle.spot-fcc2e683.mp3",
+"Look for a tall, round shell like a dome, with yellow or orange marks. It lives on land and walks slowly through the leaves."
+],
+"box-turtle.intro": [
+"box-turtle.intro-466dc574.mp3",
+"Box turtle."
+],
+"box-turtle.fact": [
+"box-turtle.fact-494fade8.mp3",
+"A box turtle can close its shell up tight, like a box with a lid!"
+],
+"box-turtle.vs.gopher-tortoise": [
+"box-turtle.vs.gopher-tortoise-b40d0829.mp3",
+"A box turtle is small, with yellow or orange marks. A gopher tortoise is big and plain, with front feet like shovels."
+],
+"corn-snake.find0": [
+"corn-snake.find0-c665fe20.mp3",
+"Find the corn snake."
+],
+"corn-snake.name0": [
+"corn-snake.name0-fa38afc2.mp3",
+"Corn snake."
+],
+"corn-snake.find1": [
+"corn-snake.find1-a8826858.mp3",
+"Find the red rat snake."
+],
+"corn-snake.name1": [
+"corn-snake.name1-caf52b97.mp3",
+"Red rat snake."
+],
+"corn-snake.is": [
+"corn-snake.is-0407c8bf.mp3",
+"That's a corn snake."
+],
+"corn-snake.meet": [
+"corn-snake.meet-3e41d002.mp3",
+"Meet the corn snake!"
+],
+"corn-snake.spot": [
+"corn-snake.spot-8d373ac6.mp3",
+"Look for red or orange blotches with black edges, all down an orange or gray back. Lines on the head make a shape like an arrow."
+],
+"corn-snake.intro": [
+"corn-snake.intro-5f594759.mp3",
+"Corn snake. Some people call it red rat snake."
+],
+"corn-snake.fact": [
+"corn-snake.fact-9cdbb65e.mp3",
+"The belly looks like a checkerboard, or a cob of colored corn."
+],
+"corn-snake.vs.scarlet-snake": [
+"corn-snake.vs.scarlet-snake-dfb35304.mp3",
+"A corn snake has a pattern on its head and a checkered belly. A scarlet snake has a pointy red nose and a plain white belly."
+],
+"cottonmouth.find0": [
+"cottonmouth.find0-3c8df4f0.mp3",
+"Find the cottonmouth."
+],
+"cottonmouth.name0": [
+"cottonmouth.name0-79717a13.mp3",
+"Cottonmouth."
+],
+"cottonmouth.find1": [
+"cottonmouth.find1-d24844d7.mp3",
+"Find the water moccasin."
+],
+"cottonmouth.name1": [
+"cottonmouth.name1-f9302895.mp3",
+"Water moccasin."
+],
+"cottonmouth.is": [
+"cottonmouth.is-14ab8485.mp3",
+"That's a cottonmouth."
+],
+"cottonmouth.meet": [
+"cottonmouth.meet-55c41025.mp3",
+"Meet the cottonmouth!"
+],
+"cottonmouth.spot": [
+"cottonmouth.spot-437baf4d.mp3",
+"Look for a thick, dark snake with a big blocky head and a dark stripe through the eye. If it is scared, it opens its bright white mouth."
+],
+"cottonmouth.intro": [
+"cottonmouth.intro-6f18d54f.mp3",
+"Cottonmouth. Some people call it water moccasin."
+],
+"cottonmouth.fact": [
+"cottonmouth.fact-2ebd83b5.mp3",
+"It is named for the inside of its mouth, which is as white as cotton."
+],
+"cottonmouth.vs.water-snake": [
+"cottonmouth.vs.water-snake-d4941d61.mp3",
+"A cottonmouth has a blocky head with a dark stripe through the eye. A water snake has a thinner head, with dark lines up and down its lips."
+],
+"red-eft.find0": [
+"red-eft.find0-97eb91fd.mp3",
+"Find the red eft."
+],
+"red-eft.name0": [
+"red-eft.name0-04d27f9c.mp3",
+"Red eft."
+],
+"red-eft.find1": [
+"red-eft.find1-ef5200f4.mp3",
+"Find the eastern newt."
+],
+"red-eft.name1": [
+"red-eft.name1-75f0e612.mp3",
+"Eastern newt."
+],
+"red-eft.is": [
+"red-eft.is-16af9f27.mp3",
+"That's a red eft."
+],
+"red-eft.meet": [
+"red-eft.meet-89c8d44c.mp3",
+"Meet the red eft!"
+],
+"red-eft.spot": [
+"red-eft.spot-7b69ef73.mp3",
+"Look for a tiny bright orange animal with rough skin and a row of red dots down each side. It walks on the forest floor."
+],
+"red-eft.intro": [
+"red-eft.intro-bb098807.mp3",
+"Red eft. Some people call it eastern newt."
+],
+"red-eft.fact": [
+"red-eft.fact-2eedb826.mp3",
+"A red eft is a young newt. When it grows up it turns green and moves back into the water!"
+],
+"red-eft.vs.red-salamander": [
+"red-eft.vs.red-salamander-e10e6fd4.mp3",
+"A red eft is tiny and dry, with a few red dots in circles. A red salamander is fat and slimy, with lots of little black specks."
+],
+"green-anole.find0": [
+"green-anole.find0-396f7d1b.mp3",
+"Find the green anole."
+],
+"green-anole.name0": [
+"green-anole.name0-9c993b82.mp3",
+"Green anole."
+],
+"green-anole.is": [
+"green-anole.is-83ece6d4.mp3",
+"That's a green anole."
+],
+"green-anole.meet": [
+"green-anole.meet-a6520f6e.mp3",
+"Meet the green anole!"
+],
+"green-anole.spot": [
+"green-anole.spot-bef7a7b6.mp3",
+"Look for a skinny green lizard with a long pointed nose. The male puffs out a pink fan under his chin."
+],
+"green-anole.intro": [
+"green-anole.intro-9c993b82.mp3",
+"Green anole."
+],
+"green-anole.fact": [
+"green-anole.fact-50fed89f.mp3",
+"It can change from green to brown and back again."
+],
+"green-anole.vs.brown-anole": [
+"green-anole.vs.brown-anole-c14fbe8e.mp3",
+"A green anole is plain green or plain brown, with a long pointed nose. A brown anole is never green, has a shorter nose, and often has a pattern on its back."
+],
+"timber-rattlesnake.find0": [
+"timber-rattlesnake.find0-22ef7c46.mp3",
+"Find the timber rattlesnake."
+],
+"timber-rattlesnake.name0": [
+"timber-rattlesnake.name0-d9217ef3.mp3",
+"Timber rattlesnake."
+],
+"timber-rattlesnake.find1": [
+"timber-rattlesnake.find1-cd05a98b.mp3",
+"Find the canebrake rattlesnake."
+],
+"timber-rattlesnake.name1": [
+"timber-rattlesnake.name1-49ac7b6d.mp3",
+"Canebrake rattlesnake."
+],
+"timber-rattlesnake.is": [
+"timber-rattlesnake.is-f3761911.mp3",
+"That's a timber rattlesnake."
+],
+"timber-rattlesnake.meet": [
+"timber-rattlesnake.meet-e6b4af24.mp3",
+"Meet the timber rattlesnake!"
+],
+"timber-rattlesnake.spot": [
+"timber-rattlesnake.spot-4208c9bd.mp3",
+"Look for dark zigzag bands across the back, a black tail, and a rattle on the end. Many have a rusty stripe down the back."
+],
+"timber-rattlesnake.intro": [
+"timber-rattlesnake.intro-5970d402.mp3",
+"Timber rattlesnake. Some people call it canebrake rattlesnake."
+],
+"timber-rattlesnake.fact": [
+"timber-rattlesnake.fact-aeae542c.mp3",
+"A rattle is made of the same stuff as your fingernails."
+],
+"timber-rattlesnake.vs.diamondback-rattlesnake": [
+"timber-rattlesnake.vs.diamondback-rattlesnake-145a6209.mp3",
+"A timber rattlesnake has zigzag bands and a black tail. A diamondback has diamonds with light edges, and a stripe on its face."
+],
+"timber-rattlesnake.vs.pygmy-rattlesnake": [
+"timber-rattlesnake.vs.pygmy-rattlesnake-e76ced56.mp3",
+"A timber rattlesnake is big, with zigzag bands. A pygmy rattlesnake is tiny, with round dark spots."
+],
+"garter-snake.find0": [
+"garter-snake.find0-57d55f65.mp3",
+"Find the garter snake."
+],
+"garter-snake.name0": [
+"garter-snake.name0-6019fda4.mp3",
+"Garter snake."
+],
+"garter-snake.is": [
+"garter-snake.is-9e5a54f2.mp3",
+"That's a garter snake."
+],
+"garter-snake.meet": [
+"garter-snake.meet-9c769800.mp3",
+"Meet the garter snake!"
+],
+"garter-snake.spot": [
+"garter-snake.spot-a0be8874.mp3",
+"Look for long, light stripes down a dark body: one on top and one on each side. Some have a checkered pattern between the stripes."
+],
+"garter-snake.intro": [
+"garter-snake.intro-6019fda4.mp3",
+"Garter snake."
+],
+"garter-snake.fact": [
+"garter-snake.fact-3f44a945.mp3",
+"Garter snakes do not lay eggs. The babies are born live, and there can be dozens at once!"
+],
+"garter-snake.vs.ribbon-snake": [
+"garter-snake.vs.ribbon-snake-cc3f2ee9.mp3",
+"A garter snake is thicker, and its lips have dark lines. A ribbon snake is very skinny, with plain white lips and a very long tail."
+],
+"garter-snake.vs.brown-snake": [
+"garter-snake.vs.brown-snake-245025e9.mp3",
+"A garter snake has long stripes. A brown snake is small and brown, with two rows of little dark dots."
+],
+"american-toad.find0": [
+"american-toad.find0-12d568f0.mp3",
+"Find the American toad."
+],
+"american-toad.name0": [
+"american-toad.name0-3958e936.mp3",
+"American toad."
+],
+"american-toad.is": [
+"american-toad.is-2eda2288.mp3",
+"That's an American toad."
+],
+"american-toad.meet": [
+"american-toad.meet-0c6a0872.mp3",
+"Meet the American toad!"
+],
+"american-toad.spot": [
+"american-toad.spot-bfc8e113.mp3",
+"Look for a chubby brown toad with dry, bumpy skin and short legs. It hops in little hops."
+],
+"american-toad.intro": [
+"american-toad.intro-3958e936.mp3",
+"American toad."
+],
+"american-toad.fact": [
+"american-toad.fact-fa45cdb3.mp3",
+"You cannot get warts from a toad. Those bumps are just its skin!"
+],
+"american-toad.vs.bullfrog": [
+"american-toad.vs.bullfrog-325dafd6.mp3",
+"A toad is dry and bumpy, and lives on land. A bullfrog is smooth and wet, and stays by the water."
+],
+"coral-snake.find0": [
+"coral-snake.find0-3cbf27ed.mp3",
+"Find the coral snake."
+],
+"coral-snake.name0": [
+"coral-snake.name0-7227e1e6.mp3",
+"Coral snake."
+],
+"coral-snake.find1": [
+"coral-snake.find1-384e22e6.mp3",
+"Find the eastern coral snake."
+],
+"coral-snake.name1": [
+"coral-snake.name1-a996704b.mp3",
+"Eastern coral snake."
+],
+"coral-snake.is": [
+"coral-snake.is-09d6b2e5.mp3",
+"That's a coral snake."
+],
+"coral-snake.meet": [
+"coral-snake.meet-9182d8cd.mp3",
+"Meet the coral snake!"
+],
+"coral-snake.spot": [
+"coral-snake.spot-d3e0bbc5.mp3",
+"Look for rings of red, yellow and black, with red touching yellow. Its nose is black."
+],
+"coral-snake.intro": [
+"coral-snake.intro-ecb6c511.mp3",
+"Coral snake. Some people call it eastern coral snake."
+],
+"coral-snake.fact": [
+"coral-snake.fact-97c729df.mp3",
+"Coral snakes are shy. They spend most of their time hidden under leaves and dirt."
+],
+"coral-snake.vs.scarlet-kingsnake": [
+"coral-snake.vs.scarlet-kingsnake-ad34fadf.mp3",
+"On a coral snake, red touches yellow, and the nose is black. On a scarlet kingsnake, red touches black, and the nose is red."
+],
+"coral-snake.vs.scarlet-snake": [
+"coral-snake.vs.scarlet-snake-539f3d76.mp3",
+"A coral snake has rings that go all the way around, and a black nose. A scarlet snake has a white belly and a red nose."
+],
+"alligator.find0": [
+"alligator.find0-78e0f8cf.mp3",
+"Find the alligator."
+],
+"alligator.name0": [
+"alligator.name0-4688c438.mp3",
+"Alligator."
+],
+"alligator.find1": [
+"alligator.find1-2e2cd154.mp3",
+"Find the American alligator."
+],
+"alligator.name1": [
+"alligator.name1-1b4efbaf.mp3",
+"American alligator."
+],
+"alligator.is": [
+"alligator.is-a324c058.mp3",
+"That's an alligator."
+],
+"alligator.meet": [
+"alligator.meet-4df95a7d.mp3",
+"Meet the alligator!"
+],
+"alligator.spot": [
+"alligator.spot-5f6d103a.mp3",
+"Look for a huge dark reptile with a wide, round snout and a bumpy back. In the water you may see only its eyes and nose."
+],
+"alligator.intro": [
+"alligator.intro-289a808c.mp3",
+"Alligator. Some people call it American alligator."
+],
+"alligator.fact": [
+"alligator.fact-b69e0e14.mp3",
+"A mother alligator carries her babies to the water in her mouth, very gently."
+],
+"painted-turtle.find0": [
+"painted-turtle.find0-6fbf4d7c.mp3",
+"Find the painted turtle."
+],
+"painted-turtle.name0": [
+"painted-turtle.name0-c598d9ef.mp3",
+"Painted turtle."
+],
+"painted-turtle.is": [
+"painted-turtle.is-f2b9351a.mp3",
+"That's a painted turtle."
+],
+"painted-turtle.meet": [
+"painted-turtle.meet-b1783ba7.mp3",
+"Meet the painted turtle!"
+],
+"painted-turtle.spot": [
+"painted-turtle.spot-c18d3bf0.mp3",
+"Look for a smooth, dark shell with red marks around the edge. There are yellow stripes on its face."
+],
+"painted-turtle.intro": [
+"painted-turtle.intro-c598d9ef.mp3",
+"Painted turtle."
+],
+"painted-turtle.fact": [
+"painted-turtle.fact-a906e5eb.mp3",
+"Painted turtles love to sit in the sun, sometimes stacked on top of each other."
+],
+"painted-turtle.vs.slider": [
+"painted-turtle.vs.slider-91f2ef26.mp3",
+"A painted turtle has red marks around the edge of its shell. A slider has a red or yellow patch behind its eye."
+],
+"painted-turtle.vs.cooter": [
+"painted-turtle.vs.cooter-9c491575.mp3",
+"A painted turtle is small, with red on the edge of its shell. A cooter is big, with thin yellow stripes on its head."
+],
+"scarlet-kingsnake.find0": [
+"scarlet-kingsnake.find0-919b4d96.mp3",
+"Find the scarlet kingsnake."
+],
+"scarlet-kingsnake.name0": [
+"scarlet-kingsnake.name0-c22a3315.mp3",
+"Scarlet kingsnake."
+],
+"scarlet-kingsnake.is": [
+"scarlet-kingsnake.is-54e61f2e.mp3",
+"That's a scarlet kingsnake."
+],
+"scarlet-kingsnake.meet": [
+"scarlet-kingsnake.meet-7b7dfce8.mp3",
+"Meet the scarlet kingsnake!"
+],
+"scarlet-kingsnake.spot": [
+"scarlet-kingsnake.spot-acb6d766.mp3",
+"Look for rings of red, black and yellow, with red touching black. Its nose is red."
+],
+"scarlet-kingsnake.intro": [
+"scarlet-kingsnake.intro-c22a3315.mp3",
+"Scarlet kingsnake."
+],
+"scarlet-kingsnake.fact": [
+"scarlet-kingsnake.fact-ca09bfe9.mp3",
+"It looks like a coral snake, so other animals leave it alone. That trick is called mimicry."
+],
+"scarlet-kingsnake.vs.scarlet-snake": [
+"scarlet-kingsnake.vs.scarlet-snake-8830afa9.mp3",
+"A scarlet kingsnake has rings that go all the way around. A scarlet snake has a plain white belly."
+],
+"spring-peeper.find0": [
+"spring-peeper.find0-d49650f3.mp3",
+"Find the spring peeper."
+],
+"spring-peeper.name0": [
+"spring-peeper.name0-17c1e8b4.mp3",
+"Spring peeper."
+],
+"spring-peeper.is": [
+"spring-peeper.is-775d214a.mp3",
+"That's a spring peeper."
+],
+"spring-peeper.meet": [
+"spring-peeper.meet-4ab56f8b.mp3",
+"Meet the spring peeper!"
+],
+"spring-peeper.spot": [
+"spring-peeper.spot-21e987c8.mp3",
+"Look for a tiny tan frog with a dark X on its back. It is about as big as a grape."
+],
+"spring-peeper.intro": [
+"spring-peeper.intro-17c1e8b4.mp3",
+"Spring peeper."
+],
+"spring-peeper.fact": [
+"spring-peeper.fact-27433637.mp3",
+"It is small, but its peep is so loud you can hear it far away."
+],
+"spring-peeper.vs.gray-tree-frog": [
+"spring-peeper.vs.gray-tree-frog-7d855644.mp3",
+"A spring peeper is tiny and smooth, with an X on its back. A gray tree frog is bigger and bumpy, with a white spot under each eye."
+],
+"diamondback-rattlesnake.find0": [
+"diamondback-rattlesnake.find0-76482706.mp3",
+"Find the diamondback rattlesnake."
+],
+"diamondback-rattlesnake.name0": [
+"diamondback-rattlesnake.name0-7829ffaf.mp3",
+"Diamondback rattlesnake."
+],
+"diamondback-rattlesnake.find1": [
+"diamondback-rattlesnake.find1-dcd8769a.mp3",
+"Find the eastern diamondback."
+],
+"diamondback-rattlesnake.name1": [
+"diamondback-rattlesnake.name1-64b0100d.mp3",
+"Eastern diamondback."
+],
+"diamondback-rattlesnake.is": [
+"diamondback-rattlesnake.is-fbb28180.mp3",
+"That's a diamondback rattlesnake."
+],
+"diamondback-rattlesnake.meet": [
+"diamondback-rattlesnake.meet-a5fcf8f4.mp3",
+"Meet the diamondback rattlesnake!"
+],
+"diamondback-rattlesnake.spot": [
+"diamondback-rattlesnake.spot-a3235ac3.mp3",
+"Look for a row of dark diamonds with light edges down the back, a big wide head with stripes on its face, and a rattle."
+],
+"diamondback-rattlesnake.intro": [
+"diamondback-rattlesnake.intro-ac9ccf36.mp3",
+"Diamondback rattlesnake. Some people call it eastern diamondback."
+],
+"diamondback-rattlesnake.fact": [
+"diamondback-rattlesnake.fact-f6bd011a.mp3",
+"It is the biggest rattlesnake in the world."
+],
+"diamondback-rattlesnake.vs.pygmy-rattlesnake": [
+"diamondback-rattlesnake.vs.pygmy-rattlesnake-9ece48df.mp3",
+"A diamondback is huge, with diamonds down its back. A pygmy rattlesnake is tiny, with round spots."
+],
+"rat-snake.find0": [
+"rat-snake.find0-132b75e7.mp3",
+"Find the rat snake."
+],
+"rat-snake.name0": [
+"rat-snake.name0-f00ca9f8.mp3",
+"Rat snake."
+],
+"rat-snake.find1": [
+"rat-snake.find1-6b6e65fe.mp3",
+"Find the chicken snake."
+],
+"rat-snake.name1": [
+"rat-snake.name1-c1c93750.mp3",
+"Chicken snake."
+],
+"rat-snake.is": [
+"rat-snake.is-9e2c6c03.mp3",
+"That's a rat snake."
+],
+"rat-snake.meet": [
+"rat-snake.meet-6546cd04.mp3",
+"Meet the rat snake!"
+],
+"rat-snake.spot": [
+"rat-snake.spot-4494e1ac.mp3",
+"Look for a long, strong climber with a white chin. Some are shiny black, and some are yellow or gray with stripes or blotches."
+],
+"rat-snake.intro": [
+"rat-snake.intro-bc2244ac.mp3",
+"Rat snake. Some people call it chicken snake."
+],
+"rat-snake.fact": [
+"rat-snake.fact-694bd306.mp3",
+"It can climb straight up a tree trunk."
+],
+"rat-snake.vs.black-racer": [
+"rat-snake.vs.black-racer-83fa16b8.mp3",
+"A rat snake is shaped like a loaf of bread, with a flat belly, and often has a faint pattern. A black racer is skinnier, plain black, and very fast."
+],
+"rat-snake.vs.kingsnake": [
+"rat-snake.vs.kingsnake-99e64a93.mp3",
+"A rat snake may be plain black. A kingsnake is black with thin white or yellow bands, like a chain."
+],
+"five-lined-skink.find0": [
+"five-lined-skink.find0-0ee7c2a7.mp3",
+"Find the five-lined skink."
+],
+"five-lined-skink.name0": [
+"five-lined-skink.name0-ec2e8dd9.mp3",
+"Five-lined skink."
+],
+"five-lined-skink.find1": [
+"five-lined-skink.find1-7445780f.mp3",
+"Find the blue-tailed skink."
+],
+"five-lined-skink.name1": [
+"five-lined-skink.name1-a43978fb.mp3",
+"Blue-tailed skink."
+],
+"five-lined-skink.is": [
+"five-lined-skink.is-616bea0c.mp3",
+"That's a five-lined skink."
+],
+"five-lined-skink.meet": [
+"five-lined-skink.meet-3c1ac09c.mp3",
+"Meet the five-lined skink!"
+],
+"five-lined-skink.spot": [
+"five-lined-skink.spot-2e31bf72.mp3",
+"Look for a smooth, shiny lizard with five light stripes. Young ones have a bright blue tail!"
+],
+"five-lined-skink.intro": [
+"five-lined-skink.intro-5ef4a331.mp3",
+"Five-lined skink. Some people call it blue-tailed skink."
+],
+"five-lined-skink.fact": [
+"five-lined-skink.fact-cb6c1da5.mp3",
+"If something grabs its tail, the tail pops off and keeps wiggling. Then it grows a new one."
+],
+"five-lined-skink.vs.fence-lizard": [
+"five-lined-skink.vs.fence-lizard-1580c326.mp3",
+"A skink is smooth and shiny, with stripes. A fence lizard is rough and spiky, with zigzags on its back."
+],
+"spotted-salamander.find0": [
+"spotted-salamander.find0-b1d9749e.mp3",
+"Find the spotted salamander."
+],
+"spotted-salamander.name0": [
+"spotted-salamander.name0-bac95685.mp3",
+"Spotted salamander."
+],
+"spotted-salamander.is": [
+"spotted-salamander.is-530b6889.mp3",
+"That's a spotted salamander."
+],
+"spotted-salamander.meet": [
+"spotted-salamander.meet-305e3195.mp3",
+"Meet the spotted salamander!"
+],
+"spotted-salamander.spot": [
+"spotted-salamander.spot-865c95b7.mp3",
+"Look for two rows of round yellow spots down a dark, shiny body."
+],
+"spotted-salamander.intro": [
+"spotted-salamander.intro-bac95685.mp3",
+"Spotted salamander."
+],
+"spotted-salamander.fact": [
+"spotted-salamander.fact-fc6b49e7.mp3",
+"On the first warm rainy nights, they all walk to the same pool to lay eggs."
+],
+"spotted-salamander.vs.marbled-salamander": [
+"spotted-salamander.vs.marbled-salamander-86352f82.mp3",
+"A spotted salamander has round yellow spots. A marbled salamander has white or silver bands."
+],
+"water-snake.find0": [
+"water-snake.find0-d50357d8.mp3",
+"Find the water snake."
+],
+"water-snake.name0": [
+"water-snake.name0-d3e1a984.mp3",
+"Water snake."
+],
+"water-snake.find1": [
+"water-snake.find1-7df29b63.mp3",
+"Find the banded water snake."
+],
+"water-snake.name1": [
+"water-snake.name1-80c25bdd.mp3",
+"Banded water snake."
+],
+"water-snake.is": [
+"water-snake.is-54c3f720.mp3",
+"That's a water snake."
+],
+"water-snake.meet": [
+"water-snake.meet-a27f7e8b.mp3",
+"Meet the water snake!"
+],
+"water-snake.spot": [
+"water-snake.spot-0e1d47ca.mp3",
+"Look for a brown snake near water with dark bands that are wide on top of the back. There are dark lines up and down on its lips."
+],
+"water-snake.intro": [
+"water-snake.intro-f493a759.mp3",
+"Water snake. Some people call it banded water snake."
+],
+"water-snake.fact": [
+"water-snake.fact-3e1da058.mp3",
+"When it swims, you mostly see its head. A cottonmouth often floats with its whole body on top."
+],
+"water-snake.vs.mud-snake": [
+"water-snake.vs.mud-snake-e3641372.mp3",
+"A water snake is brown with bands. A mud snake is shiny black on top, with red along its belly."
+],
+"snapping-turtle.find0": [
+"snapping-turtle.find0-f861ab7a.mp3",
+"Find the snapping turtle."
+],
+"snapping-turtle.name0": [
+"snapping-turtle.name0-83c26b58.mp3",
+"Snapping turtle."
+],
+"snapping-turtle.is": [
+"snapping-turtle.is-ebe8d28b.mp3",
+"That's a snapping turtle."
+],
+"snapping-turtle.meet": [
+"snapping-turtle.meet-ec994c26.mp3",
+"Meet the snapping turtle!"
+],
+"snapping-turtle.spot": [
+"snapping-turtle.spot-0bc8db25.mp3",
+"Look for a big, rough turtle with a big head, a hooked beak, and a long bumpy tail like a dinosaur."
+],
+"snapping-turtle.intro": [
+"snapping-turtle.intro-83c26b58.mp3",
+"Snapping turtle."
+],
+"snapping-turtle.fact": [
+"snapping-turtle.fact-9264abce.mp3",
+"Its shell is too small to hide in, so it snaps to keep safe. Give it lots of room!"
+],
+"snapping-turtle.vs.musk-turtle": [
+"snapping-turtle.vs.musk-turtle-4435e2a4.mp3",
+"A snapping turtle is big, with a long bumpy tail. A musk turtle is tiny, with a smooth, tall shell and stripes on its face."
+],
+"rough-green-snake.find0": [
+"rough-green-snake.find0-e5834e15.mp3",
+"Find the rough green snake."
+],
+"rough-green-snake.name0": [
+"rough-green-snake.name0-864ed8a4.mp3",
+"Rough green snake."
+],
+"rough-green-snake.is": [
+"rough-green-snake.is-466bbc82.mp3",
+"That's a rough green snake."
+],
+"rough-green-snake.meet": [
+"rough-green-snake.meet-96a8050a.mp3",
+"Meet the rough green snake!"
+],
+"rough-green-snake.spot": [
+"rough-green-snake.spot-07b170dd.mp3",
+"Look for a very skinny snake that is bright green all over, with a pale yellow belly."
+],
+"rough-green-snake.intro": [
+"rough-green-snake.intro-864ed8a4.mp3",
+"Rough green snake."
+],
+"rough-green-snake.fact": [
+"rough-green-snake.fact-e939c959.mp3",
+"It looks just like a vine. It eats caterpillars, crickets and spiders."
+],
+"bullfrog.find0": [
+"bullfrog.find0-609820f0.mp3",
+"Find the bullfrog."
+],
+"bullfrog.name0": [
+"bullfrog.name0-083e5a39.mp3",
+"Bullfrog."
+],
+"bullfrog.is": [
+"bullfrog.is-e426b8d5.mp3",
+"That's a bullfrog."
+],
+"bullfrog.meet": [
+"bullfrog.meet-af1e3f93.mp3",
+"Meet the bullfrog!"
+],
+"bullfrog.spot": [
+"bullfrog.spot-404f5390.mp3",
+"Look for a big green or brown frog with a round eardrum behind each eye. It has no ridge down its back."
+],
+"bullfrog.intro": [
+"bullfrog.intro-083e5a39.mp3",
+"Bullfrog."
+],
+"bullfrog.fact": [
+"bullfrog.fact-412022fa.mp3",
+"Its deep call sounds like it is saying jug-o-rum!"
+],
+"bullfrog.vs.green-frog": [
+"bullfrog.vs.green-frog-3b0909e0.mp3",
+"A bullfrog has a smooth back. A green frog has a ridge down each side of its back."
+],
+"bullfrog.vs.leopard-frog": [
+"bullfrog.vs.leopard-frog-db51639c.mp3",
+"A bullfrog is plain or blotchy. A leopard frog has round dark spots."
+],
+"pygmy-rattlesnake.find0": [
+"pygmy-rattlesnake.find0-b9cefb17.mp3",
+"Find the pygmy rattlesnake."
+],
+"pygmy-rattlesnake.name0": [
+"pygmy-rattlesnake.name0-d440295f.mp3",
+"Pygmy rattlesnake."
+],
+"pygmy-rattlesnake.find1": [
+"pygmy-rattlesnake.find1-1fe38010.mp3",
+"Find the ground rattler."
+],
+"pygmy-rattlesnake.name1": [
+"pygmy-rattlesnake.name1-0998dead.mp3",
+"Ground rattler."
+],
+"pygmy-rattlesnake.is": [
+"pygmy-rattlesnake.is-9953b0f9.mp3",
+"That's a pygmy rattlesnake."
+],
+"pygmy-rattlesnake.meet": [
+"pygmy-rattlesnake.meet-5d568160.mp3",
+"Meet the pygmy rattlesnake!"
+],
+"pygmy-rattlesnake.spot": [
+"pygmy-rattlesnake.spot-cbaeaf38.mp3",
+"Look for a small gray or reddish snake with a row of dark spots and a rusty stripe. Its rattle is very tiny."
+],
+"pygmy-rattlesnake.intro": [
+"pygmy-rattlesnake.intro-44c4a052.mp3",
+"Pygmy rattlesnake. Some people call it ground rattler."
+],
+"pygmy-rattlesnake.fact": [
+"pygmy-rattlesnake.fact-8f87630f.mp3",
+"Its rattle is so small that it sounds like a buzzing bug."
+],
+"pygmy-rattlesnake.vs.hognose-snake": [
+"pygmy-rattlesnake.vs.hognose-snake-ef875d39.mp3",
+"A pygmy rattlesnake has a tiny rattle and a dark stripe by its eye. A hognose snake has a turned-up nose and no rattle."
+],
+"ringneck-snake.find0": [
+"ringneck-snake.find0-fe1bb5ce.mp3",
+"Find the ring-necked snake."
+],
+"ringneck-snake.name0": [
+"ringneck-snake.name0-15c5d3a4.mp3",
+"Ring-necked snake."
+],
+"ringneck-snake.is": [
+"ringneck-snake.is-eeb09f7e.mp3",
+"That's a ring-necked snake."
+],
+"ringneck-snake.meet": [
+"ringneck-snake.meet-808b5879.mp3",
+"Meet the ring-necked snake!"
+],
+"ringneck-snake.spot": [
+"ringneck-snake.spot-bd7d92c3.mp3",
+"Look for a small, dark gray snake with a yellow ring around its neck and a bright yellow or orange belly."
+],
+"ringneck-snake.intro": [
+"ringneck-snake.intro-15c5d3a4.mp3",
+"Ring-necked snake."
+],
+"ringneck-snake.fact": [
+"ringneck-snake.fact-54d29d7f.mp3",
+"When it is scared, it curls its tail to show the bright color underneath."
+],
+"ringneck-snake.vs.red-bellied-snake": [
+"ringneck-snake.vs.red-bellied-snake-81358326.mp3",
+"A ring-necked snake is gray with one yellow ring. A red-bellied snake is often brown, with three pale spots on its neck and a red belly."
+],
+"ringneck-snake.vs.worm-snake": [
+"ringneck-snake.vs.worm-snake-50f23f01.mp3",
+"A ring-necked snake has a yellow ring on its neck. A worm snake is plain brown on top, with a pink belly."
+],
+"fence-lizard.find0": [
+"fence-lizard.find0-1bfdbcee.mp3",
+"Find the fence lizard."
+],
+"fence-lizard.name0": [
+"fence-lizard.name0-e0b1e459.mp3",
+"Fence lizard."
+],
+"fence-lizard.is": [
+"fence-lizard.is-6445c78a.mp3",
+"That's a fence lizard."
+],
+"fence-lizard.meet": [
+"fence-lizard.meet-15e0d39d.mp3",
+"Meet the fence lizard!"
+],
+"fence-lizard.spot": [
+"fence-lizard.spot-31efd078.mp3",
+"Look for a rough, spiky gray or brown lizard with zigzag lines on its back. Males have shiny blue patches underneath."
+],
+"fence-lizard.intro": [
+"fence-lizard.intro-e0b1e459.mp3",
+"Fence lizard."
+],
+"fence-lizard.fact": [
+"fence-lizard.fact-b54692ea.mp3",
+"If you walk by, it runs around to the other side of the tree to hide."
+],
+"fence-lizard.vs.brown-anole": [
+"fence-lizard.vs.brown-anole-9291bbd6.mp3",
+"A fence lizard is rough and spiky. A brown anole is smoother and skinnier, and the male has an orange fan under his chin."
+],
+"slider.find0": [
+"slider.find0-c0cebd30.mp3",
+"Find the slider."
+],
+"slider.name0": [
+"slider.name0-a0050c97.mp3",
+"Slider."
+],
+"slider.find1": [
+"slider.find1-0d8e8907.mp3",
+"Find the red-eared slider."
+],
+"slider.name1": [
+"slider.name1-3cf6dc70.mp3",
+"Red-eared slider."
+],
+"slider.find2": [
+"slider.find2-47ef49f4.mp3",
+"Find the yellow-bellied slider."
+],
+"slider.name2": [
+"slider.name2-23492514.mp3",
+"Yellow-bellied slider."
+],
+"slider.is": [
+"slider.is-cbc350e6.mp3",
+"That's a slider."
+],
+"slider.meet": [
+"slider.meet-db7f75b9.mp3",
+"Meet the slider!"
+],
+"slider.spot": [
+"slider.spot-90bcb45b.mp3",
+"Look for a turtle sitting in the sun with a red or yellow patch behind its eye."
+],
+"slider.intro": [
+"slider.intro-0440924d.mp3",
+"Slider. Some people call it red-eared slider or yellow-bellied slider."
+],
+"slider.fact": [
+"slider.fact-71a93ffe.mp3",
+"It is called a slider because it slides into the water when it is scared."
+],
+"slider.vs.cooter": [
+"slider.vs.cooter-7e7ba65c.mp3",
+"A slider has a red or yellow patch behind its eye. A cooter has only thin yellow stripes on its head."
+],
+"hognose-snake.find0": [
+"hognose-snake.find0-0102eb1d.mp3",
+"Find the hognose snake."
+],
+"hognose-snake.name0": [
+"hognose-snake.name0-d833fe09.mp3",
+"Hognose snake."
+],
+"hognose-snake.find1": [
+"hognose-snake.find1-bcee57ef.mp3",
+"Find the puff adder."
+],
+"hognose-snake.name1": [
+"hognose-snake.name1-84370c18.mp3",
+"Puff adder."
+],
+"hognose-snake.is": [
+"hognose-snake.is-198f32f0.mp3",
+"That's a hognose snake."
+],
+"hognose-snake.meet": [
+"hognose-snake.meet-d5bde00c.mp3",
+"Meet the hognose snake!"
+],
+"hognose-snake.spot": [
+"hognose-snake.spot-c099da65.mp3",
+"Look for a turned-up nose, like a little shovel. It can spread its neck flat, like a cobra."
+],
+"hognose-snake.intro": [
+"hognose-snake.intro-721aa15b.mp3",
+"Hognose snake. Some people call it puff adder."
+],
+"hognose-snake.fact": [
+"hognose-snake.fact-8f1de6d0.mp3",
+"If puffing up does not work, it rolls over, sticks out its tongue, and pretends to be dead!"
+],
+"hognose-snake.vs.copperhead": [
+"hognose-snake.vs.copperhead-ba216a5e.mp3",
+"A hognose snake has a turned-up nose and blotches. A copperhead has a plain coppery head, and bands shaped like an hourglass."
+],
+"red-salamander.find0": [
+"red-salamander.find0-a0de6045.mp3",
+"Find the red salamander."
+],
+"red-salamander.name0": [
+"red-salamander.name0-1c7e494c.mp3",
+"Red salamander."
+],
+"red-salamander.is": [
+"red-salamander.is-2fe0be41.mp3",
+"That's a red salamander."
+],
+"red-salamander.meet": [
+"red-salamander.meet-be28b633.mp3",
+"Meet the red salamander!"
+],
+"red-salamander.spot": [
+"red-salamander.spot-ded0a696.mp3",
+"Look for a chubby, slimy red or orange salamander with lots of little black specks. Its eyes are yellow."
+],
+"red-salamander.intro": [
+"red-salamander.intro-1c7e494c.mp3",
+"Red salamander."
+],
+"red-salamander.fact": [
+"red-salamander.fact-a6c216ac.mp3",
+"It has no lungs. It breathes right through its skin!"
+],
+"black-racer.find0": [
+"black-racer.find0-51d8add3.mp3",
+"Find the black racer."
+],
+"black-racer.name0": [
+"black-racer.name0-71ff2be3.mp3",
+"Black racer."
+],
+"black-racer.find1": [
+"black-racer.find1-2550d639.mp3",
+"Find the black snake."
+],
+"black-racer.name1": [
+"black-racer.name1-8dbbdd66.mp3",
+"Black snake."
+],
+"black-racer.is": [
+"black-racer.is-57896105.mp3",
+"That's a black racer."
+],
+"black-racer.meet": [
+"black-racer.meet-2a3bb3aa.mp3",
+"Meet the black racer!"
+],
+"black-racer.spot": [
+"black-racer.spot-52447c47.mp3",
+"Look for a long, skinny, plain black snake with a white chin and big eyes. It moves fast."
+],
+"black-racer.intro": [
+"black-racer.intro-866477a4.mp3",
+"Black racer. Some people call it black snake."
+],
+"black-racer.fact": [
+"black-racer.fact-5f7ab91c.mp3",
+"It lifts its head up high to look around, like a periscope."
+],
+"black-racer.vs.coachwhip": [
+"black-racer.vs.coachwhip-49f763d9.mp3",
+"A black racer is black all over. A coachwhip is dark at the head and fades to tan at the tail."
+],
+"black-racer.vs.indigo-snake": [
+"black-racer.vs.indigo-snake-e34e305a.mp3",
+"A black racer is skinny, with a white chin. An indigo snake is huge and thick, and its chin is often reddish."
+],
+"leopard-frog.find0": [
+"leopard-frog.find0-85eeed0e.mp3",
+"Find the leopard frog."
+],
+"leopard-frog.name0": [
+"leopard-frog.name0-8adbd114.mp3",
+"Leopard frog."
+],
+"leopard-frog.find1": [
+"leopard-frog.find1-9808bea6.mp3",
+"Find the southern leopard frog."
+],
+"leopard-frog.name1": [
+"leopard-frog.name1-b9625f0a.mp3",
+"Southern leopard frog."
+],
+"leopard-frog.is": [
+"leopard-frog.is-9f938b8c.mp3",
+"That's a leopard frog."
+],
+"leopard-frog.meet": [
+"leopard-frog.meet-5ec37786.mp3",
+"Meet the leopard frog!"
+],
+"leopard-frog.spot": [
+"leopard-frog.spot-00082b59.mp3",
+"Look for round dark spots on a green or brown frog, and a light ridge down each side of its back."
+],
+"leopard-frog.intro": [
+"leopard-frog.intro-76752d7d.mp3",
+"Leopard frog. Some people call it southern leopard frog."
+],
+"leopard-frog.fact": [
+"leopard-frog.fact-00074d50.mp3",
+"It can make a very long jump, then zigzag to get away."
+],
+"leopard-frog.vs.green-frog": [
+"leopard-frog.vs.green-frog-afce002b.mp3",
+"A leopard frog has round dark spots and a pointy nose. A green frog has no big spots, and its lip is often bright green."
+],
+"brown-snake.find0": [
+"brown-snake.find0-00f3e9cf.mp3",
+"Find the brown snake."
+],
+"brown-snake.name0": [
+"brown-snake.name0-1565188c.mp3",
+"Brown snake."
+],
+"brown-snake.find1": [
+"brown-snake.find1-7aec48c2.mp3",
+"Find the DeKay's brown snake."
+],
+"brown-snake.name1": [
+"brown-snake.name1-eb5e09c8.mp3",
+"DeKay's brown snake."
+],
+"brown-snake.is": [
+"brown-snake.is-851fb668.mp3",
+"That's a brown snake."
+],
+"brown-snake.meet": [
+"brown-snake.meet-6584c853.mp3",
+"Meet the brown snake!"
+],
+"brown-snake.spot": [
+"brown-snake.spot-17cb3d0c.mp3",
+"Look for a small brown snake with two rows of little dark dots and a lighter stripe down the back."
+],
+"brown-snake.intro": [
+"brown-snake.intro-6a08312f.mp3",
+"Brown snake. Some people call it DeKay's brown snake."
+],
+"brown-snake.fact": [
+"brown-snake.fact-517d7156.mp3",
+"It is about as long as a ruler, and it eats slugs and worms from the garden."
+],
+"brown-snake.vs.red-bellied-snake": [
+"brown-snake.vs.red-bellied-snake-e6c3ff99.mp3",
+"A brown snake has rows of dark dots on its back, and a pale belly. A red-bellied snake has a bright red belly."
+],
+"brown-snake.vs.worm-snake": [
+"brown-snake.vs.worm-snake-eb8334da.mp3",
+"A brown snake has dots on its back. A worm snake is plain and shiny, with a tiny pointed head."
+],
+"gray-tree-frog.find0": [
+"gray-tree-frog.find0-5402713f.mp3",
+"Find the gray tree frog."
+],
+"gray-tree-frog.name0": [
+"gray-tree-frog.name0-5b471760.mp3",
+"Gray tree frog."
+],
+"gray-tree-frog.is": [
+"gray-tree-frog.is-5b66da1e.mp3",
+"That's a gray tree frog."
+],
+"gray-tree-frog.meet": [
+"gray-tree-frog.meet-9e715e44.mp3",
+"Meet the gray tree frog!"
+],
+"gray-tree-frog.spot": [
+"gray-tree-frog.spot-13426ee7.mp3",
+"Look for a bumpy gray or green frog that looks like tree bark. It has a white spot under each eye."
+],
+"gray-tree-frog.intro": [
+"gray-tree-frog.intro-5b471760.mp3",
+"Gray tree frog."
+],
+"gray-tree-frog.fact": [
+"gray-tree-frog.fact-9c081ede.mp3",
+"It can change color to match the tree. The inside of its back legs is bright yellow!"
+],
+"kingsnake.find0": [
+"kingsnake.find0-effa04e2.mp3",
+"Find the kingsnake."
+],
+"kingsnake.name0": [
+"kingsnake.name0-cc2d8148.mp3",
+"Kingsnake."
+],
+"kingsnake.find1": [
+"kingsnake.find1-dc17640b.mp3",
+"Find the eastern kingsnake."
+],
+"kingsnake.name1": [
+"kingsnake.name1-cbb0e593.mp3",
+"Eastern kingsnake."
+],
+"kingsnake.find2": [
+"kingsnake.find2-d776d070.mp3",
+"Find the chain kingsnake."
+],
+"kingsnake.name2": [
+"kingsnake.name2-bca42e25.mp3",
+"Chain kingsnake."
+],
+"kingsnake.is": [
+"kingsnake.is-eaf55509.mp3",
+"That's a kingsnake."
+],
+"kingsnake.meet": [
+"kingsnake.meet-93033c18.mp3",
+"Meet the kingsnake!"
+],
+"kingsnake.spot": [
+"kingsnake.spot-5c9e92a6.mp3",
+"Look for a shiny black snake with thin white or yellow bands that link up like a chain."
+],
+"kingsnake.intro": [
+"kingsnake.intro-dc025706.mp3",
+"Kingsnake. Some people call it eastern kingsnake or chain kingsnake."
+],
+"kingsnake.fact": [
+"kingsnake.fact-2930c9ab.mp3",
+"It eats other snakes, even venomous ones. That is why it is called the king."
+],
+"musk-turtle.find0": [
+"musk-turtle.find0-10ac49c3.mp3",
+"Find the musk turtle."
+],
+"musk-turtle.name0": [
+"musk-turtle.name0-40605558.mp3",
+"Musk turtle."
+],
+"musk-turtle.find1": [
+"musk-turtle.find1-6c2ccf38.mp3",
+"Find the stinkpot."
+],
+"musk-turtle.name1": [
+"musk-turtle.name1-883678c7.mp3",
+"Stinkpot."
+],
+"musk-turtle.is": [
+"musk-turtle.is-5842c088.mp3",
+"That's a musk turtle."
+],
+"musk-turtle.meet": [
+"musk-turtle.meet-5c900d2a.mp3",
+"Meet the musk turtle!"
+],
+"musk-turtle.spot": [
+"musk-turtle.spot-65584036.mp3",
+"Look for a tiny turtle with a tall, smooth, dark shell and two light stripes on each side of its face."
+],
+"musk-turtle.intro": [
+"musk-turtle.intro-b5ab8191.mp3",
+"Musk turtle. Some people call it stinkpot."
+],
+"musk-turtle.fact": [
+"musk-turtle.fact-dc1df6ae.mp3",
+"It makes a stinky smell when it is scared. That is why people call it a stinkpot!"
+],
+"brown-anole.find0": [
+"brown-anole.find0-57fa1e30.mp3",
+"Find the brown anole."
+],
+"brown-anole.name0": [
+"brown-anole.name0-46d5fdfa.mp3",
+"Brown anole."
+],
+"brown-anole.is": [
+"brown-anole.is-150705c5.mp3",
+"That's a brown anole."
+],
+"brown-anole.meet": [
+"brown-anole.meet-6a5dcd93.mp3",
+"Meet the brown anole!"
+],
+"brown-anole.spot": [
+"brown-anole.spot-43777845.mp3",
+"Look for a brown lizard that is never green, often with a light stripe or diamonds down its back. The male puffs out an orange or red fan."
+],
+"brown-anole.intro": [
+"brown-anole.intro-46d5fdfa.mp3",
+"Brown anole."
+],
+"brown-anole.fact": [
+"brown-anole.fact-6021176c.mp3",
+"It came here from Cuba and the Bahamas, and now it lives all over Florida."
+],
+"marbled-salamander.find0": [
+"marbled-salamander.find0-f4a8eeee.mp3",
+"Find the marbled salamander."
+],
+"marbled-salamander.name0": [
+"marbled-salamander.name0-8e066e24.mp3",
+"Marbled salamander."
+],
+"marbled-salamander.is": [
+"marbled-salamander.is-714f9243.mp3",
+"That's a marbled salamander."
+],
+"marbled-salamander.meet": [
+"marbled-salamander.meet-5142fe59.mp3",
+"Meet the marbled salamander!"
+],
+"marbled-salamander.spot": [
+"marbled-salamander.spot-ab89196e.mp3",
+"Look for white or silver bands across a chubby black body."
+],
+"marbled-salamander.intro": [
+"marbled-salamander.intro-8e066e24.mp3",
+"Marbled salamander."
+],
+"marbled-salamander.fact": [
+"marbled-salamander.fact-dc0bb3e1.mp3",
+"The mother curls around her eggs and waits for the rain to fill the pool."
+],
+"ribbon-snake.find0": [
+"ribbon-snake.find0-998d59ce.mp3",
+"Find the ribbon snake."
+],
+"ribbon-snake.name0": [
+"ribbon-snake.name0-5333ee73.mp3",
+"Ribbon snake."
+],
+"ribbon-snake.is": [
+"ribbon-snake.is-25851772.mp3",
+"That's a ribbon snake."
+],
+"ribbon-snake.meet": [
+"ribbon-snake.meet-4582b064.mp3",
+"Meet the ribbon snake!"
+],
+"ribbon-snake.spot": [
+"ribbon-snake.spot-f2fabfcc.mp3",
+"Look for a very skinny snake with three light stripes, a white spot in front of each eye, and a very long tail."
+],
+"ribbon-snake.intro": [
+"ribbon-snake.intro-5333ee73.mp3",
+"Ribbon snake."
+],
+"ribbon-snake.fact": [
+"ribbon-snake.fact-d52c0da7.mp3",
+"It hunts little frogs and fish, and it glides across the top of the water."
+],
+"softshell-turtle.find0": [
+"softshell-turtle.find0-c1dca9c5.mp3",
+"Find the softshell turtle."
+],
+"softshell-turtle.name0": [
+"softshell-turtle.name0-030ed430.mp3",
+"Softshell turtle."
+],
+"softshell-turtle.find1": [
+"softshell-turtle.find1-924501cf.mp3",
+"Find the spiny softshell."
+],
+"softshell-turtle.name1": [
+"softshell-turtle.name1-bdc58edb.mp3",
+"Spiny softshell."
+],
+"softshell-turtle.find2": [
+"softshell-turtle.find2-556b8649.mp3",
+"Find the Florida softshell."
+],
+"softshell-turtle.name2": [
+"softshell-turtle.name2-a4c33b8f.mp3",
+"Florida softshell."
+],
+"softshell-turtle.is": [
+"softshell-turtle.is-329bbf86.mp3",
+"That's a softshell turtle."
+],
+"softshell-turtle.meet": [
+"softshell-turtle.meet-038bba81.mp3",
+"Meet the softshell turtle!"
+],
+"softshell-turtle.spot": [
+"softshell-turtle.spot-d3afe9aa.mp3",
+"Look for a turtle as flat as a pancake, with a leathery shell and a long nose like a snorkel."
+],
+"softshell-turtle.intro": [
+"softshell-turtle.intro-f409fffc.mp3",
+"Softshell turtle. Some people call it spiny softshell or Florida softshell."
+],
+"softshell-turtle.fact": [
+"softshell-turtle.fact-1679bef3.mp3",
+"It hides in the sand under the water, and pokes up its long nose to breathe."
+],
+"scarlet-snake.find0": [
+"scarlet-snake.find0-c1780a96.mp3",
+"Find the scarlet snake."
+],
+"scarlet-snake.name0": [
+"scarlet-snake.name0-b46397a9.mp3",
+"Scarlet snake."
+],
+"scarlet-snake.is": [
+"scarlet-snake.is-24101dea.mp3",
+"That's a scarlet snake."
+],
+"scarlet-snake.meet": [
+"scarlet-snake.meet-6cfcd209.mp3",
+"Meet the scarlet snake!"
+],
+"scarlet-snake.spot": [
+"scarlet-snake.spot-a7c3053f.mp3",
+"Look for red blotches with black edges on a white or gray back, a pointy red nose, and a plain white belly."
+],
+"scarlet-snake.intro": [
+"scarlet-snake.intro-b46397a9.mp3",
+"Scarlet snake."
+],
+"scarlet-snake.fact": [
+"scarlet-snake.fact-4522e453.mp3",
+"It uses its pointy nose to dig for reptile eggs, its favorite food."
+],
+"green-frog.find0": [
+"green-frog.find0-32198e17.mp3",
+"Find the green frog."
+],
+"green-frog.name0": [
+"green-frog.name0-623580ba.mp3",
+"Green frog."
+],
+"green-frog.find1": [
+"green-frog.find1-6f0dde7a.mp3",
+"Find the bronze frog."
+],
+"green-frog.name1": [
+"green-frog.name1-73f228a9.mp3",
+"Bronze frog."
+],
+"green-frog.is": [
+"green-frog.is-dfb546aa.mp3",
+"That's a green frog."
+],
+"green-frog.meet": [
+"green-frog.meet-534441a1.mp3",
+"Meet the green frog!"
+],
+"green-frog.spot": [
+"green-frog.spot-0e589115.mp3",
+"Look for a green or brown frog with a ridge down each side of its back, and a big round eardrum."
+],
+"green-frog.intro": [
+"green-frog.intro-66c563b3.mp3",
+"Green frog. Some people call it bronze frog."
+],
+"green-frog.fact": [
+"green-frog.fact-bda6572b.mp3",
+"Its call sounds like someone plucking a loose banjo string."
+],
+"red-bellied-snake.find0": [
+"red-bellied-snake.find0-05345395.mp3",
+"Find the red-bellied snake."
+],
+"red-bellied-snake.name0": [
+"red-bellied-snake.name0-f6642e77.mp3",
+"Red-bellied snake."
+],
+"red-bellied-snake.is": [
+"red-bellied-snake.is-d1a26ca8.mp3",
+"That's a red-bellied snake."
+],
+"red-bellied-snake.meet": [
+"red-bellied-snake.meet-b717afb5.mp3",
+"Meet the red-bellied snake!"
+],
+"red-bellied-snake.spot": [
+"red-bellied-snake.spot-5526da34.mp3",
+"Look for a tiny brown or gray snake with a bright red or orange belly and three pale spots on its neck."
+],
+"red-bellied-snake.intro": [
+"red-bellied-snake.intro-f6642e77.mp3",
+"Red-bellied snake."
+],
+"red-bellied-snake.fact": [
+"red-bellied-snake.fact-bb181f1e.mp3",
+"It is one of the smallest snakes here. It loves to eat slugs."
+],
+"red-bellied-snake.vs.worm-snake": [
+"red-bellied-snake.vs.worm-snake-666dcc6c.mp3",
+"A red-bellied snake has pale spots on its neck. A worm snake has no spots, and its head is tiny and pointed."
+],
+"gopher-tortoise.find0": [
+"gopher-tortoise.find0-a45a8e41.mp3",
+"Find the gopher tortoise."
+],
+"gopher-tortoise.name0": [
+"gopher-tortoise.name0-bafc69a3.mp3",
+"Gopher tortoise."
+],
+"gopher-tortoise.is": [
+"gopher-tortoise.is-8dc13b9c.mp3",
+"That's a gopher tortoise."
+],
+"gopher-tortoise.meet": [
+"gopher-tortoise.meet-f0a2d0bb.mp3",
+"Meet the gopher tortoise!"
+],
+"gopher-tortoise.spot": [
+"gopher-tortoise.spot-1cd21eea.mp3",
+"Look for a big, plain gray or brown shell, back legs like an elephant, and wide front feet like shovels."
+],
+"gopher-tortoise.intro": [
+"gopher-tortoise.intro-bafc69a3.mp3",
+"Gopher tortoise."
+],
+"gopher-tortoise.fact": [
+"gopher-tortoise.fact-63d9cb87.mp3",
+"It digs a long, deep burrow. Hundreds of other kinds of animals use it too!"
+],
+"coachwhip.find0": [
+"coachwhip.find0-fd82f010.mp3",
+"Find the coachwhip."
+],
+"coachwhip.name0": [
+"coachwhip.name0-72d92ec9.mp3",
+"Coachwhip."
+],
+"coachwhip.is": [
+"coachwhip.is-dc26eb99.mp3",
+"That's a coachwhip."
+],
+"coachwhip.meet": [
+"coachwhip.meet-d00ab7f1.mp3",
+"Meet the coachwhip!"
+],
+"coachwhip.spot": [
+"coachwhip.spot-7f9fd945.mp3",
+"Look for a very long, skinny snake that is dark at the head and fades to tan. The scales on its tail look like a braided whip."
+],
+"coachwhip.intro": [
+"coachwhip.intro-72d92ec9.mp3",
+"Coachwhip."
+],
+"coachwhip.fact": [
+"coachwhip.fact-c852e749.mp3",
+"It is one of the fastest snakes in America."
+],
+"worm-snake.find0": [
+"worm-snake.find0-c3747bb7.mp3",
+"Find the worm snake."
+],
+"worm-snake.name0": [
+"worm-snake.name0-a12f595f.mp3",
+"Worm snake."
+],
+"worm-snake.is": [
+"worm-snake.is-c91cdc8b.mp3",
+"That's a worm snake."
+],
+"worm-snake.meet": [
+"worm-snake.meet-14921a5a.mp3",
+"Meet the worm snake!"
+],
+"worm-snake.spot": [
+"worm-snake.spot-071993f7.mp3",
+"Look for a small, shiny brown snake that looks like an earthworm. Its belly is pink and its head is tiny."
+],
+"worm-snake.intro": [
+"worm-snake.intro-a12f595f.mp3",
+"Worm snake."
+],
+"worm-snake.fact": [
+"worm-snake.fact-321a05aa.mp3",
+"It even eats like you would guess: mostly earthworms!"
+],
+"glass-lizard.find0": [
+"glass-lizard.find0-b3b6f275.mp3",
+"Find the glass lizard."
+],
+"glass-lizard.name0": [
+"glass-lizard.name0-28a88d9c.mp3",
+"Glass lizard."
+],
+"glass-lizard.is": [
+"glass-lizard.is-aa49c122.mp3",
+"That's a glass lizard."
+],
+"glass-lizard.meet": [
+"glass-lizard.meet-6ec9d3f1.mp3",
+"Meet the glass lizard!"
+],
+"glass-lizard.spot": [
+"glass-lizard.spot-0ca96c4d.mp3",
+"It looks like a snake, but look closer! It has eyelids that blink, and a little ear hole on each side of its head."
+],
+"glass-lizard.intro": [
+"glass-lizard.intro-28a88d9c.mp3",
+"Glass lizard."
+],
+"glass-lizard.fact": [
+"glass-lizard.fact-60887c2b.mp3",
+"It is a lizard with no legs. Its long tail can snap off like glass, and grow back."
+],
+"glass-lizard.vs.garter-snake": [
+"glass-lizard.vs.garter-snake-b02cea1e.mp3",
+"A glass lizard can blink, and it has ear holes. A garter snake has no eyelids and no ear holes."
+],
+"pine-snake.find0": [
+"pine-snake.find0-4d5ea4ec.mp3",
+"Find the pine snake."
+],
+"pine-snake.name0": [
+"pine-snake.name0-8e5ca17d.mp3",
+"Pine snake."
+],
+"pine-snake.is": [
+"pine-snake.is-8c392cb9.mp3",
+"That's a pine snake."
+],
+"pine-snake.meet": [
+"pine-snake.meet-df4a6c47.mp3",
+"Meet the pine snake!"
+],
+"pine-snake.spot": [
+"pine-snake.spot-ea417180.mp3",
+"Look for a big, pale snake with dark blotches that get clearer near the tail. Its nose is a little pointed."
+],
+"pine-snake.intro": [
+"pine-snake.intro-8e5ca17d.mp3",
+"Pine snake."
+],
+"pine-snake.fact": [
+"pine-snake.fact-19cc1ba0.mp3",
+"When it is upset, it hisses so loudly that it sounds like a leaky tire."
+],
+"pine-snake.vs.corn-snake": [
+"pine-snake.vs.corn-snake-1ab22bfb.mp3",
+"A pine snake is white or tan with dark brown or black blotches. A corn snake is orange, with red blotches."
+],
+"cooter.find0": [
+"cooter.find0-763918b5.mp3",
+"Find the cooter."
+],
+"cooter.name0": [
+"cooter.name0-073c6251.mp3",
+"Cooter."
+],
+"cooter.find1": [
+"cooter.find1-9bdba8c5.mp3",
+"Find the river cooter."
+],
+"cooter.name1": [
+"cooter.name1-caa17a0e.mp3",
+"River cooter."
+],
+"cooter.is": [
+"cooter.is-aa8eec0f.mp3",
+"That's a cooter."
+],
+"cooter.meet": [
+"cooter.meet-2e5d62ae.mp3",
+"Meet the cooter!"
+],
+"cooter.spot": [
+"cooter.spot-acae426b.mp3",
+"Look for a big turtle with thin yellow stripes on its dark head and legs. It often sits on logs in a row with others."
+],
+"cooter.intro": [
+"cooter.intro-f631e33b.mp3",
+"Cooter. Some people call it river cooter."
+],
+"cooter.fact": [
+"cooter.fact-a68cb093.mp3",
+"Grown-up cooters eat mostly plants, like underwater salad."
+],
+"indigo-snake.find0": [
+"indigo-snake.find0-330bc45e.mp3",
+"Find the indigo snake."
+],
+"indigo-snake.name0": [
+"indigo-snake.name0-f785194f.mp3",
+"Indigo snake."
+],
+"indigo-snake.find1": [
+"indigo-snake.find1-5b77d32b.mp3",
+"Find the eastern indigo snake."
+],
+"indigo-snake.name1": [
+"indigo-snake.name1-4ac9ea19.mp3",
+"Eastern indigo snake."
+],
+"indigo-snake.is": [
+"indigo-snake.is-a51fbb6e.mp3",
+"That's an indigo snake."
+],
+"indigo-snake.meet": [
+"indigo-snake.meet-2548c390.mp3",
+"Meet the indigo snake!"
+],
+"indigo-snake.spot": [
+"indigo-snake.spot-df05a6bb.mp3",
+"Look for a very big, thick snake that shines blue-black in the sun. Its chin is often reddish."
+],
+"indigo-snake.intro": [
+"indigo-snake.intro-ad2d3746.mp3",
+"Indigo snake. Some people call it eastern indigo snake."
+],
+"indigo-snake.fact": [
+"indigo-snake.fact-d1944b22.mp3",
+"It is the longest snake that belongs in the United States. It is rare, so people are working to protect it."
+],
+"indigo-snake.vs.kingsnake": [
+"indigo-snake.vs.kingsnake-6ca493c3.mp3",
+"An indigo snake is huge and shines blue-black, with no bands. A kingsnake has thin light bands, like a chain."
+],
+"mud-snake.find0": [
+"mud-snake.find0-ab2d757a.mp3",
+"Find the mud snake."
+],
+"mud-snake.name0": [
+"mud-snake.name0-963e2584.mp3",
+"Mud snake."
+],
+"mud-snake.is": [
+"mud-snake.is-9b94c7eb.mp3",
+"That's a mud snake."
+],
+"mud-snake.meet": [
+"mud-snake.meet-2648f2ee.mp3",
+"Meet the mud snake!"
+],
+"mud-snake.spot": [
+"mud-snake.spot-466c85bb.mp3",
+"Look for a shiny black snake with red or pink bars coming up its sides from a red and black belly."
+],
+"mud-snake.intro": [
+"mud-snake.intro-963e2584.mp3",
+"Mud snake."
+],
+"mud-snake.fact": [
+"mud-snake.fact-041d8cd9.mp3",
+"Its favorite food is a giant salamander called an amphiuma, which looks like an eel."
+],
+"mud-snake.vs.cottonmouth": [
+"mud-snake.vs.cottonmouth-0bdf6e07.mp3",
+"A mud snake is smooth and shiny, with red on its sides. A cottonmouth has a blocky head, and no red."
+]
+}
