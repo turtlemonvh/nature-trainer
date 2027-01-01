@@ -75,6 +75,10 @@
 "copperhead.fact-b2975645.mp3",
 "Baby copperheads have a bright yellow tail tip. They wiggle it like a worm to bring frogs close."
 ],
+"copperhead.where": [
+"copperhead.where-8ce8ccf6.mp3",
+"Where to look: Woods and leafy yards. When: Spring to fall. It is out by day and by night."
+],
 "copperhead.vs.corn-snake": [
 "copperhead.vs.corn-snake-7e6f6cfa.mp3",
 "A copperhead has bands shaped like an hourglass and a plain head. A corn snake has red blotches with black edges, and lines on its head."
@@ -114,6 +118,10 @@
 "green-tree-frog.fact": [
 "green-tree-frog.fact-a33cbf1c.mp3",
 "On summer nights they call over and over. It sounds like a honking duck, or a cowbell!"
+],
+"green-tree-frog.where": [
+"green-tree-frog.where-098be64b.mp3",
+"Where to look: Ponds, porches and windows at night. When: Spring to fall. It is mostly out at night."
 ],
 "green-tree-frog.vs.gray-tree-frog": [
 "green-tree-frog.vs.gray-tree-frog-f0763aae.mp3",
@@ -155,6 +163,10 @@
 "box-turtle.fact-494fade8.mp3",
 "A box turtle can close its shell up tight, like a box with a lid!"
 ],
+"box-turtle.where": [
+"box-turtle.where-c552aa10.mp3",
+"Where to look: Woods and yards. When: Spring to fall."
+],
 "box-turtle.vs.gopher-tortoise": [
 "box-turtle.vs.gopher-tortoise-b40d0829.mp3",
 "A box turtle is small, with yellow or orange marks. A gopher tortoise is big and plain, with front feet like shovels."
@@ -194,6 +206,10 @@
 "corn-snake.fact": [
 "corn-snake.fact-9cdbb65e.mp3",
 "The belly looks like a checkerboard, or a cob of colored corn."
+],
+"corn-snake.where": [
+"corn-snake.where-1d9f7285.mp3",
+"Where to look: Woods, fields and barns. When: Spring to fall. It is mostly out at night."
 ],
 "corn-snake.vs.scarlet-snake": [
 "corn-snake.vs.scarlet-snake-dfb35304.mp3",
@@ -235,6 +251,10 @@
 "cottonmouth.fact-2ebd83b5.mp3",
 "It is named for the inside of its mouth, which is as white as cotton."
 ],
+"cottonmouth.where": [
+"cottonmouth.where-7e6ff7ff.mp3",
+"Where to look: Swamps, ponds and slow creeks. When: Spring to fall. It is out by day and by night."
+],
 "cottonmouth.vs.water-snake": [
 "cottonmouth.vs.water-snake-2c1047f8.mp3",
 "A cottonmouth has a thick, blocky head with a dark stripe through the eye. A water snake has a thinner head with no dark stripe there, and bands on its back."
@@ -275,6 +295,10 @@
 "red-eft.fact-2eedb826.mp3",
 "A red eft is a young newt. When it grows up it turns green and moves back into the water!"
 ],
+"red-eft.where": [
+"red-eft.where-701e0f93.mp3",
+"Where to look: Damp woods. When: Spring to fall, after rain."
+],
 "red-eft.vs.red-salamander": [
 "red-eft.vs.red-salamander-e10e6fd4.mp3",
 "A red eft is tiny and dry, with a few red dots in circles. A red salamander is fat and slimy, with lots of little black specks."
@@ -306,6 +330,10 @@
 "green-anole.fact": [
 "green-anole.fact-50fed89f.mp3",
 "It can change from green to brown and back again."
+],
+"green-anole.where": [
+"green-anole.where-2eb65518.mp3",
+"Where to look: Fences, bushes and porches. When: Spring to fall, and warm winter days."
 ],
 "green-anole.vs.brown-anole": [
 "green-anole.vs.brown-anole-c14fbe8e.mp3",
@@ -355,6 +383,10 @@
 "timber-rattlesnake.fact-aeae542c.mp3",
 "A rattle is made of the same stuff as your fingernails."
 ],
+"timber-rattlesnake.where": [
+"timber-rattlesnake.where-777fbe44.mp3",
+"Where to look: Woods and rocky hills. When: Spring to fall. It is out by day and by night."
+],
 "timber-rattlesnake.vs.diamondback-rattlesnake": [
 "timber-rattlesnake.vs.diamondback-rattlesnake-145a6209.mp3",
 "A timber rattlesnake has zigzag bands and a black tail. A diamondback has diamonds with light edges, and a stripe on its face."
@@ -391,6 +423,10 @@
 "garter-snake.fact-3f44a945.mp3",
 "Garter snakes do not lay eggs. The babies are born live, and there can be dozens at once!"
 ],
+"garter-snake.where": [
+"garter-snake.where-5a5497a4.mp3",
+"Where to look: Yards, gardens and near water. When: Spring to fall."
+],
 "garter-snake.vs.ribbon-snake": [
 "garter-snake.vs.ribbon-snake-cc3f2ee9.mp3",
 "A garter snake is thicker, and its lips have dark lines. A ribbon snake is very skinny, with plain white lips and a very long tail."
@@ -426,6 +462,10 @@
 "american-toad.fact": [
 "american-toad.fact-fa45cdb3.mp3",
 "You cannot get warts from a toad. Those bumps are just its skin!"
+],
+"american-toad.where": [
+"american-toad.where-e971c67c.mp3",
+"Where to look: Yards, gardens and woods. When: Spring to fall. It is mostly out at night."
 ],
 "american-toad.vs.bullfrog": [
 "american-toad.vs.bullfrog-325dafd6.mp3",
@@ -475,6 +515,10 @@
 "coral-snake.fact-97c729df.mp3",
 "Coral snakes are shy. They spend most of their time hidden under leaves and dirt."
 ],
+"coral-snake.where": [
+"coral-snake.where-e726995d.mp3",
+"Where to look: Sandy woods, under leaves. When: Spring and fall."
+],
 "coral-snake.vs.scarlet-kingsnake": [
 "coral-snake.vs.scarlet-kingsnake-ad34fadf.mp3",
 "On a coral snake, red touches yellow, and the nose is black. On a scarlet kingsnake, red touches black, and the nose is red."
@@ -519,6 +563,10 @@
 "alligator.fact-b69e0e14.mp3",
 "A mother alligator carries her babies to the water in her mouth, very gently."
 ],
+"alligator.where": [
+"alligator.where-55f386ae.mp3",
+"Where to look: Swamps, lakes and rivers. When: All year, mostly warm months. It is out by day and by night."
+],
 "alligator.vs.american-crocodile": [
 "alligator.vs.american-crocodile-1360bd93.mp3",
 "An alligator has a wide, round snout, and its bottom teeth hide when its mouth is shut. A crocodile has a narrow snout, and a bottom tooth sticks up."
@@ -559,6 +607,10 @@
 "painted-turtle.fact-a906e5eb.mp3",
 "Painted turtles love to sit in the sun, sometimes stacked on top of each other."
 ],
+"painted-turtle.where": [
+"painted-turtle.where-f31e8942.mp3",
+"Where to look: Ponds and slow streams. When: Spring to fall."
+],
 "painted-turtle.vs.slider": [
 "painted-turtle.vs.slider-91f2ef26.mp3",
 "A painted turtle has red marks around the edge of its shell. A slider has a red or yellow patch behind its eye."
@@ -595,6 +647,10 @@
 "scarlet-kingsnake.fact-ca09bfe9.mp3",
 "It looks like a coral snake, so other animals leave it alone. That trick is called mimicry."
 ],
+"scarlet-kingsnake.where": [
+"scarlet-kingsnake.where-af373151.mp3",
+"Where to look: Pine woods, under bark. When: Spring to fall. It is mostly out at night."
+],
 "scarlet-kingsnake.vs.scarlet-snake": [
 "scarlet-kingsnake.vs.scarlet-snake-ad489e4c.mp3",
 "Look low on the sides. On a scarlet kingsnake, the rings go all the way around. On a scarlet snake, the colors stop, and the belly is plain white."
@@ -626,6 +682,10 @@
 "spring-peeper.fact": [
 "spring-peeper.fact-27433637.mp3",
 "It is small, but its peep is so loud you can hear it far away."
+],
+"spring-peeper.where": [
+"spring-peeper.where-74b88bef.mp3",
+"Where to look: Wet woods and ponds. When: Late winter and spring. It is mostly out at night."
 ],
 "spring-peeper.vs.gray-tree-frog": [
 "spring-peeper.vs.gray-tree-frog-7d855644.mp3",
@@ -667,6 +727,10 @@
 "diamondback-rattlesnake.fact-f6bd011a.mp3",
 "It is the biggest rattlesnake in the world."
 ],
+"diamondback-rattlesnake.where": [
+"diamondback-rattlesnake.where-eb488dfc.mp3",
+"Where to look: Pine woods and sandy places. When: Spring to fall."
+],
 "diamondback-rattlesnake.vs.pygmy-rattlesnake": [
 "diamondback-rattlesnake.vs.pygmy-rattlesnake-9ece48df.mp3",
 "A diamondback is huge, with diamonds down its back. A pygmy rattlesnake is tiny, with round spots."
@@ -706,6 +770,10 @@
 "rat-snake.fact": [
 "rat-snake.fact-694bd306.mp3",
 "It can climb straight up a tree trunk."
+],
+"rat-snake.where": [
+"rat-snake.where-997437d5.mp3",
+"Where to look: Trees, barns and attics. When: Spring to fall. It is out by day and by night."
 ],
 "rat-snake.vs.black-racer": [
 "rat-snake.vs.black-racer-83fa16b8.mp3",
@@ -751,6 +819,10 @@
 "five-lined-skink.fact-cb6c1da5.mp3",
 "If something grabs its tail, the tail pops off and keeps wiggling. Then it grows a new one."
 ],
+"five-lined-skink.where": [
+"five-lined-skink.where-725b6260.mp3",
+"Where to look: Woodpiles, porches and logs. When: Spring to fall."
+],
 "five-lined-skink.vs.fence-lizard": [
 "five-lined-skink.vs.fence-lizard-1580c326.mp3",
 "A skink is smooth and shiny, with stripes. A fence lizard is rough and spiky, with zigzags on its back."
@@ -786,6 +858,10 @@
 "spotted-salamander.fact": [
 "spotted-salamander.fact-fc6b49e7.mp3",
 "On the first warm rainy nights, they all walk to the same pool to lay eggs."
+],
+"spotted-salamander.where": [
+"spotted-salamander.where-3c727547.mp3",
+"Where to look: Damp woods and little pools. When: Rainy nights in late winter. It is mostly out at night."
 ],
 "spotted-salamander.vs.marbled-salamander": [
 "spotted-salamander.vs.marbled-salamander-86352f82.mp3",
@@ -827,6 +903,10 @@
 "water-snake.fact-3e1da058.mp3",
 "When it swims, you mostly see its head. A cottonmouth often floats with its whole body on top."
 ],
+"water-snake.where": [
+"water-snake.where-983a7e1a.mp3",
+"Where to look: Ponds, creeks and lakes. When: Spring to fall. It is out by day and by night."
+],
 "water-snake.vs.mud-snake": [
 "water-snake.vs.mud-snake-e3641372.mp3",
 "A water snake is brown with bands. A mud snake is shiny black on top, with red along its belly."
@@ -859,6 +939,10 @@
 "snapping-turtle.fact-9264abce.mp3",
 "Its shell is too small to hide in, so it snaps to keep safe. Give it lots of room!"
 ],
+"snapping-turtle.where": [
+"snapping-turtle.where-65055643.mp3",
+"Where to look: Ponds and muddy creeks. When: Spring to fall. It is out by day and by night."
+],
 "snapping-turtle.vs.musk-turtle": [
 "snapping-turtle.vs.musk-turtle-4435e2a4.mp3",
 "A snapping turtle is big, with a long bumpy tail. A musk turtle is tiny, with a smooth, tall shell and stripes on its face."
@@ -890,6 +974,10 @@
 "rough-green-snake.fact": [
 "rough-green-snake.fact-e939c959.mp3",
 "It looks just like a vine. It eats caterpillars, crickets and spiders."
+],
+"rough-green-snake.where": [
+"rough-green-snake.where-80e03a0d.mp3",
+"Where to look: Bushes and vines, often near water. When: Spring to fall."
 ],
 "rough-green-snake.vs.smooth-green-snake": [
 "rough-green-snake.vs.smooth-green-snake-a06165a7.mp3",
@@ -930,6 +1018,10 @@
 "bullfrog.fact": [
 "bullfrog.fact-412022fa.mp3",
 "Its deep call sounds like it is saying jug-o-rum!"
+],
+"bullfrog.where": [
+"bullfrog.where-b7fd0b86.mp3",
+"Where to look: Ponds and lakes. When: Spring to fall. It is mostly out at night."
 ],
 "bullfrog.vs.green-frog": [
 "bullfrog.vs.green-frog-3b0909e0.mp3",
@@ -975,6 +1067,10 @@
 "pygmy-rattlesnake.fact-8f87630f.mp3",
 "Its rattle is so small that it sounds like a buzzing bug."
 ],
+"pygmy-rattlesnake.where": [
+"pygmy-rattlesnake.where-0c30618d.mp3",
+"Where to look: Pine woods and near water. When: Spring to fall. It is out by day and by night."
+],
 "pygmy-rattlesnake.vs.hognose-snake": [
 "pygmy-rattlesnake.vs.hognose-snake-ef875d39.mp3",
 "A pygmy rattlesnake has a tiny rattle and a dark stripe by its eye. A hognose snake has a turned-up nose and no rattle."
@@ -1006,6 +1102,10 @@
 "ringneck-snake.fact": [
 "ringneck-snake.fact-54d29d7f.mp3",
 "When it is scared, it curls its tail to show the bright color underneath."
+],
+"ringneck-snake.where": [
+"ringneck-snake.where-3532d0b8.mp3",
+"Where to look: Under logs and rocks. When: Spring to fall. It is mostly out at night."
 ],
 "ringneck-snake.vs.red-bellied-snake": [
 "ringneck-snake.vs.red-bellied-snake-81358326.mp3",
@@ -1042,6 +1142,10 @@
 "fence-lizard.fact": [
 "fence-lizard.fact-b54692ea.mp3",
 "If you walk by, it runs around to the other side of the tree to hide."
+],
+"fence-lizard.where": [
+"fence-lizard.where-103c93b2.mp3",
+"Where to look: Fences, logs and tree trunks. When: Spring to fall."
 ],
 "fence-lizard.vs.brown-anole": [
 "fence-lizard.vs.brown-anole-9291bbd6.mp3",
@@ -1091,6 +1195,10 @@
 "slider.fact-71a93ffe.mp3",
 "It is called a slider because it slides into the water when it is scared."
 ],
+"slider.where": [
+"slider.where-22f01f33.mp3",
+"Where to look: Ponds, lakes and parks. When: All year, on sunny days."
+],
 "slider.vs.cooter": [
 "slider.vs.cooter-7e7ba65c.mp3",
 "A slider has a red or yellow patch behind its eye. A cooter has only thin yellow stripes on its head."
@@ -1131,6 +1239,10 @@
 "hognose-snake.fact-8f1de6d0.mp3",
 "If puffing up does not work, it rolls over, sticks out its tongue, and pretends to be dead!"
 ],
+"hognose-snake.where": [
+"hognose-snake.where-0e7233d4.mp3",
+"Where to look: Sandy fields and woods. When: Spring to fall."
+],
 "hognose-snake.vs.copperhead": [
 "hognose-snake.vs.copperhead-ba216a5e.mp3",
 "A hognose snake has a turned-up nose and blotches. A copperhead has a plain coppery head, and bands shaped like an hourglass."
@@ -1162,6 +1274,10 @@
 "red-salamander.fact": [
 "red-salamander.fact-a6c216ac.mp3",
 "It has no lungs. It breathes right through its skin!"
+],
+"red-salamander.where": [
+"red-salamander.where-e7de2c0b.mp3",
+"Where to look: Cold, clear springs and streams. When: Most of the year. It is mostly out at night."
 ],
 "black-racer.find0": [
 "black-racer.find0-51d8add3.mp3",
@@ -1198,6 +1314,10 @@
 "black-racer.fact": [
 "black-racer.fact-5f7ab91c.mp3",
 "It lifts its head up high to look around, like a periscope."
+],
+"black-racer.where": [
+"black-racer.where-48c70306.mp3",
+"Where to look: Fields, yards and edges of woods. When: Spring to fall."
 ],
 "black-racer.vs.coachwhip": [
 "black-racer.vs.coachwhip-49f763d9.mp3",
@@ -1243,6 +1363,10 @@
 "leopard-frog.fact-00074d50.mp3",
 "It can make a very long jump, then zigzag to get away."
 ],
+"leopard-frog.where": [
+"leopard-frog.where-cf8dd54b.mp3",
+"Where to look: Ponds and wet grass. When: Most of the year. It is mostly out at night."
+],
 "leopard-frog.vs.green-frog": [
 "leopard-frog.vs.green-frog-afce002b.mp3",
 "A leopard frog has round dark spots and a pointy nose. A green frog has no big spots, and its lip is often bright green."
@@ -1283,6 +1407,10 @@
 "brown-snake.fact-517d7156.mp3",
 "It is about as long as a ruler, and it eats slugs and worms from the garden."
 ],
+"brown-snake.where": [
+"brown-snake.where-4e6037d6.mp3",
+"Where to look: Yards and gardens, under things. When: Spring to fall. It is out by day and by night."
+],
 "brown-snake.vs.red-bellied-snake": [
 "brown-snake.vs.red-bellied-snake-2776f1f8.mp3",
 "A brown snake has two rows of dark dots down its back. A red-bellied snake has pale spots behind its dark head, and a bright red belly."
@@ -1318,6 +1446,10 @@
 "gray-tree-frog.fact": [
 "gray-tree-frog.fact-9c081ede.mp3",
 "It can change color to match the tree. The inside of its back legs is bright yellow!"
+],
+"gray-tree-frog.where": [
+"gray-tree-frog.where-8f725227.mp3",
+"Where to look: Trees near water, and windows at night. When: Spring to fall. It is mostly out at night."
 ],
 "kingsnake.find0": [
 "kingsnake.find0-effa04e2.mp3",
@@ -1363,6 +1495,10 @@
 "kingsnake.fact-2930c9ab.mp3",
 "It eats other snakes, even venomous ones. That is why it is called the king."
 ],
+"kingsnake.where": [
+"kingsnake.where-28056900.mp3",
+"Where to look: Woods, fields and near streams. When: Spring to fall."
+],
 "kingsnake.vs.mud-snake": [
 "kingsnake.vs.mud-snake-4788a551.mp3",
 "A kingsnake has thin white or yellow bands on top. A mud snake is plain black on top, with red along its sides."
@@ -1403,6 +1539,10 @@
 "musk-turtle.fact-dc1df6ae.mp3",
 "It makes a stinky smell when it is scared. That is why people call it a stinkpot!"
 ],
+"musk-turtle.where": [
+"musk-turtle.where-0db5343f.mp3",
+"Where to look: Ponds, creeks and rivers. When: Most of the year. It is out by day and by night."
+],
 "brown-anole.find0": [
 "brown-anole.find0-57fa1e30.mp3",
 "Find the brown anole."
@@ -1430,6 +1570,10 @@
 "brown-anole.fact": [
 "brown-anole.fact-6021176c.mp3",
 "It came here from Cuba and the Bahamas, and now it lives all over Florida."
+],
+"brown-anole.where": [
+"brown-anole.where-d3e7ec1b.mp3",
+"Where to look: Sidewalks, walls and bushes. When: All year where it is warm."
 ],
 "marbled-salamander.find0": [
 "marbled-salamander.find0-f4a8eeee.mp3",
@@ -1459,6 +1603,10 @@
 "marbled-salamander.fact-dc0bb3e1.mp3",
 "The mother curls around her eggs and waits for the rain to fill the pool."
 ],
+"marbled-salamander.where": [
+"marbled-salamander.where-1d3c54a3.mp3",
+"Where to look: Damp woods, under logs. When: Fall. It is mostly out at night."
+],
 "ribbon-snake.find0": [
 "ribbon-snake.find0-998d59ce.mp3",
 "Find the ribbon snake."
@@ -1486,6 +1634,10 @@
 "ribbon-snake.fact": [
 "ribbon-snake.fact-d52c0da7.mp3",
 "It hunts little frogs and fish, and it glides across the top of the water."
+],
+"ribbon-snake.where": [
+"ribbon-snake.where-3443db7f.mp3",
+"Where to look: Edges of ponds and streams. When: Spring to fall."
 ],
 "softshell-turtle.find0": [
 "softshell-turtle.find0-c1dca9c5.mp3",
@@ -1531,6 +1683,10 @@
 "softshell-turtle.fact-1679bef3.mp3",
 "It hides in the sand under the water, and pokes up its long nose to breathe."
 ],
+"softshell-turtle.where": [
+"softshell-turtle.where-620547a1.mp3",
+"Where to look: Rivers and lakes with sandy bottoms. When: Spring to fall."
+],
 "softshell-turtle.vs.smooth-softshell": [
 "softshell-turtle.vs.smooth-softshell-5fa15c0a.mp3",
 "A spiny softshell has little bumps along the front of its shell, and spotty feet. A smooth softshell has a smooth front edge and plain feet."
@@ -1571,6 +1727,10 @@
 "scarlet-snake.fact-4522e453.mp3",
 "It uses its pointy nose to dig for reptile eggs, its favorite food."
 ],
+"scarlet-snake.where": [
+"scarlet-snake.where-369e0f48.mp3",
+"Where to look: Sandy woods, underground. When: Summer nights. It is mostly out at night."
+],
 "green-frog.find0": [
 "green-frog.find0-32198e17.mp3",
 "Find the green frog."
@@ -1607,6 +1767,10 @@
 "green-frog.fact-bda6572b.mp3",
 "Its call sounds like someone plucking a loose banjo string."
 ],
+"green-frog.where": [
+"green-frog.where-c75957b5.mp3",
+"Where to look: Ponds, ditches and streams. When: Spring to fall. It is mostly out at night."
+],
 "red-bellied-snake.find0": [
 "red-bellied-snake.find0-05345395.mp3",
 "Find the red-bellied snake."
@@ -1634,6 +1798,10 @@
 "red-bellied-snake.fact": [
 "red-bellied-snake.fact-bb181f1e.mp3",
 "It is one of the smallest snakes here. It loves to eat slugs."
+],
+"red-bellied-snake.where": [
+"red-bellied-snake.where-31db1299.mp3",
+"Where to look: Woods, under logs and leaves. When: Spring to fall. It is out by day and by night."
 ],
 "red-bellied-snake.vs.worm-snake": [
 "red-bellied-snake.vs.worm-snake-666dcc6c.mp3",
@@ -1667,6 +1835,10 @@
 "gopher-tortoise.fact-63d9cb87.mp3",
 "It digs a long, deep burrow. Hundreds of other kinds of animals use it too!"
 ],
+"gopher-tortoise.where": [
+"gopher-tortoise.where-0d1daf81.mp3",
+"Where to look: Sandy pine woods and dunes. When: Spring to fall."
+],
 "gopher-tortoise.vs.desert-tortoise": [
 "gopher-tortoise.vs.desert-tortoise-b57fe162.mp3",
 "They look very much alike! A gopher tortoise has a low, smooth shell, and lives in the Southeast. A desert tortoise has a taller, bumpier shell, and lives in the desert."
@@ -1699,6 +1871,10 @@
 "coachwhip.fact-c852e749.mp3",
 "It is one of the fastest snakes in America."
 ],
+"coachwhip.where": [
+"coachwhip.where-6bb19888.mp3",
+"Where to look: Sandy pine woods and fields. When: Spring to fall."
+],
 "worm-snake.find0": [
 "worm-snake.find0-c3747bb7.mp3",
 "Find the worm snake."
@@ -1727,6 +1903,10 @@
 "worm-snake.fact-321a05aa.mp3",
 "It even eats like you would guess: mostly earthworms!"
 ],
+"worm-snake.where": [
+"worm-snake.where-560a8fea.mp3",
+"Where to look: Damp woods, under logs and dirt. When: Spring to fall. It is out by day and by night."
+],
 "glass-lizard.find0": [
 "glass-lizard.find0-b3b6f275.mp3",
 "Find the glass lizard."
@@ -1754,6 +1934,10 @@
 "glass-lizard.fact": [
 "glass-lizard.fact-60887c2b.mp3",
 "It is a lizard with no legs. Its long tail can snap off like glass, and grow back."
+],
+"glass-lizard.where": [
+"glass-lizard.where-03760d10.mp3",
+"Where to look: Sandy grass and fields. When: Spring to fall."
 ],
 "glass-lizard.vs.garter-snake": [
 "glass-lizard.vs.garter-snake-b02cea1e.mp3",
@@ -1794,6 +1978,10 @@
 "pine-snake.fact": [
 "pine-snake.fact-19cc1ba0.mp3",
 "When it is upset, it hisses so loudly that it sounds like a leaky tire."
+],
+"pine-snake.where": [
+"pine-snake.where-1347d96e.mp3",
+"Where to look: Sandy pine woods. When: Spring to fall."
 ],
 "pine-snake.vs.corn-snake": [
 "pine-snake.vs.corn-snake-1ab22bfb.mp3",
@@ -1847,6 +2035,10 @@
 "cooter.fact-a68cb093.mp3",
 "Grown-up cooters eat mostly plants, like underwater salad."
 ],
+"cooter.where": [
+"cooter.where-ea565391.mp3",
+"Where to look: Rivers and lakes. When: Most of the year, on sunny days."
+],
 "indigo-snake.find0": [
 "indigo-snake.find0-330bc45e.mp3",
 "Find the indigo snake."
@@ -1883,6 +2075,10 @@
 "indigo-snake.fact-d1944b22.mp3",
 "It is the longest snake that belongs in the United States. It is rare, so people are working to protect it."
 ],
+"indigo-snake.where": [
+"indigo-snake.where-e94bad5a.mp3",
+"Where to look: Sandy pine woods in Georgia and Florida. When: All year."
+],
 "indigo-snake.vs.kingsnake": [
 "indigo-snake.vs.kingsnake-6ca493c3.mp3",
 "An indigo snake is huge and shines blue-black, with no bands. A kingsnake has thin light bands, like a chain."
@@ -1915,6 +2111,10 @@
 "mud-snake.fact-041d8cd9.mp3",
 "Its favorite food is a giant salamander called an amphiuma, which looks like an eel."
 ],
+"mud-snake.where": [
+"mud-snake.where-f572014b.mp3",
+"Where to look: Swamps and muddy ponds. When: Warm months, mostly at night. It is mostly out at night."
+],
 "mud-snake.vs.cottonmouth": [
 "mud-snake.vs.cottonmouth-0bdf6e07.mp3",
 "A mud snake is smooth and shiny, with red on its sides. A cottonmouth has a blocky head, and no red."
@@ -1946,6 +2146,10 @@
 "american-crocodile.fact": [
 "american-crocodile.fact-66f8d237.mp3",
 "South Florida is the only place in the world where alligators and crocodiles both live in the wild."
+],
+"american-crocodile.where": [
+"american-crocodile.where-d003bae9.mp3",
+"Where to look: Salty bays in south Florida. When: All year. It is out by day and by night."
 ],
 "american-crocodile.vs.spectacled-caiman": [
 "american-crocodile.vs.spectacled-caiman-96aabeeb.mp3",
@@ -1983,6 +2187,10 @@
 "spectacled-caiman.fact-a3db538e.mp3",
 "Spectacles is an old word for glasses. That is how it got its name!"
 ],
+"spectacled-caiman.where": [
+"spectacled-caiman.where-2e78881d.mp3",
+"Where to look: Central and South America, and a few in south Florida. When: All year. It is mostly out at night."
+],
 "spectacled-caiman.vs.gharial": [
 "spectacled-caiman.vs.gharial-6577c80f.mp3",
 "A caiman has a short, rounded snout. A gharial has a long, skinny one."
@@ -2014,6 +2222,10 @@
 "gharial.fact": [
 "gharial.fact-e7f534ad.mp3",
 "Its skinny snout swishes through the water to catch fish."
+],
+"gharial.where": [
+"gharial.where-dfc3a124.mp3",
+"Where to look: Rivers in India and Nepal. When: All year."
 ],
 "smooth-green-snake.find0": [
 "smooth-green-snake.find0-7a627e78.mp3",
@@ -2051,6 +2263,10 @@
 "smooth-green-snake.fact-33b6596d.mp3",
 "Mothers sometimes share one nest and lay all their eggs together."
 ],
+"smooth-green-snake.where": [
+"smooth-green-snake.where-d93b116f.mp3",
+"Where to look: Grassy fields in the North and the mountains. When: Spring to fall."
+],
 "smooth-green-snake.vs.green-vine-snake": [
 "smooth-green-snake.vs.green-vine-snake-9692ffb1.mp3",
 "A smooth green snake is small, with a round nose. A green vine snake is very long, with a sharp, pointy nose."
@@ -2083,6 +2299,10 @@
 "green-vine-snake.fact-b04f3a2a.mp3",
 "It can stick its tongue straight out and hold still, like a twig."
 ],
+"green-vine-snake.where": [
+"green-vine-snake.where-0cfc1472.mp3",
+"Where to look: Rain forest trees in Central and South America. When: All year."
+],
 "green-tree-python.find0": [
 "green-tree-python.find0-bd56032b.mp3",
 "Find the green tree python."
@@ -2110,6 +2330,10 @@
 "green-tree-python.fact": [
 "green-tree-python.fact-2fd58301.mp3",
 "The babies are bright yellow or red. They turn green as they grow up."
+],
+"green-tree-python.where": [
+"green-tree-python.where-b164267f.mp3",
+"Where to look: Rain forests in New Guinea and Australia. When: All year. It is mostly out at night."
 ],
 "green-tree-python.vs.green-vine-snake": [
 "green-tree-python.vs.green-vine-snake-41c3edba.mp3",
@@ -2151,6 +2375,10 @@
 "bullsnake.fact-1964bc1d.mp3",
 "When it is scared it hisses and shakes its tail, so it sounds just like a rattlesnake!"
 ],
+"bullsnake.where": [
+"bullsnake.where-6815ce87.mp3",
+"Where to look: Prairies and farms in the middle of the country. When: Spring to fall."
+],
 "bullsnake.vs.diamondback-rattlesnake": [
 "bullsnake.vs.diamondback-rattlesnake-5a11021a.mp3",
 "A diamondback has diamonds, a wide head, and a rattle. A bullsnake has square blotches, a thin head, and a pointed tail."
@@ -2186,6 +2414,10 @@
 "queen-snake.fact": [
 "queen-snake.fact-074ceb3e.mp3",
 "It eats crayfish that have just shed their hard shells, while they are still soft."
+],
+"queen-snake.where": [
+"queen-snake.where-2c2d0b4f.mp3",
+"Where to look: Rocky, clear streams. When: Spring to fall."
 ],
 "queen-snake.vs.garter-snake": [
 "queen-snake.vs.garter-snake-d260fe58.mp3",
@@ -2226,6 +2458,10 @@
 "alligator-snapping-turtle.fact": [
 "alligator-snapping-turtle.fact-97b5d7b9.mp3",
 "Its tongue has a pink bit that wiggles like a worm. Fish swim right in to look!"
+],
+"alligator-snapping-turtle.where": [
+"alligator-snapping-turtle.where-4a316c6e.mp3",
+"Where to look: Deep rivers and swamps. When: Most of the year. It is mostly out at night."
 ],
 "alligator-snapping-turtle.vs.snapping-turtle": [
 "alligator-snapping-turtle.vs.snapping-turtle-0c97ab87.mp3",
@@ -2271,6 +2507,10 @@
 "mud-turtle.fact-2b0b6b3b.mp3",
 "When the pond dries up, it digs into the mud and waits for rain."
 ],
+"mud-turtle.where": [
+"mud-turtle.where-4dc80dd8.mp3",
+"Where to look: Ditches, ponds and wet fields. When: Spring to fall. It is out by day and by night."
+],
 "mud-turtle.vs.musk-turtle": [
 "mud-turtle.vs.musk-turtle-f258a73b.mp3",
 "A mud turtle has yellow spots on its head. A musk turtle has two neat stripes on its face."
@@ -2310,6 +2550,10 @@
 "spotted-turtle.fact": [
 "spotted-turtle.fact-eb937c42.mp3",
 "It likes cool water. You might see one out in the sun while it is still winter."
+],
+"spotted-turtle.where": [
+"spotted-turtle.where-c854407e.mp3",
+"Where to look: Swamps and wet woods near the coast. When: Late winter and spring."
 ],
 "spotted-turtle.vs.box-turtle": [
 "spotted-turtle.vs.box-turtle-db05c555.mp3",
@@ -2351,6 +2595,10 @@
 "smooth-softshell.fact-d0211f97.mp3",
 "It is one of the fastest turtles, in the water and on land."
 ],
+"smooth-softshell.where": [
+"smooth-softshell.where-152b91ae.mp3",
+"Where to look: Big rivers with sandbars. When: Spring to fall."
+],
 "smooth-softshell.vs.pig-nosed-turtle": [
 "smooth-softshell.vs.pig-nosed-turtle-bd8a71ec.mp3",
 "A smooth softshell is as flat as a pancake, with feet. A pig-nosed turtle has a rounder shell, with flippers."
@@ -2391,6 +2639,10 @@
 "pig-nosed-turtle.fact-1098783e.mp3",
 "It flaps its flippers and seems to fly through the water."
 ],
+"pig-nosed-turtle.where": [
+"pig-nosed-turtle.where-f6a68b74.mp3",
+"Where to look: Rivers in Australia and New Guinea. When: All year."
+],
 "desert-tortoise.find0": [
 "desert-tortoise.find0-849e59c6.mp3",
 "Find the desert tortoise."
@@ -2419,6 +2671,10 @@
 "desert-tortoise.fact-ee7ad123.mp3",
 "It can go a whole year without a drink of water."
 ],
+"desert-tortoise.where": [
+"desert-tortoise.where-31d8d16f.mp3",
+"Where to look: Deserts in the Southwest. When: Spring to fall."
+],
 "red-footed-tortoise.find0": [
 "red-footed-tortoise.find0-0701c455.mp3",
 "Find the red-footed tortoise."
@@ -2446,6 +2702,10 @@
 "red-footed-tortoise.fact": [
 "red-footed-tortoise.fact-fea72cb6.mp3",
 "It loves fruit and flowers that fall from the trees."
+],
+"red-footed-tortoise.where": [
+"red-footed-tortoise.where-4ec19341.mp3",
+"Where to look: Forests and grassland in South America. When: All year."
 ],
 "red-footed-tortoise.vs.gopher-tortoise": [
 "red-footed-tortoise.vs.gopher-tortoise-ab1fcff7.mp3",
@@ -2487,6 +2747,10 @@
 "squirrel-tree-frog.fact-9f0a9f73.mp3",
 "When rain is coming, it chatters from the trees like a squirrel!"
 ],
+"squirrel-tree-frog.where": [
+"squirrel-tree-frog.where-6f287873.mp3",
+"Where to look: Yards, porches and gardens. When: Spring to fall. It is mostly out at night."
+],
 "squirrel-tree-frog.vs.gray-tree-frog": [
 "squirrel-tree-frog.vs.gray-tree-frog-8e152e1d.mp3",
 "A squirrel tree frog is small and smooth. A gray tree frog is bumpy, with a white spot under each eye."
@@ -2522,6 +2786,10 @@
 "fowlers-toad.fact": [
 "fowlers-toad.fact-70662db1.mp3",
 "Its call sounds like a crying baby, or a sheep."
+],
+"fowlers-toad.where": [
+"fowlers-toad.where-cc27517a.mp3",
+"Where to look: Sandy yards, fields and beaches. When: Spring to fall. It is mostly out at night."
 ],
 "fowlers-toad.vs.spadefoot-toad": [
 "fowlers-toad.vs.spadefoot-toad-aa045311.mp3",
@@ -2563,6 +2831,10 @@
 "spadefoot-toad.fact-31fcddf6.mp3",
 "It has a hard little shovel on each back foot, and it digs itself in backwards."
 ],
+"spadefoot-toad.where": [
+"spadefoot-toad.where-00620e25.mp3",
+"Where to look: Sandy woods, mostly underground. When: Warm nights after big rains. It is mostly out at night."
+],
 "green-iguana.find0": [
 "green-iguana.find0-e8976665.mp3",
 "Find the green iguana."
@@ -2590,6 +2862,10 @@
 "green-iguana.fact": [
 "green-iguana.fact-eea2f630.mp3",
 "On cold mornings in Florida, chilly iguanas can fall right out of the trees!"
+],
+"green-iguana.where": [
+"green-iguana.where-ef65b790.mp3",
+"Where to look: South Florida, and Central and South America. When: All year."
 ],
 "knight-anole.find0": [
 "knight-anole.find0-4d6745ad.mp3",
@@ -2626,6 +2902,10 @@
 "knight-anole.fact": [
 "knight-anole.fact-d07679bd.mp3",
 "It is the biggest anole of all. It came to Florida from Cuba."
+],
+"knight-anole.where": [
+"knight-anole.where-af6c66ca.mp3",
+"Where to look: Big trees in south Florida. When: All year."
 ],
 "knight-anole.vs.green-iguana": [
 "knight-anole.vs.green-iguana-9df2c61d.mp3",
@@ -2667,6 +2947,10 @@
 "house-gecko.fact-79cf1e39.mp3",
 "It has no eyelids that blink, so it cleans its eyes with its tongue!"
 ],
+"house-gecko.where": [
+"house-gecko.where-6ddd5545.mp3",
+"Where to look: Walls near porch lights. When: Warm nights. It is mostly out at night."
+],
 "house-gecko.vs.brown-anole": [
 "house-gecko.vs.brown-anole-f818df6a.mp3",
 "A house gecko is pale and bumpy, with huge eyes and wide toes. A brown anole has smaller eyes and a pointy nose, and likes the sun."
@@ -2703,6 +2987,10 @@
 "broad-headed-skink.fact-2c3dc6ea.mp3",
 "It is a great climber, and spends lots of time high up in trees."
 ],
+"broad-headed-skink.where": [
+"broad-headed-skink.where-46c7c74e.mp3",
+"Where to look: Big old trees and woods. When: Spring to fall."
+],
 "broad-headed-skink.vs.fence-lizard": [
 "broad-headed-skink.vs.fence-lizard-2393114f.mp3",
 "A broad-headed skink is smooth and shiny. A fence lizard is rough and spiky."
@@ -2734,6 +3022,10 @@
 "racerunner.fact": [
 "racerunner.fact-10c9a051.mp3",
 "It can run as fast as a car driving down a quiet street!"
+],
+"racerunner.where": [
+"racerunner.where-7e6facdb.mp3",
+"Where to look: Hot, sandy, open places. When: Spring to fall."
 ],
 "racerunner.vs.five-lined-skink": [
 "racerunner.vs.five-lined-skink-f711c7f1.mp3",
@@ -2771,6 +3063,10 @@
 "slow-worm.fact-e5d11933.mp3",
 "It is not slow, and it is not a worm. One lived in a zoo for more than fifty years!"
 ],
+"slow-worm.where": [
+"slow-worm.where-1a3a05b6.mp3",
+"Where to look: Gardens and grass in Europe. When: Spring to fall. It is out by day and by night."
+],
 "slow-worm.vs.worm-snake": [
 "slow-worm.vs.worm-snake-859881da.mp3",
 "A slow worm can blink, and it is as shiny as metal. A worm snake cannot blink, and its belly is pink."
@@ -2802,6 +3098,10 @@
 "cave-salamander.fact": [
 "cave-salamander.fact-03e5e459.mp3",
 "It climbs damp rock walls, and lives where the light of a cave starts to fade."
+],
+"cave-salamander.where": [
+"cave-salamander.where-48b830a5.mp3",
+"Where to look: Cave openings and wet, rocky cliffs. When: Spring to fall. It is mostly out at night."
 ],
 "cave-salamander.vs.red-eft": [
 "cave-salamander.vs.red-eft-3b45f443.mp3",
@@ -2839,6 +3139,10 @@
 "california-newt.fact-c56a5428.mp3",
 "If it is scared, it bends up to show its orange belly. That means: my skin is poison!"
 ],
+"california-newt.where": [
+"california-newt.where-4e54cbf4.mp3",
+"Where to look: Woods and streams in California. When: Fall to spring, when it rains. It is out by day and by night."
+],
 "california-newt.vs.red-eft": [
 "california-newt.vs.red-eft-67686876.mp3",
 "A California newt is brown on top, with an orange belly. A red eft is orange all over, with red dots."
@@ -2875,6 +3179,10 @@
 "tiger-salamander.fact-b635f53e.mp3",
 "It is one of the biggest salamanders that live on land."
 ],
+"tiger-salamander.where": [
+"tiger-salamander.where-de81f0ed.mp3",
+"Where to look: Fields and pine woods, mostly underground. When: Rainy nights in winter and early spring. It is mostly out at night."
+],
 "tiger-salamander.vs.spotted-salamander": [
 "tiger-salamander.vs.spotted-salamander-8aa9171b.mp3",
 "A tiger salamander has blotches in all shapes, even on its sides. A spotted salamander has round dots, in two rows on its back."
@@ -2906,6 +3214,10 @@
 "fire-salamander.fact": [
 "fire-salamander.fact-19da9d95.mp3",
 "It hides in old logs. Long ago, people saw it crawl out of their firewood and thought it was born from fire!"
+],
+"fire-salamander.where": [
+"fire-salamander.where-acbd1716.mp3",
+"Where to look: Forests in Europe. When: Rainy nights. It is mostly out at night."
 ],
 "fire-salamander.vs.spotted-salamander": [
 "fire-salamander.vs.spotted-salamander-a213de30.mp3",

@@ -144,6 +144,19 @@ const checks = {
     await p.click('.after [aria-label^="Field guide"]'); await p.waitForSelector('.stagepic'); await p.click('[aria-label=Back]'); await p.waitForSelector('.sort'); ok(await pic() === was, 'the guide should lead back to the same picture');
     ok(await p.locator('.after .hint').count() === 1, 'the clue should still be there'); await p.click('[aria-label=Back]'); await p.waitForSelector('.bed');
   } },
+  ...Object.fromEntries([['herps', PHONE, true], ['birds', TABLET, false]].map(([place, view, reads]) => [place + '-lives', { view, run: async p => { // a whole round of Who Lives Here?, getting the first one wrong
+    await join(p, reads, place); const before = JSON.stringify((await prog(p, place)).facts || {}), homes = await p.evaluate(async k => (await fetch(`packs/${k}/homes.json`)).json(), place); await fits(p, place + '-menu'); await p.click('.m-home'); let n = 0;
+    for (;;) {
+      await p.waitForSelector('.results, .lives .pics:not(.over)'); if (await p.$('.results')) break;
+      const at = (await p.textContent('.spot p b')).trim(), ids = await p.$$eval('.lives [data-id]', e => e.map(x => x.dataset.id)); ok(await p.locator('.map .pin').count() === 1, 'no pin on the map');
+      await p.waitForFunction(() => [...document.querySelectorAll('.lives .pic img')].every(i => i.naturalWidth)); if (!n) await fits(p, place + '-lives');
+      const right = ids.filter(i => [...homes[i].most, ...(homes[i].far || [])].includes(at)); ok(right.length, `nobody lives in ${at}`);
+      for (const i of [...(n ? [] : ids.filter(i => !right.includes(i))), ...right]) { await p.click(`.lives [data-id="${i}"]`); await p.waitForSelector('.after .hint'); if (!n && !(await p.$('.pics.over'))) await fits(p, place + '-lives-miss'); if (await p.$('.pics.over')) break; }
+      if (!(await p.$('.pics.over'))) for (const i of ids) { if (await p.$('.pics.over')) break; await p.click(`.lives [data-id="${i}"]`); }
+      if (!n++) await fits(p, place + '-lives-right'); await p.click('.after .btn');
+    }
+    await fits(p, place + '-lives-results'); ok(JSON.stringify((await prog(p, place)).facts || {}) === before, 'this game should not change what an animal has learned'); return `${n} questions`;
+  } }])),
   badge: { view: SMALL, run: async p => {
     await join(p); await fits(p, 'garden-small'); const before = (await saved(p)).badge;
     await p.click('[aria-label^="Grown-ups"]'); await fits(p, 'grown-ups'); await p.click('.badges [aria-label=Iris]');

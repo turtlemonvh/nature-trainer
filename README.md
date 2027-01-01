@@ -17,7 +17,8 @@ Pick a player, then a place on the map. The place played last is always on top. 
 - **Tricky Twins**: sort two lookalikes, starting with the pairs each child mixes up. The pictures are ones
   where the difference can be seen. A hint shows the cartoons and says how they differ, asking again brings
   another clue, and hinted answers are practice and don't count. The dice bring a different pair.
-- **Field Guide**: photos, every common name, how to spot it, and how it differs from its lookalikes. All of it is read aloud.
+- **Who Lives Here?** (animals): a pin on the map, a kind of place and a time of day. Who might be there?
+- **Field Guide**: photos, every common name, how to spot it, where it lives, and how it differs from its lookalikes. All of it is read aloud.
 
 Every flower grows from seed to sprout to bud to bloom. A bloom takes four right first tries on at least three
 different photos, and is never lost. A bloom that needs review shows a water drop. Remembering it on a later day
@@ -64,9 +65,11 @@ To play through every game in a real browser, on a local or the live copy, point
 3. Look at `WORKDIR/new-id.jpg`. List six to eight good, varied ones in `tools/picks.json`, best first. Numbers refer
    to that sheet, so pick and build from the same WORKDIR: `python3 tools/build_photos.py WORKDIR new-id`.
    To choose the crop, write `[number, x, y, size]` in place of a number.
-4. Record its lines: `pip install piper-tts lameenc`, download the `en_US-kathleen-medium` Piper voice, then
+4. For an animal, add its kinds of places and time of day to `tools/homes.json`, then run `tools/fetch_ranges.py WORKDIR`
+   and `tools/build_maps.py WORKDIR` to map where people see it.
+5. Record its lines: `pip install piper-tts lameenc`, download the `en_US-kathleen-medium` Piper voice, then
    `python tools/build_audio.py en_US-kathleen-medium.onnx`.
-5. `npm test`.
+6. `npm test`.
 
 ## Credits and license
 

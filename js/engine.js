@@ -127,3 +127,29 @@ export function pace(p, now) {
   const have = blooms(p), left = Math.max(0, p.goal.n - have), days = Math.ceil((new Date(p.goal.by + 'T23:59:59') - now) / DAY);
   return { have, left, days, perWeek: left && days > 0 ? Math.max(1, Math.ceil(left / Math.max(1, days / 7))) : left };
 }
+
+// ---- Who Lives Here?
+// Kinds of places close enough that an animal from one may well turn up in the other: never used as a wrong answer.
+const NEAR = { pond: ['swamp', 'river', 'stream'], swamp: ['pond', 'river', 'stream', 'rainforest'], river: ['pond', 'swamp', 'stream', 'coast'], stream: ['pond', 'river', 'swamp', 'woods'], woods: ['pines', 'yard', 'swamp', 'rainforest', 'stream'],
+  pines: ['woods', 'field'], field: ['yard', 'pines', 'pond', 'desert', 'coast'], yard: ['woods', 'field', 'town'], town: ['yard'], coast: ['river', 'field', 'town'], desert: ['field'], rainforest: ['woods', 'swamp', 'yard'] };
+export const SOUTHEAST = ['Georgia', 'Florida', 'Alabama', 'South Carolina', 'North Carolina', 'Tennessee', 'Mississippi', 'Louisiana', 'Virginia', 'Arkansas'];
+// Brought to other countries by people, or at home in several: not a fair wrong answer outside the US.
+const TRAVELS = ['bullfrog', 'slider', 'house-gecko', 'american-crocodile', 'box-turtle', 'green-anole', 'brown-anole', 'leopard-frog', 'snapping-turtle', 'indigo-snake', 'coachwhip', 'tiger-salamander'];
+export const livesIn = (home, place) => home.most.includes(place) || home.some.includes(place) || !!home.far?.includes(place);
+const suits = (home, kind) => home.in.some(k => k === kind || NEAR[kind].includes(k) || NEAR[k].includes(kind));
+// Why x would be a wrong answer: 'place' (not seen there), 'kind' (seen there, but in other kinds of places), or null if it might be right.
+export function wrongHome(homes, x, place, kind, us = true) {
+  if (!livesIn(homes[x], place)) return us || !TRAVELS.includes(x) ? 'place' : null;
+  return suits(homes[x], kind) ? null : 'kind';
+}
+export function chooseHome(homes, id, n, isUS, rnd = Math.random) {
+  const home = homes[id], near = home.most.filter(s => SOUTHEAST.includes(s)), far = home.far || [];
+  const place = far.length && (!home.most.length || rnd() < .75) ? pick(far.slice(0, 5), rnd) : pick(near.length && rnd() < .6 ? near : home.most, rnd);
+  const kind = pick(home.in, rnd), night = home.time === 'night' || (home.time === 'both' && rnd() < .5);
+  const why = x => wrongHome(homes, x, place, kind, isUS(place)), others = shuffle(Object.keys(homes).filter(x => x !== id && why(x)), rnd);
+  const away = others.filter(x => why(x) === 'place').sort((a, b) => suits(homes[b], kind) - suits(homes[a], kind)), local = others.filter(x => why(x) === 'kind');
+  const mixed = [away[0], local[0], away[1], local[1], ...away.slice(2), ...local.slice(2)].filter(Boolean); // some live elsewhere, some live there but not in a place like this
+  return { id, place, kind, night, options: shuffle([id, ...mixed.slice(0, n - 1)], rnd) };
+}
+// Animals this child has met come first.
+export const homeRound = (p, homes, n, rnd = Math.random) => shuffle(Object.keys(homes), rnd).sort((a, b) => (fact(p, b).met ? 1 : 0) - (fact(p, a).met ? 1 : 0)).slice(0, n);

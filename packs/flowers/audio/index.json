@@ -39,6 +39,10 @@
 "marigold.fact-1c897d2f.mp3",
 "Marigold leaves have a strong smell. Rub one gently and sniff your fingers!"
 ],
+"marigold.where": [
+"marigold.where-31af92cb.mp3",
+"Where to look: Sunny beds and pots. When: Spring to fall."
+],
 "marigold.vs.mum": [
 "marigold.vs.mum-f2cc1870.mp3",
 "Marigold petals are short and crinkly, and the leaves are feathery, like ferns. Mum petals are long and skinny, and the leaves are wide, with rounded bumps."
@@ -74,6 +78,10 @@
 "petunia.fact": [
 "petunia.fact-5a4a7c21.mp3",
 "Petunias are cousins of tomatoes and potatoes."
+],
+"petunia.where": [
+"petunia.where-d8b60c61.mp3",
+"Where to look: Hanging baskets and pots. When: Spring to fall."
 ],
 "petunia.vs.vinca": [
 "petunia.vs.vinca-67acb0a0.mp3",
@@ -119,6 +127,10 @@
 "mum.fact-9acb3382.mp3",
 "Chrysanthemum is a long name, so most people just say mum. Both names are right!"
 ],
+"mum.where": [
+"mum.where-b677fc70.mp3",
+"Where to look: Porches and pots in the fall. When: Fall."
+],
 "mum.vs.marigold": [
 "mum.vs.marigold-ef340124.mp3",
 "Mum petals are long and skinny, and the leaves are wide, with rounded bumps. Marigold petals are short and crinkly, and the leaves are feathery, like ferns."
@@ -159,6 +171,10 @@
 "pansy.fact-80b48f55.mp3",
 "Pansies like the cold. In the South they can bloom all winter."
 ],
+"pansy.where": [
+"pansy.where-ecdf324b.mp3",
+"Where to look: Beds and pots in cool weather. When: Fall, winter and spring."
+],
 "pansy.vs.petunia": [
 "pansy.vs.petunia-f0e8a0d2.mp3",
 "A pansy is flat with a face. A petunia is a funnel you can look down into."
@@ -190,6 +206,10 @@
 "geranium.fact": [
 "geranium.fact-ee5bcccd.mp3",
 "Geranium leaves smell strong when you rub them. Some kinds smell like lemon or roses."
+],
+"geranium.where": [
+"geranium.where-3cec235f.mp3",
+"Where to look: Window boxes and porch pots. When: Spring to fall."
 ],
 "geranium.vs.hydrangea": [
 "geranium.vs.hydrangea-f9e33cbb.mp3",
@@ -239,6 +259,10 @@
 "impatiens.fact-1bfe143b.mp3",
 "When the seed pods are ripe, one touch makes them pop!"
 ],
+"impatiens.where": [
+"impatiens.where-8d5046f8.mp3",
+"Where to look: Shady beds. When: Spring to fall."
+],
 "impatiens.vs.vinca": [
 "impatiens.vs.vinca-45e82e9c.mp3",
 "Impatiens petals are soft and a bit uneven, and the leaves have tiny teeth along the edges. Vinca petals make a neat pinwheel around a tiny eye, and the leaves are shiny, with a pale stripe."
@@ -282,6 +306,10 @@
 "vinca.fact": [
 "vinca.fact-435fbcb3.mp3",
 "Vincas keep blooming even on the hottest summer days."
+],
+"vinca.where": [
+"vinca.where-b4114884.mp3",
+"Where to look: Hot, sunny beds. When: Summer."
 ],
 "vinca.vs.impatiens": [
 "vinca.vs.impatiens-9bcac2af.mp3",
@@ -327,6 +355,10 @@
 "begonia.fact-5bf35c5d.mp3",
 "Begonia leaves are lopsided. One side is bigger than the other."
 ],
+"begonia.where": [
+"begonia.where-dd83d38d.mp3",
+"Where to look: Shady or sunny beds. When: Spring to fall."
+],
 "begonia.vs.impatiens": [
 "begonia.vs.impatiens-cf9ebe84.mp3",
 "Begonia leaves are thick and waxy, and the flowers have a yellow puff. Impatiens flowers are flat and wide open."
@@ -362,6 +394,10 @@
 "zinnia.fact": [
 "zinnia.fact-8c592cfa.mp3",
 "Astronauts grew zinnias on the space station!"
+],
+"zinnia.where": [
+"zinnia.where-0caaa2f5.mp3",
+"Where to look: Sunny flower gardens. When: Summer and fall."
 ],
 "zinnia.vs.marigold": [
 "zinnia.vs.marigold-badffb8a.mp3",
@@ -403,6 +439,10 @@
 "sunflower.fact-f6ef0fec.mp3",
 "Young sunflowers turn to follow the sun across the sky."
 ],
+"sunflower.where": [
+"sunflower.where-e6b6699d.mp3",
+"Where to look: Sunny gardens and fields. When: Summer."
+],
 "sunflower.vs.black-eyed-susan": [
 "sunflower.vs.black-eyed-susan-73032000.mp3",
 "A sunflower is giant, with a big flat middle. A black-eyed Susan is small, with a dark bump in the middle."
@@ -442,6 +482,10 @@
 "black-eyed-susan.fact": [
 "black-eyed-susan.fact-a27970f7.mp3",
 "It is the state flower of Maryland, and it grows wild all over the South."
+],
+"black-eyed-susan.where": [
+"black-eyed-susan.where-de3f9498.mp3",
+"Where to look: Meadows, roadsides and gardens. When: Summer and fall."
 ],
 "black-eyed-susan.vs.sunflower": [
 "black-eyed-susan.vs.sunflower-c9643c60.mp3",
@@ -491,6 +535,10 @@
 "coneflower.fact-01f0ec31.mp3",
 "Goldfinches love to eat the seeds out of the cone."
 ],
+"coneflower.where": [
+"coneflower.where-c05d8366.mp3",
+"Where to look: Meadows and sunny gardens. When: Summer."
+],
 "coneflower.vs.zinnia": [
 "coneflower.vs.zinnia-1e205da1.mp3",
 "Coneflower petals droop around a spiky cone. Zinnia petals stick out flat in layers."
@@ -539,6 +587,10 @@
 "daisy.fact-e1f6aec8.mp3",
 "The yellow button is really hundreds of tiny flowers packed together."
 ],
+"daisy.where": [
+"daisy.where-9b279850.mp3",
+"Where to look: Gardens and roadsides. When: Spring and summer."
+],
 "daisy.vs.mum": [
 "daisy.vs.mum-d5e9da16.mp3",
 "A daisy has one ring of white petals around a yellow button. Most mums are packed with petals, so you hardly see a middle."
@@ -578,6 +630,10 @@
 "daylily.fact": [
 "daylily.fact-e65dc749.mp3",
 "Each flower opens for only one day. That is why it is called a daylily."
+],
+"daylily.where": [
+"daylily.where-b2430565.mp3",
+"Where to look: Garden borders and roadsides. When: Summer."
 ],
 "daylily.vs.hibiscus": [
 "daylily.vs.hibiscus-8697a6fd.mp3",
@@ -627,6 +683,10 @@
 "iris.fact-bbd10457.mp3",
 "Iris was the Greek goddess of the rainbow, and irises come in almost every color."
 ],
+"iris.where": [
+"iris.where-5a19774c.mp3",
+"Where to look: Sunny gardens. When: Spring."
+],
 "iris.vs.daylily": [
 "iris.vs.daylily-2046ccc0.mp3",
 "An iris has three petals up and three petals down. Daylily petals all open out like a star."
@@ -671,6 +731,10 @@
 "hydrangea.fact-71242091.mp3",
 "The soil can change its color! Some hydrangeas turn blue in one garden and pink in another."
 ],
+"hydrangea.where": [
+"hydrangea.where-a01d09ca.mp3",
+"Where to look: Bushes in part shade. When: Summer."
+],
 "hydrangea.vs.geranium": [
 "hydrangea.vs.geranium-8516640e.mp3",
 "On a hydrangea, each little flower in the ball has four petals. Look at just one little flower in the ball! On a geranium, it has five petals."
@@ -706,6 +770,10 @@
 "azalea.fact": [
 "azalea.fact-046d0af2.mp3",
 "Wild azaleas are the state wildflower of Georgia."
+],
+"azalea.where": [
+"azalea.where-1219be78.mp3",
+"Where to look: Bushes under tall trees. When: Spring."
 ],
 "azalea.vs.hydrangea": [
 "azalea.vs.hydrangea-7da7c485.mp3",
@@ -747,6 +815,10 @@
 "camellia.fact-2e5b30cb.mp3",
 "Tea is made from the leaves of a kind of camellia."
 ],
+"camellia.where": [
+"camellia.where-484e97c7.mp3",
+"Where to look: Shady yards. When: Fall, winter and early spring."
+],
 "camellia.vs.rose": [
 "camellia.vs.rose-dff450f8.mp3",
 "A camellia has thick, shiny leaves that grow one at a time. A rose has thinner leaves, in groups of five or seven."
@@ -786,6 +858,10 @@
 "rose.fact": [
 "rose.fact-e35ff0b3.mp3",
 "Roses are cousins of apples, strawberries, and peaches."
+],
+"rose.where": [
+"rose.where-5408be7b.mp3",
+"Where to look: Sunny gardens. When: Spring to fall."
 ],
 "rose.vs.camellia": [
 "rose.vs.camellia-0804f252.mp3",
@@ -830,6 +906,10 @@
 "gardenia.fact": [
 "gardenia.fact-00bb3434.mp3",
 "Gardenia flowers start out white and turn yellow as they get old."
+],
+"gardenia.where": [
+"gardenia.where-114f122d.mp3",
+"Where to look: Bushes near doors and porches. When: Late spring and summer."
 ],
 "gardenia.vs.camellia": [
 "gardenia.vs.camellia-c501b4a8.mp3",
@@ -879,6 +959,10 @@
 "magnolia.fact-ad8d1f72.mp3",
 "It is the state flower of Mississippi and Louisiana. Beetles help it make seeds."
 ],
+"magnolia.where": [
+"magnolia.where-da5bf13a.mp3",
+"Where to look: Big trees in yards and parks. When: Late spring and summer."
+],
 "magnolia.vs.gardenia": [
 "magnolia.vs.gardenia-6fd6b5a3.mp3",
 "Magnolia petals are big and smooth, like bowls, often around a little cone. Gardenia petals are soft and swirly, and you can't see a cone."
@@ -919,6 +1003,10 @@
 "daffodil.fact-b9fd601a.mp3",
 "Daffodils are one of the first flowers to say spring is coming."
 ],
+"daffodil.where": [
+"daffodil.where-4721586b.mp3",
+"Where to look: Yards and roadsides. When: Late winter and early spring."
+],
 "daffodil.vs.tulip": [
 "daffodil.vs.tulip-5b81d669.mp3",
 "A daffodil has a cup in the middle of a star. A tulip is just one simple cup."
@@ -954,6 +1042,10 @@
 "tulip.fact": [
 "tulip.fact-15ebf23a.mp3",
 "Long ago in Holland, one rare tulip bulb could cost as much as a house!"
+],
+"tulip.where": [
+"tulip.where-6a6b8187.mp3",
+"Where to look: Beds and pots. When: Spring."
 ],
 "tulip.vs.daffodil": [
 "tulip.vs.daffodil-6f048295.mp3",
@@ -998,6 +1090,10 @@
 "hibiscus.fact": [
 "hibiscus.fact-94759d27.mp3",
 "Hummingbirds love to visit hibiscus flowers."
+],
+"hibiscus.where": [
+"hibiscus.where-78c5fb82.mp3",
+"Where to look: Patio pots and warm gardens. When: Summer."
 ],
 "hibiscus.vs.petunia": [
 "hibiscus.vs.petunia-6db2e4c8.mp3",
@@ -1047,6 +1143,10 @@
 "lantana.fact-62224333.mp3",
 "Lantana flowers change color as they get older. Butterflies love them."
 ],
+"lantana.where": [
+"lantana.where-28dc63d3.mp3",
+"Where to look: Hot, sunny spots. When: Summer and fall."
+],
 "lantana.vs.geranium": [
 "lantana.vs.geranium-b754d221.mp3",
 "Lantana bunches are tiny and often mix colors. Geranium balls are bigger, and all one color."
@@ -1083,6 +1183,10 @@
 "snapdragon.fact-5decf3e9.mp3",
 "Gently squeeze the sides of a flower and the dragon opens its mouth!"
 ],
+"snapdragon.where": [
+"snapdragon.where-923edf88.mp3",
+"Where to look: Beds in cool weather. When: Spring and fall."
+],
 "snapdragon.vs.iris": [
 "snapdragon.vs.iris-6e3d25fc.mp3",
 "A snapdragon has lots of small flowers stacked up a spike. An iris has a few big ruffly flowers."
@@ -1114,6 +1218,10 @@
 "crape-myrtle.fact": [
 "crape-myrtle.fact-34e1ba75.mp3",
 "The petals are as crinkly as crepe paper. That is how it got its name."
+],
+"crape-myrtle.where": [
+"crape-myrtle.where-279ea282.mp3",
+"Where to look: Small trees in yards and along streets. When: Summer."
 ],
 "crape-myrtle.vs.hydrangea": [
 "crape-myrtle.vs.hydrangea-cb529938.mp3",
@@ -1154,6 +1262,10 @@
 "salvia.fact": [
 "salvia.fact-8b81080b.mp3",
 "Hummingbirds love the red ones. Feel the stem: it has four sides."
+],
+"salvia.where": [
+"salvia.where-d4517bea.mp3",
+"Where to look: Sunny beds. When: Spring to fall."
 ],
 "salvia.vs.lavender": [
 "salvia.vs.lavender-c098e563.mp3",
@@ -1203,6 +1315,10 @@
 "dianthus.fact-b5608f27.mp3",
 "Dianthus is a cousin of the carnation, and many smell like cloves."
 ],
+"dianthus.where": [
+"dianthus.where-6bf01f81.mp3",
+"Where to look: Garden edges and pots. When: Spring and fall."
+],
 "dianthus.vs.phlox": [
 "dianthus.vs.phlox-50e8f9a9.mp3",
 "Dianthus petals have zigzag edges. Phlox petals are smooth or have one little notch."
@@ -1234,6 +1350,10 @@
 "peony.fact": [
 "peony.fact-249ac38f.mp3",
 "A peony plant can live for a hundred years!"
+],
+"peony.where": [
+"peony.where-01a33d34.mp3",
+"Where to look: Sunny gardens and bouquets. When: Late spring."
 ],
 "peony.vs.rose": [
 "peony.vs.rose-05949849.mp3",
@@ -1275,6 +1395,10 @@
 "dahlia.fact-e3c780bd.mp3",
 "Some dahlias grow as big as a dinner plate."
 ],
+"dahlia.where": [
+"dahlia.where-d3f524fc.mp3",
+"Where to look: Sunny gardens. When: Summer and fall."
+],
 "dahlia.vs.zinnia": [
 "dahlia.vs.zinnia-c0e71f7e.mp3",
 "Many dahlia petals curl in at the sides, like little scoops. Zinnia petals lie flat, and many zinnias have tiny yellow stars in the middle."
@@ -1314,6 +1438,10 @@
 "lavender.fact": [
 "lavender.fact-68c0ba47.mp3",
 "People put lavender in soap and pillows because the smell helps them relax."
+],
+"lavender.where": [
+"lavender.where-513630c3.mp3",
+"Where to look: Sunny, dry gardens and pots. When: Late spring and summer."
 ],
 "lavender.vs.salvia": [
 "lavender.vs.salvia-27209de8.mp3",
@@ -1355,6 +1483,10 @@
 "gerbera.fact-84b4d300.mp3",
 "They come in almost every color except blue."
 ],
+"gerbera.where": [
+"gerbera.where-3e6b7574.mp3",
+"Where to look: Pots and bouquets. When: Spring to fall."
+],
 "gerbera.vs.daisy": [
 "gerbera.vs.daisy-e57c63e0.mp3",
 "A gerbera daisy is big and brightly colored. A plain daisy is white with a yellow button."
@@ -1390,6 +1522,10 @@
 "hyacinth.fact": [
 "hyacinth.fact-871fa89d.mp3",
 "One hyacinth can make a whole room smell like spring."
+],
+"hyacinth.where": [
+"hyacinth.where-13b60bf2.mp3",
+"Where to look: Beds and pots. When: Early spring."
 ],
 "hyacinth.vs.snapdragon": [
 "hyacinth.vs.snapdragon-94adfcc3.mp3",
@@ -1435,6 +1571,10 @@
 "lily.fact-c0cdd51a.mp3",
 "Lilies are very dangerous for cats, so keep them apart!"
 ],
+"lily.where": [
+"lily.where-c091f49b.mp3",
+"Where to look: Gardens and bouquets. When: Early summer."
+],
 "lily.vs.daylily": [
 "lily.vs.daylily-313676f1.mp3",
 "A lily has leaves all the way up its stem. A daylily has a bare stem, and grassy leaves at the bottom."
@@ -1479,6 +1619,10 @@
 "poinsettia.fact-19cba635.mp3",
 "The red parts are not petals. They are leaves that turned red!"
 ],
+"poinsettia.where": [
+"poinsettia.where-58d99042.mp3",
+"Where to look: Pots indoors. When: Christmas time."
+],
 "dogwood.find0": [
 "dogwood.find0-3bafd307.mp3",
 "Find the dogwood."
@@ -1514,6 +1658,10 @@
 "dogwood.fact": [
 "dogwood.fact-bae07f1c.mp3",
 "Dogwoods grow wild in Southern woods. Birds eat their red berries in the fall."
+],
+"dogwood.where": [
+"dogwood.where-658b1548.mp3",
+"Where to look: Small trees in yards and woods. When: Spring."
 ],
 "dogwood.vs.magnolia": [
 "dogwood.vs.magnolia-af9cd1ec.mp3",
@@ -1555,6 +1703,10 @@
 "butterfly-weed.fact-b0fc9096.mp3",
 "It is a kind of milkweed. Monarch caterpillars can eat the leaves."
 ],
+"butterfly-weed.where": [
+"butterfly-weed.where-12b54f17.mp3",
+"Where to look: Sunny meadows and roadsides. When: Summer."
+],
 "butterfly-weed.vs.lantana": [
 "butterfly-weed.vs.lantana-a9650dda.mp3",
 "Butterfly weed bunches are all orange, with narrow leaves. Lantana bunches often mix colors, and the leaves are wide and rough."
@@ -1595,6 +1747,10 @@
 "bee-balm.fact-2b26f7f1.mp3",
 "Bees, butterflies, and hummingbirds all come to visit it."
 ],
+"bee-balm.where": [
+"bee-balm.where-b788f459.mp3",
+"Where to look: Sunny gardens and meadows. When: Summer."
+],
 "bee-balm.vs.coneflower": [
 "bee-balm.vs.coneflower-0c2d9e76.mp3",
 "Bee balm looks like shaggy fireworks. A coneflower has a spiky cone with petals that droop."
@@ -1626,6 +1782,10 @@
 "phlox.fact": [
 "phlox.fact-69a01dd0.mp3",
 "Creeping phlox can cover a whole hill in pink or purple."
+],
+"phlox.where": [
+"phlox.where-2aaf1cbf.mp3",
+"Where to look: Garden borders and sunny banks. When: Spring and summer."
 ],
 "phlox.vs.dianthus": [
 "phlox.vs.dianthus-50e8f9a9.mp3",
@@ -1671,6 +1831,10 @@
 "calla-lily.fact-5c977bb4.mp3",
 "The petal is really a special leaf. The tiny flowers are on the yellow finger."
 ],
+"calla-lily.where": [
+"calla-lily.where-99931a7e.mp3",
+"Where to look: Pots and gardens. When: Late spring and summer."
+],
 "calla-lily.vs.lily": [
 "calla-lily.vs.lily-b3949144.mp3",
 "A calla lily has just one petal, wrapped like an ice cream cone. A lily has six petals."
@@ -1714,6 +1878,10 @@
 "delphinium.fact": [
 "delphinium.fact-6f329eba.mp3",
 "Its name comes from the Greek word for dolphin, because the buds look like little dolphins."
+],
+"delphinium.where": [
+"delphinium.where-524735ed.mp3",
+"Where to look: Cool gardens and nurseries. When: Spring and early summer."
 ],
 "delphinium.vs.snapdragon": [
 "delphinium.vs.snapdragon-199eca1e.mp3",
@@ -1762,6 +1930,10 @@
 "mandevilla.fact": [
 "mandevilla.fact-28cc3dea.mp3",
 "It comes from the warm forests of South America, so it loves our hot summers."
+],
+"mandevilla.where": [
+"mandevilla.where-43614645.mp3",
+"Where to look: Pots and trellises. When: Late spring to fall."
 ],
 "mandevilla.vs.petunia": [
 "mandevilla.vs.petunia-f0b78244.mp3",
@@ -1819,6 +1991,10 @@
 "moss-rose.fact-5d01b48e.mp3",
 "The flowers open in the sun and close up on cloudy days and at night."
 ],
+"moss-rose.where": [
+"moss-rose.where-328ad016.mp3",
+"Where to look: Hot, sunny pots. When: Summer."
+],
 "moss-rose.vs.rose": [
 "moss-rose.vs.rose-eb845c65.mp3",
 "A moss rose is an open little cup, with skinny, plump leaves. A rose has swirly petals and flat leaves."
@@ -1850,6 +2026,10 @@
 "cosmos.fact": [
 "cosmos.fact-c8c4712f.mp3",
 "Cosmos are so easy to grow that you can just scatter the seeds."
+],
+"cosmos.where": [
+"cosmos.where-1ec99a8d.mp3",
+"Where to look: Sunny gardens and wildflower patches. When: Summer and fall."
 ],
 "cosmos.vs.daisy": [
 "cosmos.vs.daisy-08d12771.mp3",
@@ -1887,6 +2067,10 @@
 "morning-glory.fact-84abb7ce.mp3",
 "The flowers open in the morning and close by the afternoon."
 ],
+"morning-glory.where": [
+"morning-glory.where-ac83ff8a.mp3",
+"Where to look: Climbing on fences and wild edges. When: Summer and fall."
+],
 "morning-glory.vs.petunia": [
 "morning-glory.vs.petunia-2874c835.mp3",
 "A morning glory is smooth and round, with a pale middle and a star shape on it. Petunia edges are soft and wavy, and many have thin dark lines inside."
@@ -1923,6 +2107,10 @@
 "honeysuckle.fact-d00dcd34.mp3",
 "There is a tiny drop of sweet nectar at the bottom of each flower. Hummingbirds sip it."
 ],
+"honeysuckle.where": [
+"honeysuckle.where-1d27af45.mp3",
+"Where to look: Vines on fences and in the woods. When: Spring and summer."
+],
 "coreopsis.find0": [
 "coreopsis.find0-fba8124f.mp3",
 "Find the coreopsis."
@@ -1958,6 +2146,10 @@
 "coreopsis.fact": [
 "coreopsis.fact-804bce27.mp3",
 "It is the state wildflower of Florida and Mississippi."
+],
+"coreopsis.where": [
+"coreopsis.where-0171e77a.mp3",
+"Where to look: Meadows, roadsides and gardens. When: Spring and summer."
 ],
 "coreopsis.vs.black-eyed-susan": [
 "coreopsis.vs.black-eyed-susan-eddd4c9a.mp3",
@@ -2003,6 +2195,10 @@
 "million-bells.fact-2a53feba.mp3",
 "One plant can have hundreds of flowers at once."
 ],
+"million-bells.where": [
+"million-bells.where-d8b60c61.mp3",
+"Where to look: Hanging baskets and pots. When: Spring to fall."
+],
 "million-bells.vs.petunia": [
 "million-bells.vs.petunia-10d3de1e.mp3",
 "Many million bells have a bright yellow throat. A petunia is bigger, and its throat is not so yellow."
@@ -2042,6 +2238,10 @@
 "cineraria.fact": [
 "cineraria.fact-a3025d28.mp3",
 "It is one of the few daisy flowers that can be truly blue."
+],
+"cineraria.where": [
+"cineraria.where-0ef79205.mp3",
+"Where to look: Pots at the nursery. When: Late winter and spring."
 ],
 "cineraria.vs.daisy": [
 "cineraria.vs.daisy-59fef229.mp3",

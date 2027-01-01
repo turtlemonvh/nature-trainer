@@ -169,3 +169,25 @@ test('rolling the dice shows every pair once before any comes back', () => {
     assert.equal(keys.size, total, place); assert.notEqual(id(E.choosePair(p, pack, r, seen)), id(seen.at(-1)));
   }
 });
+// ---- where animals live
+import { US, WORLD } from '../js/maps.js';
+import { HABITAT, TIME, scene, map as drawMap } from '../js/places.js';
+for (const place of ['herps', 'birds']) test(`${place}: every animal has a home on the map, a kind of place and a time of day`, () => {
+  const pack = open(place), homes = read(`packs/${place}/homes.json`), said = read('audio/index.json'), audio = read(`packs/${place}/audio/index.json`);
+  assert.deepEqual(Object.keys(homes).sort(), pack.items.map(x => x.id).sort());
+  for (const [id, h] of Object.entries(homes)) {
+    assert.ok(h.most.length || h.far?.length, id + ' lives nowhere'); assert.ok(h.in.length && h.in.every(k => HABITAT[k]) && TIME[h.time], id); assert.ok(audio[id + '.where'], id);
+    for (const s of [...h.most, ...h.some]) assert.ok(US[s], `${id}: ${s}`); for (const c of h.far || []) assert.ok(WORLD[c], `${id}: ${c}`);
+    for (const s of [...h.most, ...(h.far || []).slice(0, 5)]) assert.ok(said['at.' + s], `${s} has no spoken line`);
+    assert.doesNotMatch(drawMap({ home: h, label: id }), /undefined|NaN/);
+  }
+  for (const k in HABITAT) for (const t of ['day', 'night']) { assert.ok(said[`scene.${k}.${t}`]); assert.doesNotMatch(scene(k, t === 'night'), /undefined|NaN/); }
+});
+test('Who Lives Here? has one right answer, and every other choice is clearly wrong', () => {
+  for (const place of ['herps', 'birds']) { const homes = read(`packs/${place}/homes.json`);
+    for (const id in homes) for (let s = 1; s < 25; s++) {
+      const q = E.chooseHome(homes, id, 4, p => p in US, rng(s * 7)), h = homes[id]; assert.equal(new Set(q.options).size, 4, `${id}: ${q.options}`); assert.ok(q.options.includes(id));
+      assert.ok(h.most.includes(q.place) || h.far?.includes(q.place), id); assert.ok(h.in.includes(q.kind)); if (h.time !== 'both') assert.equal(q.night, h.time === 'night');
+      for (const o of q.options) if (o !== id) assert.ok(!E.livesIn(homes[o], q.place) || !homes[o].in.includes(q.kind), `${o} could be right for ${id} in ${q.place}, ${q.kind}`);
+    } }
+});

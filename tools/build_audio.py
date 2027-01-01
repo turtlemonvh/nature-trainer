@@ -19,6 +19,9 @@ SAY = {"coneflower": "cone flower", "mophead": "mop head", "hibiscus": "[[ haɪb
        "prothonotary": "[[ pɹəθˈɑːnətˌɛɹi ]]", "merganser": "[[ mɚɡˈænsɚ ]]", "mallard": "[[ mˈælɚd ]]",
        "grosbeak": "[[ ɡɹˈoʊsbiːk ]]", "amphiuma": "[[ ˌæmfiˈuːmə ]]"}
 
+HOMES = json.loads((ROOT / "tools/homes.json").read_text())
+OUT = {"night": " It is mostly out at night.", "both": " It is out by day and by night."}
+
 
 def lines(pack):
     for k, text in pack.get("say", {}).items():  # what this place says instead of audio/phrases.json
@@ -36,6 +39,7 @@ def lines(pack):
         aka = f" Some people call it {' or '.join(i['aka'])}." if i["aka"] else ""
         yield f"{i['id']}.intro", f"{i['name'][0].upper()}{i['name'][1:]}.{aka}"  # the guide page says intro, spot, fact
         yield f"{i['id']}.fact", i["fact"]
+        yield f"{i['id']}.where", f"Where to look: {i['where']}. When: {i['when']}.{OUT.get(HOMES.get(i['id'], {}).get('time'), '')}"
         for t, tip in i["twins"].items():
             yield f"{i['id']}.vs.{t}", tip
     for pair, p in pack.get("pairs", {}).items():  # more help for the closest pairs
