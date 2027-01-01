@@ -490,5 +490,105 @@
 "scene.rainforest.night": [
 "scene.rainforest.night-212eb105.mp3",
 "It is night time, in a rain forest. Who lives here?"
+],
+"blooming": [
+"blooming-06da83a5.mp3",
+"What's Blooming? Look at the month, and the spot. Then pick the flower you might see."
+],
+"bloomingdone": [
+"bloomingdone-1ad2aecf.mp3",
+"All done! You know when to look! Can you find one outside?"
+],
+"notmonth": [
+"notmonth-c9b6f6ad.mp3",
+"It doesn't usually bloom then. Look at the pink on the calendar."
+],
+"notspot": [
+"notspot-53b0840b.mp3",
+"It can bloom then, but in a different kind of spot."
+],
+"month.1": [
+"month.1-d7151383.mp3",
+"It is January, in the winter."
+],
+"month.2": [
+"month.2-ef289485.mp3",
+"It is February, in the winter."
+],
+"month.3": [
+"month.3-2eda5f16.mp3",
+"It is March, in the spring."
+],
+"month.4": [
+"month.4-a09b54ce.mp3",
+"It is April, in the spring."
+],
+"month.5": [
+"month.5-83197064.mp3",
+"It is May, in the spring."
+],
+"month.6": [
+"month.6-53ee16b6.mp3",
+"It is June, in the summer."
+],
+"month.7": [
+"month.7-26c99e74.mp3",
+"It is July, in the summer."
+],
+"month.8": [
+"month.8-aae1b3fa.mp3",
+"It is August, in the summer."
+],
+"month.9": [
+"month.9-6ca0b4e6.mp3",
+"It is September, in the fall."
+],
+"month.10": [
+"month.10-33c5dc28.mp3",
+"It is October, in the fall."
+],
+"month.11": [
+"month.11-df88b044.mp3",
+"It is November, in the fall."
+],
+"month.12": [
+"month.12-ab3854b4.mp3",
+"It is December, in the winter."
+],
+"spot.pot": [
+"spot.pot-33e8c354.mp3",
+"Look in a pot on the porch. What's blooming?"
+],
+"spot.basket": [
+"spot.basket-fc8a4607.mp3",
+"Look in a hanging basket. What's blooming?"
+],
+"spot.bed": [
+"spot.bed-b237f297.mp3",
+"Look in a sunny garden bed. What's blooming?"
+],
+"spot.shade": [
+"spot.shade-b22c5c3b.mp3",
+"Look in a shady garden. What's blooming?"
+],
+"spot.meadow": [
+"spot.meadow-8b85f430.mp3",
+"Look in a sunny meadow. What's blooming?"
+],
+"spot.bush": [
+"spot.bush-28c6b584.mp3",
+"Look on a bush in the yard. What's blooming?"
+],
+"spot.tree": [
+"spot.tree-9895e282.mp3",
+"Look on a tree. What's blooming?"
+],
+"spot.fence": [
+"spot.fence-26b7c59e.mp3",
+"Look on a vine, climbing a fence. What's blooming?"
+],
+"spot.indoors": [
+"spot.indoors-af359623.mp3",
+"Look in a pot indoors. What's blooming?"
 ]
 }

@@ -191,3 +191,18 @@ test('Who Lives Here? has one right answer, and every other choice is clearly wr
       for (const o of q.options) if (o !== id) assert.ok(!E.livesIn(homes[o], q.place) || !homes[o].in.includes(q.kind), `${o} could be right for ${id} in ${q.place}, ${q.kind}`);
     } }
 });
+
+// ---- when flowers bloom
+import { MONTH, SPOT, spotScene, calendar } from '../js/blooms.js';
+test("What's Blooming? has one right answer, and opens with something in bloom now", () => {
+  const pack = open('flowers'), blooms = read('packs/flowers/blooms.json'), said = read('audio/index.json'), p = newProfile('A', 'rose', true);
+  assert.deepEqual(Object.keys(blooms).sort(), pack.items.map(x => x.id).sort());
+  for (const [id, b] of Object.entries(blooms)) {
+    assert.ok(b.most.length && [...b.most, ...b.some].every(m => MONTH[m - 1]) && !b.most.some(m => b.some.includes(m)), id); assert.ok(b.in.length && b.in.every(k => SPOT[k]), id);
+    for (let s = 1; s < 40; s++) { const q = E.chooseBloom(blooms, id, 4, rng(s * 7));
+      assert.equal(new Set(q.options).size, 4, `${id} in ${q.month}: ${q.options}`); assert.ok(q.options.includes(id) && b.most.includes(q.month) && b.in.includes(q.spot));
+      for (const o of q.options) if (o !== id) assert.ok(![...blooms[o].most, ...blooms[o].some].includes(q.month) || !blooms[o].in.includes(q.spot), `${o} could be right for ${id}`); }
+  }
+  for (let m = 1; m <= 12; m++) { assert.ok(said['month.' + m]); const r = E.bloomRound(p, blooms, 8, m, rng(m)); assert.equal(new Set(r).size, 8); assert.ok(blooms[r[0]].most.includes(m), MONTH[m - 1]); assert.equal(E.chooseBloom(blooms, r[0], 4, rng(m), m).month, m); }
+  for (const k in SPOT) { assert.ok(said['spot.' + k]); for (const m of [1, 4, 7, 10]) assert.doesNotMatch(spotScene(k, m) + calendar({ at: m, label: '' }), /undefined|NaN|null/); }
+});

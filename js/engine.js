@@ -153,3 +153,20 @@ export function chooseHome(homes, id, n, isUS, rnd = Math.random) {
 }
 // Animals this child has met come first.
 export const homeRound = (p, homes, n, rnd = Math.random) => shuffle(Object.keys(homes), rnd).sort((a, b) => (fact(p, b).met ? 1 : 0) - (fact(p, a).met ? 1 : 0)).slice(0, n);
+
+// ---- What's Blooming?
+// Spots close enough that a flower from one may well grow in the other.
+const BESIDE = { pot: ['basket', 'bed', 'shade', 'indoors'], basket: ['pot'], bed: ['pot', 'meadow', 'shade', 'bush'], shade: ['bed', 'pot', 'bush'], meadow: ['bed'], bush: ['bed', 'shade', 'tree'], tree: ['bush', 'fence'], fence: ['tree'], indoors: ['pot'] };
+const blooming = (b, month) => b.most.includes(month) || b.some.includes(month);
+// Why x would be a wrong answer: 'month', 'spot', or null if it might be right.
+export const wrongBloom = (blooms, x, month, spot) => !blooming(blooms[x], month) ? 'month' : blooms[x].in.some(k => k === spot || BESIDE[spot].includes(k)) ? null : 'spot';
+export function chooseBloom(blooms, id, n, rnd = Math.random, now) {
+  const b = blooms[id], month = b.most.includes(now) ? now : pick(b.most, rnd), spot = pick(b.in, rnd), why = x => wrongBloom(blooms, x, month, spot);
+  const others = shuffle(Object.keys(blooms).filter(x => x !== id && why(x)), rnd), late = others.filter(x => why(x) === 'month'), away = others.filter(x => why(x) === 'spot');
+  return { id, month, spot, options: shuffle([id, ...[late[0], away[0], ...late.slice(1), ...away.slice(1)].filter(Boolean).slice(0, n - 1)], rnd) };
+}
+// Flowers this child has met come first, but the round opens with one that is in bloom right now.
+export function bloomRound(p, blooms, n, now, rnd = Math.random) {
+  const order = homeRound(p, blooms, Infinity, rnd), first = order.find(x => blooms[x].most.includes(now));
+  return (first ? [first, ...order.filter(x => x !== first)] : order).slice(0, n);
+}

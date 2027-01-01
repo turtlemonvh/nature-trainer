@@ -181,3 +181,11 @@ dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin: 0; }
 .spot { position: relative; background: var(--paper); border-radius: 22px; overflow: hidden; width: min(100%, 560px); margin: 0 auto; display: grid; grid-template-columns: 1.150fr 1fr; } .spot .homemap { display: grid; align-items: center; background: #d5ebf5; } .spot .scenebox svg { display: block; width: 100%; height: 100%; min-height: 118px; } .spot p { grid-column: span 2; margin: 0; padding: 8px 14px; text-align: center; }
 .lives .pics { width: min(100%, 48dvh); } .lives .hint { text-align: left; }
 @media (min-width: 760px) { .lives .pics { width: min(100%, 820px); grid-template-columns: repeat(4, 1fr); } .lives .pics.n3 { width: min(100%, 620px); grid-template-columns: repeat(3, 1fr); } .lives .pics.n3 .pic:last-child { grid-column: auto; width: auto; justify-self: stretch; } }
+
+/* when flowers bloom */
+.m-bloom .ico { color: #7a52b3; }
+.year { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; padding: 10px; width: 100%; } .year span { background: #eef1ee; border-radius: 8px; padding: 7px 0; text-align: center; font: 700 .9rem/1.1 var(--display); color: #4d5f56; }
+.year .most { background: var(--pink); color: #fff; } .year .some { background: #f7bfd9; color: #5c1238; } .year .at { outline: 4px solid var(--ink); outline-offset: -1px; } .year .at:not(.most):not(.some) { background: #ffd977; color: var(--ink); }
+.homecard .year { grid-template-columns: repeat(6, 1fr); padding: 14px 14px 0; } .pink i { background: var(--pink); } .pink .some { background: #f7bfd9; }
+.spot .homemap:has(.year) { background: var(--paper); }
+.like .extra { grid-column: 1 / -1; }

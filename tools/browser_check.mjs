@@ -157,6 +157,18 @@ const checks = {
     }
     await fits(p, place + '-lives-results'); ok(JSON.stringify((await prog(p, place)).facts || {}) === before, 'this game should not change what an animal has learned'); return `${n} questions`;
   } }])),
+  ...Object.fromEntries([['blooming', PHONE, true], ['blooming-tablet', TABLET, false]].map(([name, view, reads]) => [name, { view, run: async p => { // a whole round of What's Blooming?, getting the first one wrong
+    await join(p, reads); const facts = async () => JSON.stringify((await saved(p)).facts), before = await facts(), blooms = await p.evaluate(async () => (await fetch('packs/flowers/blooms.json')).json()); await fits(p, name + '-menu'); await p.click('.m-bloom'); let n = 0;
+    for (;;) {
+      await p.waitForSelector('.results, .lives .pics:not(.over)'); if (await p.$('.results')) break;
+      const month = await p.$$eval('.year span', e => e.findIndex(x => x.classList.contains('at')) + 1), ids = await p.$$eval('.lives [data-id]', e => e.map(x => x.dataset.id)); if (!n) { ok(month === new Date().getMonth() + 1, 'the first question should be about this month'); ok(/right now/.test(await p.textContent('.spot p')), 'it should say so'); }
+      await p.waitForFunction(() => [...document.querySelectorAll('.lives .pic img')].every(i => i.naturalWidth)); await fits(p, name + (n ? '-' + n : ''));
+      const wrong = ids.filter(i => !blooms[i].most.includes(month)); if (!n) { await p.click(`.lives [data-id="${wrong[0]}"]`); await p.waitForSelector('.after .hint'); ok(await p.locator('.year .most').count() === blooms[wrong[0]].most.length, 'the calendar should show when the wrong one blooms'); await fits(p, name + '-miss'); }
+      for (const i of [...ids.filter(i => !wrong.includes(i)), ...wrong]) { if (await p.$('.pics.over')) break; await p.click(`.lives [data-id="${i}"]`); }
+      if (!n++) await fits(p, name + '-right'); await p.click('.after .btn');
+    }
+    await fits(p, name + '-results'); ok(await facts() === before, 'this game should not change what a flower has learned'); return `${n} questions`;
+  } }])),
   badge: { view: SMALL, run: async p => {
     await join(p); await fits(p, 'garden-small'); const before = (await saved(p)).badge;
     await p.click('[aria-label^="Grown-ups"]'); await fits(p, 'grown-ups'); await p.click('.badges [aria-label=Iris]');

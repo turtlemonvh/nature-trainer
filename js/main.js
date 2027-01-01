@@ -3,8 +3,9 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup, progress, peek, byPlayed } from './store.js';
 import { head, plant, butterfly, dragonfly } from './cartoon.js';
 import { HABITAT, TIME, scene, map as drawMap, abroad } from './places.js';
+import { MONTH, SPOT, calendar, spotScene } from './blooms.js';
 
-const VERSION = '0.8.0', PLACES = ['flowers', 'herps', 'birds']; // in the order a new gardener sees them
+const VERSION = '0.9.0', PLACES = ['flowers', 'herps', 'birds']; // in the order a new gardener sees them
 const packs = {}; // place id -> its pack, with byId, photos and base
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, back = null;
@@ -42,6 +43,7 @@ const ICON = {
   tick: '<path d="M5 13l4.5 4.5L19 7"/>', look: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>', book: '<path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1ZM12 6v14"/>',
   tag: '<path d="M4 4h8l8 8-8 8-8-8Z"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/>', pair: '<rect x="3" y="5" width="8" height="12" rx="2"/><rect x="13" y="7" width="8" height="12" rx="2"/>',
   map: '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2ZM9 4v14M15 6v14"/>', warn: '<path d="M12 4L22 20H2ZM12 10v4.500M12 17.200v.1"/>',
+  calendar: '<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.800" fill="currentColor"/>',
   globe: '<path d="M12 21s-7-6.500-7-11.500a7 7 0 0 1 14 0C19 14.500 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500" fill="currentColor"/>',
   dice: '<rect x="4" y="4" width="16" height="16" rx="4"/><g fill="currentColor"><circle cx="8.5" cy="8.5" r="1"/><circle cx="15.5" cy="8.5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="8.5" cy="15.5" r="1"/><circle cx="15.5" cy="15.5" r="1"/></g>',
   twins: '<circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/>',
@@ -130,7 +132,7 @@ function garden(hello) {
       h('p', null, pc.left ? (pc.days > 0 ? `${pc.perWeek} a week gets you there by ${niceDate(my.goal.by)}` : 'Keep going!') : 'Goal reached!')),
     h('div', { class: 'play' }, h('button', { class: 'btn huge', onclick: () => { A.fx('tap'); quiz('find'); } }, 'Find It'), speaker(ui('home'), 'Hear what to do', 'on')),
     review ? h('p', { class: 'note' }, h('span', { class: 'drop' }), review === 1 ? W('need1') : W('needN', review)) : null,
-    h('div', { class: 'modes' }, mode('m-name', 'tag', 'Name It', 'See it, name it', () => quiz('name')), mode('m-match', 'pair', 'Match Up', 'Find the pairs', match), mode('m-twins', 'twins', 'Tricky Twins', 'Tell them apart', twins), pack.homes ? mode('m-home', 'globe', 'Who Lives Here?', 'Look at the map', whoLives) : null, mode('m-book', 'book', 'Field Guide', 'Learn about each', guide)),
+    h('div', { class: 'modes' }, mode('m-name', 'tag', 'Name It', 'See it, name it', () => quiz('name')), mode('m-match', 'pair', 'Match Up', 'Find the pairs', match), mode('m-twins', 'twins', 'Tricky Twins', 'Tell them apart', twins), pack.homes ? mode('m-home', 'globe', 'Who Lives Here?', 'Look at the map', whoLives) : null, pack.blooms ? mode('m-bloom', 'calendar', "What's Blooming?", 'Look at the month', whatsBlooming) : null, mode('m-book', 'book', 'Field Guide', 'Learn about each', guide)),
     h('div', { class: 'bed' }, pack.items.map(x => { const f = F(x.id), s = E.stage(f); return h('button', { class: 'plot s' + s, 'aria-label': `${cap(x.name)}, ${pack.words.aria[s]}`, onclick: () => page(x.id, () => garden()) }, h('span', { html: plant(x.id, s) }), f.kept ? h('span', { class: 'fly', html: visitor() }) : null, E.thirsty(f, t) ? h('span', { class: 'drop' }) : null, h('small', null, s ? cap(x.aka[0] === 'mum' ? 'mum' : x.name) : '')); })),
     h('p', { class: 'foot dark' }, W('foot', n)));
   if (hello && !me.reads) A.say(ui('home'));
@@ -326,42 +328,64 @@ function homeCard(id) {
     h('p', { class: 'legend' }, h('i', { class: 'most' }), 'Seen most', home.some.length || (home.far && home.most.length) ? [h('i', { class: 'some' }), 'Seen sometimes'] : null),
     h('div', { class: 'scenes' }, home.in.map((k, i) => h('figure', null, h('span', { html: scene(k, nights[i % nights.length]) }), h('figcaption', null, cap(HABITAT[k]))))), h('p', { class: 'small' }, TIME[home.time] + '.'))];
 }
-// Who Lives Here? A pin on the map, a kind of place and a time of day: who might be there?
-// It is for learning about places, so it never moves an animal on or back.
-async function whoLives() {
-  back = () => garden(); played(); persist();
-  const homes = pack.homes, ids = E.homeRound(my, homes, me.reads ? 8 : 6); let right = 0, i = 0;
-  if (!me.reads) await Promise.race([A.say('ui.lives'), wait(6000)]);
+// The screen behind Who Lives Here? and What's Blooming?: a place or a time, a scene, and who or what fits.
+// Both teach about places and seasons, so they never move anything on or back.
+// make(id, n) gives { q, ask, panel(o), scene, caption, wrong(o): [words, line], right(o): [words, line] }.
+async function fitGame({ ids, title, intro, make, doneText, doneKey, again }) {
+  back = () => garden(); played(); persist(); let right = 0, i = 0; const opening = screenId;
+  if (!me.reads) { await Promise.race([A.say(intro), wait(6000)]); if (opening !== screenId) return; }
   (function step() {
     if (i >= ids.length) return done();
-    const q = E.chooseHome(homes, ids[i], me.reads ? 4 : 3, p => !abroad(p)), ask = ['at.' + q.place, `scene.${q.kind}.${q.night ? 'night' : 'day'}`].map(k => 'ui.' + k); let first = true, over = false;
-    const view = h('div', { class: 'homemap' }), draw = o => { view.innerHTML = drawMap({ home: o && homes[o], pin: q.place, label: o ? `Map of where the ${item(o).name} lives` : 'Map with a pin in ' + inThe(q.place) }); };
-    const foot = h('div', { class: 'after' }), when = q.night ? 'at night' : 'in the daytime';
+    const { q, ask, panel, scene, caption, wrong, right: yes } = make(ids[i], me.reads ? 4 : 3, i); let first = true, over = false;
+    const view = h('div', { class: 'homemap', html: panel() }), foot = h('div', { class: 'after' });
     const grid = h('div', { class: 'pics n' + q.options.length }, q.options.map(o => h('button', { class: 'pic', 'data-id': o, 'aria-label': cap(item(o).name), onclick: () => choose(o) }, img(files(o)[0]), h('span', { class: 'cap' }, cap(item(o).name)))));
     const sid = show('lives', h('header', { class: 'bar' }, h('button', { class: 'round', 'aria-label': 'Back', onclick: () => back() }, icon('back')), h('div', { class: 'dots' }, ids.map((_, k) => h('i', { class: k < i ? 'done' : k === i ? 'here' : '' }))), h('span', { class: 'round none' })),
-      h('div', { class: 'prompt' }, speaker(ask, 'Hear the question', 'on'), h('h2', null, 'Who lives here?')),
-      h('div', { class: 'spot' }, view, h('div', { class: 'scenebox', html: scene(q.kind, q.night) }), h('p', null, h('b', null, cap(q.place)), `, ${HABITAT[q.kind]}, ${when}`)), grid, foot);
-    draw(); A.say(ask);
+      h('div', { class: 'prompt' }, speaker(ask, 'Hear the question', 'on'), h('h2', null, title)), h('div', { class: 'spot' }, view, h('div', { class: 'scenebox', html: scene }), h('p', null, caption)), grid, foot);
+    A.say(ask);
     function choose(o) {
-      const b = grid.querySelector(`[data-id="${o}"]`); if (over || b.classList.contains('no')) return; A.unlock();
-      const where = inThe(q.place), name = item(o).name;
+      const b = grid.querySelector(`[data-id="${o}"]`); if (over || b.classList.contains('no')) return; A.unlock(); view.innerHTML = panel(o);
       if (o !== q.id) {
-        first = false; b.classList.add('no'); A.fx('miss'); const away = E.wrongHome(homes, o, q.place, q.kind, !abroad(q.place)) === 'place'; draw(o);
-        A.say([o + '.is', away ? 'ui.notplace' : 'ui.notkind']);
-        foot.replaceChildren(h('p', { class: 'hint' }, h('span', null, h('b', null, `That's ${the(o)}. `), away ? `People don't usually see it in ${where}. The green on the map shows where it lives.` : `It lives in ${where}, but not ${HABITAT[q.kind]}. Look for it ${HABITAT[homes[o].in[0]]}.`)));
-        live.textContent = `${cap(name)} is not the one. Try again.`; return;
+        const [text, line] = wrong(o); first = false; b.classList.add('no'); A.fx('miss'); A.say([o + '.is', line]);
+        foot.replaceChildren(h('p', { class: 'hint' }, h('span', null, h('b', null, `That's ${the(o)}. `), text))); live.textContent = `${cap(item(o).name)} is not the one. Try again.`; return;
       }
-      over = true; if (first) right++; b.classList.add('yes'); grid.classList.add('over'); A.fx('yes'); draw(o); i++;
-      A.say([praise(), o + '.name0', o + '.where']);
-      foot.replaceChildren(h('p', { class: 'hint' }, h('span', null, h('b', null, `Yes! ${cap(name)}. `), `${item(o).where}. ${TIME[homes[o].time]}.`)), h('button', { class: 'btn', onclick: step }, me.reads ? 'Next' : icon('tick')));
-      live.textContent = 'Correct. ' + name; if (sid === screenId) foot.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      over = true; if (first) right++; i++; b.classList.add('yes'); grid.classList.add('over'); A.fx('yes'); A.say([praise(), o + '.name0', o + '.where']);
+      foot.replaceChildren(h('p', { class: 'hint' }, h('span', null, h('b', null, `Yes! ${cap(item(o).name)}. `), yes(o))), h('button', { class: 'btn', onclick: step }, me.reads ? 'Next' : icon('tick')));
+      live.textContent = 'Correct. ' + item(o).name; if (sid === screenId) foot.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
   })();
   function done() {
-    petals(18); A.fx('bloom'); A.say('ui.livesdone');
-    show('results', topbar('All done!', back), h('div', { class: 'card center' }, h('h2', null, `${right} of ${ids.length} on the first try`), h('p', null, 'You know where to look!'), h('div', { class: 'grew' }, ids.map(id => h('figure', null, h('span', { html: head(id) }), h('figcaption', null, cap(item(id).name))))),
-      h('div', { class: 'row' }, h('button', { class: 'btn big', onclick: whoLives }, 'Play again'), h('button', { class: 'btn ghost', onclick: () => garden() }, W('mine')))));
+    petals(18); A.fx('bloom'); A.say(doneKey);
+    show('results', topbar('All done!', back), h('div', { class: 'card center' }, h('h2', null, `${right} of ${ids.length} on the first try`), h('p', null, doneText), h('div', { class: 'grew' }, ids.map(id => h('figure', null, h('span', { html: head(id) }), h('figcaption', null, cap(item(id).name))))),
+      h('div', { class: 'row' }, h('button', { class: 'btn big', onclick: again }, 'Play again'), h('button', { class: 'btn ghost', onclick: () => garden() }, W('mine')))));
   }
+}
+// A pin on the map, a kind of place and a time of day: who might be there?
+function whoLives() {
+  const homes = pack.homes;
+  return fitGame({ ids: E.homeRound(my, homes, me.reads ? 8 : 6), title: 'Who lives here?', intro: 'ui.lives', doneText: 'You know where to look!', doneKey: 'ui.livesdone', again: whoLives, make: (id, n) => {
+    const q = E.chooseHome(homes, id, n, p => !abroad(p)), where = inThe(q.place);
+    return { q, ask: ['ui.at.' + q.place, `ui.scene.${q.kind}.${q.night ? 'night' : 'day'}`], scene: scene(q.kind, q.night), caption: [h('b', null, cap(q.place)), `, ${HABITAT[q.kind]}, ${q.night ? 'at night' : 'in the daytime'}`],
+      panel: o => drawMap({ home: o && homes[o], pin: q.place, label: o ? `Map of where the ${item(o).name} lives` : 'Map with a pin in ' + where }),
+      wrong: o => E.wrongHome(homes, o, q.place, q.kind, !abroad(q.place)) === 'place' ? [`People don't usually see it in ${where}. The green on the map shows where it lives.`, 'ui.notplace'] : [`It lives in ${where}, but not ${HABITAT[q.kind]}. Look for it ${HABITAT[homes[o].in[0]]}.`, 'ui.notkind'],
+      right: o => `${item(o).where}. ${TIME[homes[o].time]}.` };
+  } });
+}
+// ---- when flowers bloom
+// A month and a spot: what might be in bloom? The first one is about the month it really is.
+function whatsBlooming() {
+  const blooms = pack.blooms, month = new Date(now()).getMonth() + 1;
+  return fitGame({ ids: E.bloomRound(my, blooms, me.reads ? 8 : 6, month), title: "What's blooming?", intro: 'ui.blooming', doneText: 'You know when to look! Can you find one outside?', doneKey: 'ui.bloomingdone', again: whatsBlooming, make: (id, n, i) => {
+    const q = E.chooseBloom(blooms, id, n, Math.random, i ? 0 : month), name = MONTH[q.month - 1], today = !i && q.month === month;
+    return { q, ask: ['ui.month.' + q.month, 'ui.spot.' + q.spot], scene: spotScene(q.spot, q.month), caption: [h('b', null, name), today ? ' (right now!)' : '', `, ${SPOT[q.spot]}`],
+      panel: o => calendar({ bloom: o && blooms[o], at: q.month, label: o ? `Calendar of when it blooms: ${item(o).name}` : 'Calendar showing ' + name }),
+      wrong: o => E.wrongBloom(blooms, o, q.month, q.spot) === 'month' ? [`It doesn't usually bloom in ${name}. The pink on the calendar shows when it does.`, 'ui.notmonth'] : [`It can bloom in ${name}, but not ${SPOT[q.spot]}. Look for it ${SPOT[blooms[o].in[0]]}.`, 'ui.notspot'],
+      right: o => `When: ${item(o).when}. Where: ${item(o).where}.` };
+  } });
+}
+function bloomCard(id) {
+  const b = pack.blooms?.[id]; if (!b) return null; const mid = b.most[Math.floor(b.most.length / 2)];
+  return [h('h2', null, 'When it blooms'), h('div', { class: 'homecard' }, h('div', { html: calendar({ bloom: b, label: 'Blooms most in ' + list(b.most.map(m => MONTH[m - 1])) }) }), h('p', { class: 'legend pink' }, h('i', { class: 'most' }), 'Blooms most', h('i', { class: 'some' }), 'Sometimes'),
+    h('div', { class: 'scenes' }, b.in.map(k => h('figure', null, h('span', { html: spotScene(k, mid) }), h('figcaption', null, cap(SPOT[k]))))), h('p', { class: 'small' }, 'For gardens in the Southeast. Other places can be earlier or later.'))];
 }
 
 // ---- field guide
@@ -387,7 +411,7 @@ function page(id, from) {
   show('page', topbar(cap(x.name), from, speaker(readAll, 'Read this page to me', 'on')), h('div', { class: 'spread' }, h('div', null, main, credit, strip),
     h('div', { class: 'text' }, h('p', { class: 'aka' }, x.aka.length ? ['Also called ', h('b', null, x.aka.join(', ')), ' · '] : null, h('i', null, x.sci)), warning(x),
       h('h2', null, 'How to spot it'), h('p', { class: 'line' }, speaker(id + '.spot', 'Hear how to spot it'), h('span', null, x.spot)),
-      h('div', { class: 'line' }, speaker(id + '.where', 'Hear where to look'), h('dl', null, h('dt', null, 'When'), h('dd', null, x.when), h('dt', null, 'Where'), h('dd', null, x.where))), homeCard(id), h('p', { class: 'fact line' }, speaker(id + '.fact', 'Hear a fact'), h('span', null, x.fact)),
+      h('div', { class: 'line' }, speaker(id + '.where', 'Hear where to look'), h('dl', null, h('dt', null, 'When'), h('dd', null, x.when), h('dt', null, 'Where'), h('dd', null, x.where))), homeCard(id), bloomCard(id), h('p', { class: 'fact line' }, speaker(id + '.fact', 'Hear a fact'), h('span', null, x.fact)),
       tws.length ? [h('h2', null, 'Looks a bit like'), tws.map(t => { const mine = x.twins[t], key = mine ? `${id}.vs.${t}` : `${t}.vs.${id}`; return h('div', { class: 'like' }, h('button', { class: 'likepic', 'aria-label': 'See ' + item(t).name, onclick: () => page(t, from) }, img(files(t)[0]), h('b', null, cap(item(t).name))), h('p', { class: 'line' }, speaker(key, 'Hear the difference'), h('span', null, mine || item(t).twins[id])), extraHelp(id, t)[0] ? h('p', { class: 'line extra' }, speaker(extraHelp(id, t)[1], 'Hear more'), h('span', null, extraHelp(id, t)[0])) : null, E.unfair(pack, id, t) ? null : h('button', { class: 'btn small', onclick: () => twins([id, t]) }, 'Sort them')); })] : null,
       h('p', { class: 'mine' }, h('span', { html: plant(id, E.stage(f)) }), f.n ? `${f.c} right out of ${f.n} first tries` : 'Not practiced yet'))),
     h('nav', { class: 'pager' }, h('button', { class: 'btn ghost', onclick: () => page(order[(at + order.length - 1) % order.length].id, from) }, 'Previous'), h('button', { class: 'btn ghost', onclick: () => page(order[(at + 1) % order.length].id, from) }, 'Next')));
@@ -456,8 +480,8 @@ async function goOffline() {
   try {
     await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready;
     if (!navigator.serviceWorker.controller) await Promise.race([new Promise(r => navigator.serviceWorker.addEventListener('controllerchange', r, { once: true })), wait(4000)]);
-    const code = ['./', 'css/style.css', ...['main', 'engine', 'audio', 'store', 'cartoon', 'herps', 'birds', 'places', 'maps'].map(f => `js/${f}.js`), 'manifest.webmanifest', 'credits.html', 'audio/index.json', 'icons/icon.svg',
-      ...PLACES.flatMap(id => ['pack.json', 'photos.json', 'audio/index.json', ...(packs[id].homes ? ['homes.json'] : [])].map(f => packs[id].base + f)), ...['Grandstander-700', 'AtkinsonHyperlegible-400', 'AtkinsonHyperlegible-700'].map(f => `fonts/${f}.woff2`), ...A.urls('ui')];
+    const code = ['./', 'css/style.css', ...['main', 'engine', 'audio', 'store', 'cartoon', 'herps', 'birds', 'places', 'maps', 'blooms'].map(f => `js/${f}.js`), 'manifest.webmanifest', 'credits.html', 'audio/index.json', 'icons/icon.svg',
+      ...PLACES.flatMap(id => ['pack.json', 'photos.json', 'audio/index.json', packs[id].homes ? 'homes.json' : 'blooms.json'].map(f => packs[id].base + f)), ...['Grandstander-700', 'AtkinsonHyperlegible-400', 'AtkinsonHyperlegible-700'].map(f => `fonts/${f}.woff2`), ...A.urls('ui')];
     const all = [...(kept.size ? [] : [...code, ...PLACES.map(id => A.url(id + '.place'))]), ...places.flatMap(id => [...A.urls(id), ...Object.values(packs[id].photos).flat().map(p => packs[id].base + p.file)])], total = all.length; let n = 0;
     // Four at a time. A file that fails goes round again, after a longer and longer wait: the site limits how much one
     // home can download at once (error 429), so when it says that, everything stops until the wait is over.
@@ -483,8 +507,8 @@ addEventListener('visibilitychange', () => { if (document.hidden) A.stop(); });
   try {
     const json = f => fetch(f).then(r => r.json());
     await Promise.all([A.loadIndex('ui.', 'audio/', 'ui'), ...PLACES.map(async id => {
-      const base = `packs/${id}/`, [p, photos, homes] = await Promise.all([json(base + 'pack.json'), json(base + 'photos.json'), id === 'flowers' ? null : json(base + 'homes.json'), A.loadIndex('', base + 'audio/', id)]);
-      packs[id] = { ...p, base, photos, homes, byId: Object.fromEntries(p.items.map(x => [x.id, x])) };
+      const base = `packs/${id}/`, [p, photos, extra] = await Promise.all([json(base + 'pack.json'), json(base + 'photos.json'), json(base + (id === 'flowers' ? 'blooms.json' : 'homes.json')), A.loadIndex('', base + 'audio/', id)]);
+      packs[id] = { ...p, base, photos, [id === 'flowers' ? 'blooms' : 'homes']: extra, byId: Object.fromEntries(p.items.map(x => [x.id, x])) };
     })]);
     people(); setTimeout(saveOffline, 1500);
   } catch (e) { console.error(e); app.replaceChildren(h('div', { class: 'card center' }, h('h1', null, "The game didn't load"), h('p', null, 'Check the internet connection, then try again.'), h('button', { class: 'btn', onclick: () => location.reload() }, 'Try again'))); }
