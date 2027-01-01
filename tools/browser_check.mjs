@@ -134,7 +134,15 @@ const checks = {
     await p.locator('.gardener:not(.add)').last().click(); await p.setViewportSize(TABLET); await fits(p, 'map-tablet'); await p.setViewportSize(SMALL); await fits(p, 'map-small'); ok(/2 in bloom/.test(await p.textContent('.place[data-place=flowers]')), 'the old backup lost its blooms');
   } },
   'herps-twins': { view: PHONE, run: async p => {
-    await join(p, true, 'herps'); await p.click('.m-twins'); await p.waitForSelector('.versus'); await fits(p, 'herps-twins'); await p.click('.twins .btn.big'); await p.waitForSelector('.sort'); await fits(p, 'herps-twins-sort');
+    await join(p, true, 'herps'); await p.click('.m-twins'); await p.waitForSelector('.versus'); await fits(p, 'herps-twins');
+    const pair = () => p.$$eval('.versus figcaption', e => e.map(x => x.firstChild.textContent).sort().join(' + ')), seen = [await pair()];
+    for (let i = 0; i < 12; i++) { await p.click('.roll'); seen.push(await pair()); } ok(new Set(seen).size === seen.length, 'the dice brought a pair back: ' + seen.join(', '));
+    const src = () => p.getAttribute('.flick img', 'src'), first = await src(); await p.click('.flick'); ok(await src() !== first, 'tapping a picture should show another');
+    await p.click('[aria-label=Back]'); await p.click('.m-book'); await p.fill('input[type=search]', 'american toad'); await p.locator('.entry:visible').first().click(); await p.locator('.like', { hasText: "Fowler's toad" }).locator('.btn').click(); await p.waitForSelector('.near'); await p.waitForFunction(() => [...document.querySelectorAll('.versus img')].every(i => i.naturalWidth)); await fits(p, 'herps-twins-toads');
+    await p.click('.twins .btn.big'); await p.waitForSelector('.sort'); await fits(p, 'herps-twins-sort');
+    const clue = () => p.textContent('.after .hint'), pic = () => p.getAttribute('.mystery', 'src'), was = await pic(); await p.click('text=Hint'); const one = await clue(); await p.click('text=Another clue'); ok(await clue() !== one, 'another clue should say something else'); await fits(p, 'herps-twins-clue');
+    await p.click('.after [aria-label^="Field guide"]'); await p.waitForSelector('.stagepic'); await p.click('[aria-label=Back]'); await p.waitForSelector('.sort'); ok(await pic() === was, 'the guide should lead back to the same picture');
+    ok(await p.locator('.after .hint').count() === 1, 'the clue should still be there'); await p.click('[aria-label=Back]'); await p.waitForSelector('.bed');
   } },
   badge: { view: SMALL, run: async p => {
     await join(p); await fits(p, 'garden-small'); const before = (await saved(p)).badge;

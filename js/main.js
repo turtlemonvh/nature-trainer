@@ -3,7 +3,7 @@ import * as A from './audio.js';
 import { load, save, newProfile, readBackup, progress, peek, byPlayed } from './store.js';
 import { head, plant, butterfly, dragonfly } from './cartoon.js';
 
-const VERSION = '0.6.0', PLACES = ['flowers', 'herps', 'birds']; // in the order a new gardener sees them
+const VERSION = '0.7.0', PLACES = ['flowers', 'herps', 'birds']; // in the order a new gardener sees them
 const packs = {}; // place id -> its pack, with byId, photos and base
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, back = null;
@@ -41,6 +41,7 @@ const ICON = {
   tick: '<path d="M5 13l4.5 4.5L19 7"/>', look: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>', book: '<path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1ZM12 6v14"/>',
   tag: '<path d="M4 4h8l8 8-8 8-8-8Z"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/>', pair: '<rect x="3" y="5" width="8" height="12" rx="2"/><rect x="13" y="7" width="8" height="12" rx="2"/>',
   map: '<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2ZM9 4v14M15 6v14"/>', warn: '<path d="M12 4L22 20H2ZM12 10v4.500M12 17.200v.1"/>',
+  dice: '<rect x="4" y="4" width="16" height="16" rx="4"/><g fill="currentColor"><circle cx="8.5" cy="8.5" r="1"/><circle cx="15.5" cy="8.5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="8.5" cy="15.5" r="1"/><circle cx="15.5" cy="15.5" r="1"/></g>',
   twins: '<circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/>',
 };
 const icon = n => h('span', { class: 'ico', html: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>` });
@@ -245,20 +246,36 @@ function match() {
 }
 
 // ---- Tricky Twins: sort two lookalikes
-function twins(given) {
-  back = () => garden();
-  const [a, b] = Array.isArray(given) ? given : E.choosePair(my, pack), key = item(a).twins[b] ? [a, b] : item(b).twins[a] ? [b, a] : null;
-  const tip = key ? item(key[0]).twins[key[1]] : `${cap(item(a).name)}: ${item(a).spot} ${cap(item(b).name)}: ${item(b).spot}`, tipKeys = key ? [key.join('.vs.')] : [a + '.name0', a + '.spot', b + '.name0', b + '.spot'];
-  const side = id => h('figure', null, img(files(id)[0], item(id).name), h('figcaption', null, cap(item(id).name), speaker(id + '.name0', 'Hear ' + item(id).name)));
-  show('twins', topbar('Tricky Twins', back), h('div', { class: 'card center' }, h('div', { class: 'versus' }, side(a), side(b)), h('p', { class: 'tip' }, tip), warning(item(a).venom ? item(a) : item(b), true), h('div', { class: 'row' }, speaker(tipKeys, 'Hear the difference', 'on'), h('button', { class: 'btn big', onclick: play }, me.reads ? 'Start sorting' : icon('tick')))));
-  A.say([...(me.reads ? [] : [ui('twins')]), ...tipKeys]);
+const dealt = {}; // pairs shown in each place since the game was opened, so rolling the dice brings a new one
+// Photos where the difference can be seen, best one first; any photo for pairs without a list.
+const clear = (id, other) => { const s = E.pairOf(pack, id, other).show?.[id]; return s ? s.map(n => files(id).find(f => f.includes(`/${n}.`))) : files(id); };
+// More help for the closest pairs: [text, line to say].
+const extraHelp = (a, b) => { const t = E.pairOf(pack, a, b).more; return t ? [t, (pack.pairs[a + '|' + b] ? a + '.more.' + b : b + '.more.' + a)] : []; };
+function twins(given, rolled) {
+  back = () => garden(); const seen = dealt[pack.id] ||= [];
+  const [a, b] = Array.isArray(given) ? given : E.choosePair(my, pack, Math.random, rolled ? seen : seen.slice(-1)), key = item(a).twins[b] ? [a, b] : item(b).twins[a] ? [b, a] : null;
+  const tip = key ? item(key[0]).twins[key[1]] : `${cap(item(a).name)}: ${item(a).spot} ${cap(item(b).name)}: ${item(b).spot}`, tipKeys = key ? [key.join('.vs.')] : [a + '.name0', a + '.spot', b + '.name0', b + '.spot'], [extra, extraKey] = extraHelp(a, b);
+  if (!rolled || !Array.isArray(given)) seen.push([a, b]);
+  // Each ask for help brings the next clue: the difference, how to spot each one, then more help.
+  const clues = [[tip, tipKeys], ...(key ? [[`${cap(item(a).name)}: ${item(a).spot} ${cap(item(b).name)}: ${item(b).spot}`, [a + '.name0', a + '.spot', b + '.name0', b + '.spot']]] : []), ...(extra ? [[extra, [extraKey]]] : [])];
+  const look = (id, from) => h('button', { class: 'speak book-btn', 'aria-label': 'Field guide: ' + item(id).name, onclick: () => { A.fx('tap'); page(id, from); } }, icon('book'));
+  const side = (id, other) => {
+    const all = clear(id, other), zoom = E.pairOf(pack, a, b).close?.[id]; let k = 0;
+    const pic = img(all[0], item(id).name), near = zoom ? h('span', { class: 'near', style: `background-image:url("${pack.base + all[0]}");background-size:${100 / zoom[2]}%;background-position:${zoom.slice(0, 2).map(c => Math.max(0, Math.min(100, (c - zoom[2] / 2) / (1 - zoom[2]) * 100)) + '%').join(' ')}` }) : null;
+    return h('figure', null, h('button', { class: 'flick', 'aria-label': `Another photo: ${item(id).name}`, onclick: () => { A.fx('tap'); k = (k + 1) % all.length; pic.src = pack.base + all[k]; if (near) near.hidden = k > 0; } }, pic, near),
+      h('figcaption', null, cap(item(id).name), h('small', null, item(id).where), h('div', { class: 'row tight' }, speaker(id + '.name0', 'Hear ' + item(id).name), look(id, () => twins([a, b], true)))));
+  };
+  show('twins', topbar('Tricky Twins', back), h('div', { class: 'card center' }, h('div', { class: 'versus' }, side(a, b), side(b, a)), h('p', { class: 'tip' }, tip), extra ? h('p', { class: 'extra' }, extra) : null, warning(item(a).venom ? item(a) : item(b), true), h('div', { class: 'row' }, speaker([...tipKeys, ...(extra ? [extraKey] : [])], 'Hear the difference', 'on'), h('button', { class: 'btn big', onclick: play }, me.reads ? 'Start sorting' : icon('tick'))),
+    h('button', { class: 'btn ghost roll', 'aria-label': 'Different pair', onclick: () => { A.fx('tap'); twins(null, true); } }, icon('dice'), me.reads ? 'Different pair' : null)));
+  A.say([...(me.reads || rolled ? [] : [ui('twins')]), ...tipKeys, ...(extra ? [extraKey] : [])]);
   function play() {
     played();
-    const deck = E.shuffle([...E.shuffle(files(a).slice(1)).slice(0, 4).map(f => [a, f]), ...E.shuffle(files(b).slice(1)).slice(0, 4).map(f => [b, f])]); let i = 0, right = 0; const grew = [];
+    const four = (id, other) => { const all = clear(id, other); return E.shuffle(all.length > 4 ? all.slice(1) : all).slice(0, 4).map(f => [id, f]); }; // the one just shown stays out if there are enough
+    const deck = E.shuffle([...four(a, b), ...four(b, a)]); let i = 0, right = 0, clue = 0, helped = -1; const grew = [];
     E.meet(my, a); E.meet(my, b);
     (function step() {
       if (i >= deck.length) { persist(); return done(); }
-      const [id, file] = deck[i]; let over = false, hinted = false;
+      back = () => garden(); const [id, file] = deck[i]; let over = false, hinted = false;
       const hintB = h('button', { class: 'btn ghost', onclick: hint }, icon('look'), 'Hint'), msg = h('div', { class: 'after' }, hintB);
       const pic = img(file, W('whatis'), 'mystery');
       // The cartoons give the answer away, so they stay hidden until a hint or a miss.
@@ -269,24 +286,28 @@ function twins(given) {
       if (!me.reads) A.say([...(i ? [] : ['ui.which']), a + '.name0', b + '.name0']); else if (!i) A.say('ui.which');
       function reveal() { bins.querySelectorAll('.toon').forEach(t => { t.hidden = false; }); }
       function hint() {
-        hinted = true; reveal(); A.unlock(); A.say(tipKeys, true);
-        msg.replaceChildren(h('p', { class: 'hint' }, speaker(tipKeys, 'Hear the hint again'), h('span', null, tip)));
+        hinted = true; helped = i; reveal(); A.unlock(); const [text, keys] = clues[clue++ % clues.length]; A.say(keys, true);
+        msg.replaceChildren(h('p', { class: 'hint' }, speaker(keys, 'Hear the hint again'), h('span', null, text)), helps());
+        if (clues.length > 1) msg.lastChild.prepend(h('button', { class: 'btn ghost small', onclick: hint }, icon('look'), 'Another clue'));
       }
+      // The Field Guide has the whole story. Coming back carries on where the child left off.
+      function helps() { return h('div', { class: 'row tight' }, [a, b].map(o => h('button', { class: 'btn ghost small', 'aria-label': 'Field guide: ' + item(o).name, onclick: () => { A.fx('tap'); page(o, step); } }, icon('book'), cap(item(o).name)))); }
+      if (helped === i) hint();
       async function put(o) {
-        if (over) return; over = true; hintB.remove();
+        if (over) return; let missed; over = true; hintB.remove();
         // With a hint it is practice: it neither moves anything on nor counts as a mix-up.
         const r = hinted ? { ok: o === id } : E.answer(my, id, o, file, now()); persist(); if (r.grew || r.butterfly) grew.push(id);
         bins.querySelector(`[data-id="${id}"]`).classList.add('yes'); if (o !== id) bins.querySelector(`[data-id="${o}"]`).classList.add('no');
-        if (r.ok) { right++; A.fx(r.bloomed ? 'bloom' : 'yes'); if (r.bloomed || r.butterfly) petals(); } else { A.fx('miss'); reveal(); msg.replaceChildren(h('p', { class: 'hint' }, h('span', null, `This one is ${the(id)}. ${tip}`))); }
+        if (r.ok) { right++; A.fx(r.bloomed ? 'bloom' : 'yes'); if (r.bloomed || r.butterfly) petals(); } else { A.fx('miss'); reveal(); missed = clues[clue++ % clues.length]; msg.replaceChildren(h('p', { class: 'hint' }, h('span', null, `This one is ${the(id)}. ${missed[0]}`)), helps()); }
         live.textContent = r.ok ? 'Correct' : 'This one is ' + item(id).name;
         i++;
         if (r.ok) { await Promise.all([A.say(r.bloomed ? ui('bloom') : id + '.name0'), wait(900)]); if (sid === screenId) step(); }
-        else { A.say([id + '.is', ...tipKeys]); msg.append(h('button', { class: 'btn', onclick: step }, me.reads ? 'Next' : icon('tick'))); msg.scrollIntoView({ block: 'nearest' }); }
+        else { A.say([id + '.is', ...missed[1]]); msg.append(h('button', { class: 'btn', onclick: step }, me.reads ? 'Next' : icon('tick'))); msg.scrollIntoView({ block: 'nearest' }); }
       }
     })();
     function done() {
       back = () => garden(); petals(18); A.fx('bloom');
-      show('results', topbar('All sorted!', back), h('div', { class: 'card center' }, h('h2', null, `${right} of 8 in the right place`), h('div', { class: 'grew' }, [a, b].map(id => h('figure', null, h('span', { html: plant(id, E.stage(F(id))) }), h('figcaption', null, cap(item(id).name))))), h('div', { class: 'row' }, h('button', { class: 'btn big', onclick: () => twins([a, b]) }, 'Sort again'), h('button', { class: 'btn ghost', onclick: () => twins() }, 'New twins'), h('button', { class: 'btn ghost', onclick: () => garden() }, W('mine')))));
+      show('results', topbar('All sorted!', back), h('div', { class: 'card center' }, h('h2', null, `${right} of ${deck.length} in the right place`), h('div', { class: 'grew' }, [a, b].map(id => h('figure', null, h('span', { html: plant(id, E.stage(F(id))) }), h('figcaption', null, cap(item(id).name))))), h('div', { class: 'row' }, h('button', { class: 'btn big', onclick: () => twins([a, b]) }, 'Sort again'), h('button', { class: 'btn ghost', onclick: () => twins(null, true) }, icon('dice'), 'Different pair'), h('button', { class: 'btn ghost', onclick: () => garden() }, W('mine')))));
       A.say(ui('done'));
     }
   }
@@ -316,7 +337,7 @@ function page(id, from) {
     h('div', { class: 'text' }, h('p', { class: 'aka' }, x.aka.length ? ['Also called ', h('b', null, x.aka.join(', ')), ' · '] : null, h('i', null, x.sci)), warning(x),
       h('h2', null, 'How to spot it'), h('p', { class: 'line' }, speaker(id + '.spot', 'Hear how to spot it'), h('span', null, x.spot)),
       h('dl', null, h('dt', null, 'When'), h('dd', null, x.when), h('dt', null, 'Where'), h('dd', null, x.where)), h('p', { class: 'fact line' }, speaker(id + '.fact', 'Hear a fact'), h('span', null, x.fact)),
-      tws.length ? [h('h2', null, 'Looks a bit like'), tws.map(t => { const mine = x.twins[t], key = mine ? `${id}.vs.${t}` : `${t}.vs.${id}`; return h('div', { class: 'like' }, h('button', { class: 'likepic', 'aria-label': 'See ' + item(t).name, onclick: () => page(t, from) }, img(files(t)[0]), h('b', null, cap(item(t).name))), h('p', { class: 'line' }, speaker(key, 'Hear the difference'), h('span', null, mine || item(t).twins[id])), h('button', { class: 'btn small', onclick: () => twins([id, t]) }, 'Sort them')); })] : null,
+      tws.length ? [h('h2', null, 'Looks a bit like'), tws.map(t => { const mine = x.twins[t], key = mine ? `${id}.vs.${t}` : `${t}.vs.${id}`; return h('div', { class: 'like' }, h('button', { class: 'likepic', 'aria-label': 'See ' + item(t).name, onclick: () => page(t, from) }, img(files(t)[0]), h('b', null, cap(item(t).name))), h('p', { class: 'line' }, speaker(key, 'Hear the difference'), h('span', null, mine || item(t).twins[id])), extraHelp(id, t)[0] ? h('p', { class: 'line extra' }, speaker(extraHelp(id, t)[1], 'Hear more'), h('span', null, extraHelp(id, t)[0])) : null, E.unfair(pack, id, t) ? null : h('button', { class: 'btn small', onclick: () => twins([id, t]) }, 'Sort them')); })] : null,
       h('p', { class: 'mine' }, h('span', { html: plant(id, E.stage(f)) }), f.n ? `${f.c} right out of ${f.n} first tries` : 'Not practiced yet'))),
     h('nav', { class: 'pager' }, h('button', { class: 'btn ghost', onclick: () => page(order[(at + order.length - 1) % order.length].id, from) }, 'Previous'), h('button', { class: 'btn ghost', onclick: () => page(order[(at + 1) % order.length].id, from) }, 'Next')));
   set(0); if (!me.reads) A.say(readAll);
@@ -324,7 +345,7 @@ function page(id, from) {
 
 // ---- grown-ups
 function grownups() {
-  back = () => garden(); const pc = E.pace(my, now()), mx = E.mixups(my).filter(m => item(m.a) && item(m.b)).slice(0, 6);
+  back = () => garden(); const pc = E.pace(my, now()), mx = E.mixups(my).filter(m => item(m.a) && item(m.b) && !E.unfair(pack, m.a, m.b)).slice(0, 6);
   const toggle = (k, label, sub) => h('label', { class: 'toggle' }, h('span', null, h('b', null, label), h('small', null, sub)), h('input', { type: 'checkbox', role: 'switch', checked: me[k], onchange: e => { me[k] = e.target.checked; useVoice(); if (!me.voice) A.stop(); persist(); } }));
   const voicePick = h('div', { class: 'voicepick' }), drawVoices = () => {
     const vs = A.voices(), sel = h('select', { id: 'vsel', onchange: e => { me.device = e.target.value !== ''; me.voiceName = me.device ? e.target.value : ''; persist(); useVoice(); A.say(ui('home'), true); } },

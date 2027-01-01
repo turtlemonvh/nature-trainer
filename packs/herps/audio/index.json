@@ -236,8 +236,8 @@
 "It is named for the inside of its mouth, which is as white as cotton."
 ],
 "cottonmouth.vs.water-snake": [
-"cottonmouth.vs.water-snake-d4941d61.mp3",
-"A cottonmouth has a blocky head with a dark stripe through the eye. A water snake has a thinner head, with dark lines up and down its lips."
+"cottonmouth.vs.water-snake-2c1047f8.mp3",
+"A cottonmouth has a thick, blocky head with a dark stripe through the eye. A water snake has a thinner head with no dark stripe there, and bands on its back."
 ],
 "red-eft.find0": [
 "red-eft.find0-97eb91fd.mp3",
@@ -432,8 +432,8 @@
 "A toad is dry and bumpy, and lives on land. A bullfrog is smooth and wet, and stays by the water."
 ],
 "american-toad.vs.fowlers-toad": [
-"american-toad.vs.fowlers-toad-6318312d.mp3",
-"Count the warts in the dark spots! An American toad has one or two in each spot. Fowler's toad has three or more."
+"american-toad.vs.fowlers-toad-7f9140c3.mp3",
+"Look at the dark spots on the back. On an American toad, one or two big warts fill up each spot. On Fowler's toad, the spots are bigger patches, with three or more tiny warts."
 ],
 "american-toad.vs.spadefoot-toad": [
 "american-toad.vs.spadefoot-toad-a86e896e.mp3",
@@ -596,8 +596,8 @@
 "It looks like a coral snake, so other animals leave it alone. That trick is called mimicry."
 ],
 "scarlet-kingsnake.vs.scarlet-snake": [
-"scarlet-kingsnake.vs.scarlet-snake-8830afa9.mp3",
-"A scarlet kingsnake has rings that go all the way around. A scarlet snake has a plain white belly."
+"scarlet-kingsnake.vs.scarlet-snake-ad489e4c.mp3",
+"Look low on the sides. On a scarlet kingsnake, the rings go all the way around. On a scarlet snake, the colors stop, and the belly is plain white."
 ],
 "spring-peeper.find0": [
 "spring-peeper.find0-d49650f3.mp3",
@@ -756,8 +756,8 @@
 "A skink is smooth and shiny, with stripes. A fence lizard is rough and spiky, with zigzags on its back."
 ],
 "five-lined-skink.vs.broad-headed-skink": [
-"five-lined-skink.vs.broad-headed-skink-9c106605.mp3",
-"These two are tricky, even for grown-ups! A broad-headed skink grows much bigger, and the male has a wide orange head. A five-lined skink stays small and slim."
+"five-lined-skink.vs.broad-headed-skink-3d182489.mp3",
+"A five-lined skink stays small and slim, with bright stripes. A broad-headed skink grows much bigger, and the grown male has a wide orange head."
 ],
 "spotted-salamander.find0": [
 "spotted-salamander.find0-b1d9749e.mp3",
@@ -1284,8 +1284,8 @@
 "It is about as long as a ruler, and it eats slugs and worms from the garden."
 ],
 "brown-snake.vs.red-bellied-snake": [
-"brown-snake.vs.red-bellied-snake-e6c3ff99.mp3",
-"A brown snake has rows of dark dots on its back, and a pale belly. A red-bellied snake has a bright red belly."
+"brown-snake.vs.red-bellied-snake-2776f1f8.mp3",
+"A brown snake has two rows of dark dots down its back. A red-bellied snake has pale spots behind its dark head, and a bright red belly."
 ],
 "brown-snake.vs.worm-snake": [
 "brown-snake.vs.worm-snake-eb8334da.mp3",
@@ -2918,5 +2918,29 @@
 "fire-salamander.vs.marbled-salamander": [
 "fire-salamander.vs.marbled-salamander-1633a3d0.mp3",
 "A fire salamander is black and yellow. A marbled salamander is black, with white or silver bands."
+],
+"american-toad.more.fowlers-toad": [
+"american-toad.more.fowlers-toad-bb537833.mp3",
+"Listen, too! An American toad sings one long, sweet note. Fowler's toad sounds more like a baby crying. Even grown-ups who study toads mix them up."
+],
+"five-lined-skink.more.broad-headed-skink": [
+"five-lined-skink.more.broad-headed-skink-d4720584.mp3",
+"Careful! Young ones of both kinds have stripes and a bright blue tail."
+],
+"cottonmouth.more.water-snake": [
+"cottonmouth.more.water-snake-9480d605.mp3",
+"Even grown-ups mix these up. Stay back from every snake by the water, and you never have to be sure."
+],
+"black-racer.more.indigo-snake": [
+"black-racer.more.indigo-snake-65f62ab1.mp3",
+"Where you are helps, too. Racers live in lots of places. Wild indigo snakes live only in Florida and a few places close by."
+],
+"gopher-tortoise.more.desert-tortoise": [
+"gopher-tortoise.more.desert-tortoise-1f50fdb1.mp3",
+"A picture is not enough for these two. Ask where it lives instead: in the wild, they never meet."
+],
+"softshell-turtle.more.smooth-softshell": [
+"softshell-turtle.more.smooth-softshell-1d4cbcdd.mp3",
+"The bumps are tiny, so a picture is often not enough for these two."
 ]
 }

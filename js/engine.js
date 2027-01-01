@@ -45,6 +45,11 @@ export function answer(p, id, chosen, photo, now) {
 
 export const lookalikes = (pack, id) => pack.items.filter(x => x.id !== id && (x.twins[id] || pack.byId[id].twins[x.id])).map(x => x.id);
 
+// What a pack says about a pair, either way round: photos that show the difference, a close-up, more help.
+export const pairOf = (pack, a, b) => pack.pairs?.[a + '|' + b] || pack.pairs?.[b + '|' + a] || {};
+// A picture can't settle these, so they are compared in the Field Guide and never asked about.
+export const unfair = (pack, a, b) => !!pairOf(pack, a, b).guideOnly;
+
 // Mix-ups in either direction, worst first: [{a, b, w}]
 export function mixups(p) {
   const w = {};
@@ -81,8 +86,8 @@ const fits = (pack, id, x) => {
 
 // Wrong choices: the same kind from the start, then lookalikes and this child's own mix-ups.
 export function choices(p, pack, id, rnd = Math.random) {
-  const box = fact(p, id).box, n = box === 0 ? 3 : 4, looks = lookalikes(pack, id), mix = p.mix[id] || {};
-  const others = pack.items.map(x => x.id).filter(x => x !== id), fit = x => mix[x] || looks.includes(x) ? 1 : fits(pack, id, x);
+  const box = fact(p, id).box, n = box === 0 ? 3 : 4, looks = lookalikes(pack, id).filter(x => !unfair(pack, id, x)), mix = p.mix[id] || {};
+  const others = pack.items.map(x => x.id).filter(x => x !== id && !unfair(pack, id, x)), fit = x => mix[x] || looks.includes(x) ? 1 : fits(pack, id, x);
   const pool = others.filter(fit), rest = shuffle(others.filter(x => !fit(x)), rnd);
   const k = pool.length / 25; // keep lookalikes and mix-ups as likely in a big pool as in a small one
   const weight = x => fit(x) * ((looks.includes(x) ? k * [.05, 2, 5, 8][Math.min(box, 3)] : 1) + (box ? k * 12 * (mix[x] || 0) : 0) + (fact(p, x).met ? .8 : 0));
@@ -107,9 +112,12 @@ export function choosePhoto(p, id, photos, avoid = [], rnd = Math.random) {
 }
 
 // The pair to sort in Tricky Twins: this child's worst mix-up, or a lookalike pair she has met.
-export function choosePair(p, pack, rnd = Math.random) {
-  const tips = pack.items.flatMap(x => Object.keys(x.twins).map(t => [x.id, t]));
-  const mine = mixups(p).filter(m => m.w >= 1 && pack.byId[m.a] && pack.byId[m.b]);
+// seen: pairs to skip. When every pair has been seen, they all come round again, all but the last one.
+export function choosePair(p, pack, rnd = Math.random, seen = []) {
+  const same = ([a, b]) => ([c, d]) => (a === c && b === d) || (a === d && b === c);
+  const every = pack.items.flatMap(x => Object.keys(x.twins).map(t => [x.id, t])).filter(([a, b]) => !unfair(pack, a, b));
+  const left = every.filter(t => !seen.some(same(t))), tips = left.length ? left : every.filter(t => !seen.slice(-1).some(same(t)));
+  const mine = mixups(p).filter(m => m.w >= 1 && pack.byId[m.a] && pack.byId[m.b] && !unfair(pack, m.a, m.b) && !seen.some(same([m.a, m.b])));
   if (mine.length && rnd() < .75) { const m = mine[Math.floor(rnd() * Math.min(3, mine.length))]; return [m.a, m.b]; }
   const met = tips.filter(([a, b]) => fact(p, a).met && fact(p, b).met);
   return pick(met.length ? met : tips.slice(0, 6), rnd);

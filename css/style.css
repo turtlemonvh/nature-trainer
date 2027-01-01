@@ -126,7 +126,11 @@ input[type=text], input[type=search], input[type=number], input[type=date], sele
 .flip.done .face { border-color: #8fd08c; }
 
 /* twins */
-.versus { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: 100%; } .versus figure { margin: 0; } .versus img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 20px; } .versus figcaption { font: 700 1.15rem/1.1 var(--display); display: flex; flex-direction: column; align-items: center; gap: 6px; padding-top: 8px; }
+.versus { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: 100%; } .versus figure { margin: 0; } .versus img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 20px; } .flick { display: block; position: relative; width: 100%; padding: 0; border-radius: 20px; } .flick img { display: block; }
+.near { position: absolute; right: 4px; bottom: 4px; width: 52%; aspect-ratio: 1; border-radius: 50%; border: 4px solid var(--paper); box-shadow: 0 2px 8px #0004; background-repeat: no-repeat; } .near[hidden] { display: none; }
+.row.tight { gap: 8px; justify-content: center; } .book-btn { color: var(--leaf); } .row.tight .ico { width: 22px; height: 22px; }
+.versus small { font: 400 .9rem/1.25 var(--body, inherit); color: var(--soft); } .extra { color: var(--soft); max-width: 46ch; } .roll .ico { width: 26px; height: 26px; }
+.versus figcaption { font: 700 1.15rem/1.1 var(--display); display: flex; flex-direction: column; align-items: center; gap: 6px; padding-top: 8px; }
 .ask { text-align: center; } .bins { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: min(100%, 560px); margin: 0 auto; }
 .binwrap { display: flex; flex-direction: column; align-items: center; gap: 8px; } .binwrap .bin { width: 100%; flex: 1; min-height: 72px; justify-content: center; }
 .bin { background: var(--paper); border-radius: 22px; border: 5px solid var(--paper); padding: 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; } .bin span { width: 84px; height: 84px; } .bin b { font: 700 1.1rem/1.1 var(--display); } .bin.no { opacity: .5; }

@@ -40,12 +40,12 @@
 "Marigold leaves have a strong smell. Rub one gently and sniff your fingers!"
 ],
 "marigold.vs.mum": [
-"marigold.vs.mum-3fa28b2a.mp3",
-"Marigold leaves are feathery, like ferns. Mum leaves are wide, with rounded bumps."
+"marigold.vs.mum-f2cc1870.mp3",
+"Marigold petals are short and crinkly, and the leaves are feathery, like ferns. Mum petals are long and skinny, and the leaves are wide, with rounded bumps."
 ],
 "marigold.vs.zinnia": [
-"marigold.vs.zinnia-705e9647.mp3",
-"Marigold leaves are feathery. Zinnia leaves are plain ovals, in pairs on the stem."
+"marigold.vs.zinnia-1c6edaed.mp3",
+"Marigold petals are crinkly, and the leaves are feathery, like ferns. Zinnia petals are smooth and neat, and the leaves are plain ovals."
 ],
 "petunia.find0": [
 "petunia.find0-bc90a284.mp3",
@@ -120,16 +120,16 @@
 "Chrysanthemum is a long name, so most people just say mum. Both names are right!"
 ],
 "mum.vs.marigold": [
-"mum.vs.marigold-db45b776.mp3",
-"Mum leaves are wide, with rounded bumps. Marigold leaves are feathery, like ferns."
+"mum.vs.marigold-ef340124.mp3",
+"Mum petals are long and skinny, and the leaves are wide, with rounded bumps. Marigold petals are short and crinkly, and the leaves are feathery, like ferns."
 ],
 "mum.vs.daisy": [
-"mum.vs.daisy-cb59161a.mp3",
-"A mum plant is a round mound, often in fall colors. A daisy is white with a yellow button, on a tall stem."
+"mum.vs.daisy-e150c8be.mp3",
+"Most mums are packed with petals, so you hardly see a middle. A daisy has one ring of white petals around a yellow button."
 ],
 "mum.vs.zinnia": [
-"mum.vs.zinnia-a230aca9.mp3",
-"Mum petals are skinny, and leaves have bumpy edges. Zinnia petals are wider, and leaves are smooth ovals."
+"mum.vs.zinnia-2296108e.mp3",
+"Mum petals are long and skinny. Zinnia petals are wider, and many zinnias have tiny yellow stars in the middle."
 ],
 "pansy.find0": [
 "pansy.find0-7e1141d9.mp3",
@@ -192,16 +192,16 @@
 "Geranium leaves smell strong when you rub them. Some kinds smell like lemon or roses."
 ],
 "geranium.vs.hydrangea": [
-"geranium.vs.hydrangea-06a11872.mp3",
-"A geranium is a small ball on a thin stem. A hydrangea is a big ball on a woody bush."
+"geranium.vs.hydrangea-f9e33cbb.mp3",
+"Look at just one little flower in the ball! On a geranium, it has five petals. On a hydrangea, each little flower in the ball has four petals."
 ],
 "geranium.vs.lantana": [
 "geranium.vs.lantana-a176afa1.mp3",
 "Lantana balls are tiny and often mix two or three colors. Geranium balls are bigger, and all one color."
 ],
 "geranium.vs.begonia": [
-"geranium.vs.begonia-dddd9f48.mp3",
-"Geranium leaves are fuzzy with ruffled edges. Begonia leaves are shiny and waxy."
+"geranium.vs.begonia-d71aa8a2.mp3",
+"A geranium has lots of flowers in a round ball, and fuzzy leaves with ruffled edges. Begonia flowers have a yellow puff in the middle, and the leaves are shiny and waxy."
 ],
 "impatiens.find0": [
 "impatiens.find0-5eac4ce2.mp3",
@@ -240,8 +240,8 @@
 "When the seed pods are ripe, one touch makes them pop!"
 ],
 "impatiens.vs.vinca": [
-"impatiens.vs.vinca-2f9bc1c4.mp3",
-"Impatiens love shade and have a thin tail behind the flower. Vincas love sun and have shiny leaves with a pale stripe."
+"impatiens.vs.vinca-45e82e9c.mp3",
+"Impatiens petals are soft and a bit uneven, and the leaves have tiny teeth along the edges. Vinca petals make a neat pinwheel around a tiny eye, and the leaves are shiny, with a pale stripe."
 ],
 "impatiens.vs.begonia": [
 "impatiens.vs.begonia-afd5667c.mp3",
@@ -284,8 +284,8 @@
 "Vincas keep blooming even on the hottest summer days."
 ],
 "vinca.vs.impatiens": [
-"vinca.vs.impatiens-6397100e.mp3",
-"Vincas love sun and have shiny leaves with a pale stripe. Impatiens love shade and have a thin tail behind the flower."
+"vinca.vs.impatiens-9bcac2af.mp3",
+"Vinca petals make a neat pinwheel around a tiny eye, and the leaves are shiny, with a pale stripe. Impatiens petals are soft and a bit uneven, and the leaves have tiny teeth along the edges."
 ],
 "vinca.vs.petunia": [
 "vinca.vs.petunia-86ad8f60.mp3",
@@ -332,8 +332,8 @@
 "Begonia leaves are thick and waxy, and the flowers have a yellow puff. Impatiens flowers are flat and wide open."
 ],
 "begonia.vs.geranium": [
-"begonia.vs.geranium-2f9835f0.mp3",
-"Begonia leaves are shiny and waxy. Geranium leaves are fuzzy with ruffled edges."
+"begonia.vs.geranium-ef8642d7.mp3",
+"Begonia flowers have a yellow puff in the middle, and the leaves are shiny and waxy. A geranium has lots of flowers in a round ball, and fuzzy leaves with ruffled edges."
 ],
 "zinnia.find0": [
 "zinnia.find0-47543aa3.mp3",
@@ -364,12 +364,12 @@
 "Astronauts grew zinnias on the space station!"
 ],
 "zinnia.vs.marigold": [
-"zinnia.vs.marigold-6969ecbe.mp3",
-"Zinnia leaves are plain ovals in pairs. Marigold leaves are feathery, like ferns."
+"zinnia.vs.marigold-badffb8a.mp3",
+"Zinnia petals are smooth and neat, and the leaves are plain ovals. Marigold petals are crinkly, and the leaves are feathery, like ferns."
 ],
 "zinnia.vs.mum": [
-"zinnia.vs.mum-94a3a15d.mp3",
-"Zinnia petals are wider, and leaves are smooth ovals. Mum petals are skinny, and leaves have bumpy edges."
+"zinnia.vs.mum-bd5f31ae.mp3",
+"Zinnia petals are wider, and many zinnias have tiny yellow stars in the middle. Mum petals are long and skinny."
 ],
 "zinnia.vs.coneflower": [
 "zinnia.vs.coneflower-4a23e4a6.mp3",
@@ -540,8 +540,8 @@
 "The yellow button is really hundreds of tiny flowers packed together."
 ],
 "daisy.vs.mum": [
-"daisy.vs.mum-4d6767b3.mp3",
-"A daisy is white with a yellow button, on a tall stem. A mum plant is a round mound, often in fall colors."
+"daisy.vs.mum-d5e9da16.mp3",
+"A daisy has one ring of white petals around a yellow button. Most mums are packed with petals, so you hardly see a middle."
 ],
 "daisy.vs.coneflower": [
 "daisy.vs.coneflower-4e1fc4b5.mp3",
@@ -672,12 +672,12 @@
 "The soil can change its color! Some hydrangeas turn blue in one garden and pink in another."
 ],
 "hydrangea.vs.geranium": [
-"hydrangea.vs.geranium-03da2c44.mp3",
-"A hydrangea is a big ball on a woody bush. A geranium is a small ball on a thin stem."
+"hydrangea.vs.geranium-8516640e.mp3",
+"On a hydrangea, each little flower in the ball has four petals. Look at just one little flower in the ball! On a geranium, it has five petals."
 ],
 "hydrangea.vs.azalea": [
-"hydrangea.vs.azalea-cc04a42b.mp3",
-"Hydrangea flowers make big round balls. Azalea flowers cover the whole bush."
+"hydrangea.vs.azalea-2c59d84c.mp3",
+"A hydrangea ball is made of lots of little flat flowers. Azalea flowers are bigger trumpets, with long threads sticking out."
 ],
 "azalea.find0": [
 "azalea.find0-7b2de909.mp3",
@@ -708,8 +708,8 @@
 "Wild azaleas are the state wildflower of Georgia."
 ],
 "azalea.vs.hydrangea": [
-"azalea.vs.hydrangea-fca9dd00.mp3",
-"Azalea flowers cover the whole bush. Hydrangea flowers make big round balls."
+"azalea.vs.hydrangea-7da7c485.mp3",
+"Azalea flowers are bigger trumpets, with long threads sticking out. A hydrangea ball is made of lots of little flat flowers."
 ],
 "azalea.vs.camellia": [
 "azalea.vs.camellia-fe20e02b.mp3",
@@ -748,12 +748,12 @@
 "Tea is made from the leaves of a kind of camellia."
 ],
 "camellia.vs.rose": [
-"camellia.vs.rose-d4fbba6c.mp3",
-"A camellia has thick, shiny leaves and no thorns. A rose has thorns, and leaves in groups of five or seven."
+"camellia.vs.rose-dff450f8.mp3",
+"A camellia has thick, shiny leaves that grow one at a time. A rose has thinner leaves, in groups of five or seven."
 ],
 "camellia.vs.gardenia": [
-"camellia.vs.gardenia-55006a8e.mp3",
-"Gardenias are creamy white and smell very sweet. Camellias are often pink or red, with hardly any smell."
+"camellia.vs.gardenia-eb6a39c5.mp3",
+"Camellias are often pink or red. Gardenias are always creamy white."
 ],
 "camellia.vs.azalea": [
 "camellia.vs.azalea-43d5d4cc.mp3",
@@ -788,12 +788,12 @@
 "Roses are cousins of apples, strawberries, and peaches."
 ],
 "rose.vs.camellia": [
-"rose.vs.camellia-22dcc294.mp3",
-"A rose has thorns, and leaves in groups of five or seven. A camellia has thick, shiny leaves and no thorns."
+"rose.vs.camellia-0804f252.mp3",
+"A rose has thinner leaves, in groups of five or seven. A camellia has thick, shiny leaves that grow one at a time."
 ],
 "rose.vs.gardenia": [
-"rose.vs.gardenia-552a286f.mp3",
-"A gardenia is always white or cream, with shiny leaves. A rose has thorns on its stem."
+"rose.vs.gardenia-b609fe8d.mp3",
+"Roses come in many colors, and the leaves are not very shiny. A gardenia is always white or cream, with shiny green leaves."
 ],
 "gardenia.find0": [
 "gardenia.find0-912e451e.mp3",
@@ -832,16 +832,16 @@
 "Gardenia flowers start out white and turn yellow as they get old."
 ],
 "gardenia.vs.camellia": [
-"gardenia.vs.camellia-55006a8e.mp3",
-"Gardenias are creamy white and smell very sweet. Camellias are often pink or red, with hardly any smell."
+"gardenia.vs.camellia-c501b4a8.mp3",
+"Gardenias are always creamy white. Camellias are often pink or red."
 ],
 "gardenia.vs.magnolia": [
-"gardenia.vs.magnolia-79dbe480.mp3",
-"A gardenia grows on a bush and fits in your hand. A magnolia grows on a big tree and is as wide as a plate."
+"gardenia.vs.magnolia-4a51c464.mp3",
+"Gardenia petals are soft and swirly, and you can't see a cone. Magnolia petals are big and smooth, like bowls, often around a little cone."
 ],
 "gardenia.vs.rose": [
-"gardenia.vs.rose-09b35dca.mp3",
-"A gardenia is white or cream, with shiny leaves. A rose has thorns on its stem."
+"gardenia.vs.rose-94105cb4.mp3",
+"A gardenia is always white or cream, with shiny green leaves. Roses come in many colors, and the leaves are not very shiny."
 ],
 "magnolia.find0": [
 "magnolia.find0-3850f750.mp3",
@@ -880,8 +880,8 @@
 "It is the state flower of Mississippi and Louisiana. Beetles help it make seeds."
 ],
 "magnolia.vs.gardenia": [
-"magnolia.vs.gardenia-4e2cc1c2.mp3",
-"A magnolia grows on a big tree and is as wide as a plate. A gardenia grows on a bush and fits in your hand."
+"magnolia.vs.gardenia-6fd6b5a3.mp3",
+"Magnolia petals are big and smooth, like bowls, often around a little cone. Gardenia petals are soft and swirly, and you can't see a cone."
 ],
 "daffodil.find0": [
 "daffodil.find0-923d9f74.mp3",
@@ -1052,8 +1052,8 @@
 "Lantana bunches are tiny and often mix colors. Geranium balls are bigger, and all one color."
 ],
 "lantana.vs.hydrangea": [
-"lantana.vs.hydrangea-3ffe5d0a.mp3",
-"Lantana bunches are as small as a coin. Hydrangea balls are bigger than your hand."
+"lantana.vs.hydrangea-1b19ac63.mp3",
+"Lantana bunches are small, and often mix two or three colors. Hydrangea balls are big, and each little flower has four petals."
 ],
 "snapdragon.find0": [
 "snapdragon.find0-ce510f0f.mp3",
@@ -1116,8 +1116,8 @@
 "The petals are as crinkly as crepe paper. That is how it got its name."
 ],
 "crape-myrtle.vs.hydrangea": [
-"crape-myrtle.vs.hydrangea-0d14b9d9.mp3",
-"A crape myrtle is a tree with crinkly, pointy bunches of flowers. A hydrangea is a bush with big round balls."
+"crape-myrtle.vs.hydrangea-cb529938.mp3",
+"Crape myrtle petals are crinkly, like tissue paper, in loose, fluffy bunches. Hydrangea petals are smooth, in big round balls."
 ],
 "salvia.find0": [
 "salvia.find0-149f822c.mp3",
@@ -1156,8 +1156,8 @@
 "Hummingbirds love the red ones. Feel the stem: it has four sides."
 ],
 "salvia.vs.lavender": [
-"salvia.vs.lavender-a8562f77.mp3",
-"Lavender has skinny gray leaves and a famous sweet smell. Salvia has wider green leaves and longer tube flowers."
+"salvia.vs.lavender-c098e563.mp3",
+"Salvia has bigger tube flowers and wider green leaves. Lavender has tiny flowers in a tight little spike, and skinny gray leaves."
 ],
 "salvia.vs.snapdragon": [
 "salvia.vs.snapdragon-45e4d195.mp3",
@@ -1236,12 +1236,12 @@
 "A peony plant can live for a hundred years!"
 ],
 "peony.vs.rose": [
-"peony.vs.rose-dfa81fa9.mp3",
-"A peony is big and fluffy with no thorns. A rose has thorns and swirly petals."
+"peony.vs.rose-05949849.mp3",
+"A peony is a big fluffy ball of ruffled petals. Rose petals are smooth and swirly."
 ],
 "peony.vs.camellia": [
-"peony.vs.camellia-f183e6f5.mp3",
-"A camellia grows on a woody bush with shiny leaves, in cool weather. A peony grows on soft stems and blooms in late spring."
+"peony.vs.camellia-8b239d9b.mp3",
+"Peony petals are loose and ruffly. Camellia petals are neat and round, and the leaves are dark and shiny."
 ],
 "peony.vs.dahlia": [
 "peony.vs.dahlia-3b8c8bdb.mp3",
@@ -1276,12 +1276,12 @@
 "Some dahlias grow as big as a dinner plate."
 ],
 "dahlia.vs.zinnia": [
-"dahlia.vs.zinnia-b83a821f.mp3",
-"Dahlia leaves have saw-tooth edges. Zinnia leaves are smooth ovals, in pairs, right on the stem."
+"dahlia.vs.zinnia-c0e71f7e.mp3",
+"Many dahlia petals curl in at the sides, like little scoops. Zinnia petals lie flat, and many zinnias have tiny yellow stars in the middle."
 ],
 "dahlia.vs.mum": [
-"dahlia.vs.mum-d91b1f92.mp3",
-"Dahlia petals are wider, in neat rows. Mum petals are skinny, and mum plants make a round mound."
+"dahlia.vs.mum-5eef893e.mp3",
+"Dahlia petals are wider, in neat rows. Mum petals are skinny, and a bit messy."
 ],
 "dahlia.vs.peony": [
 "dahlia.vs.peony-3b8c8bdb.mp3",
@@ -1316,8 +1316,8 @@
 "People put lavender in soap and pillows because the smell helps them relax."
 ],
 "lavender.vs.salvia": [
-"lavender.vs.salvia-a8562f77.mp3",
-"Lavender has skinny gray leaves and a famous sweet smell. Salvia has wider green leaves and longer tube flowers."
+"lavender.vs.salvia-27209de8.mp3",
+"Lavender has tiny flowers in a tight little spike, and skinny gray leaves. Salvia has bigger tube flowers and wider green leaves."
 ],
 "gerbera.find0": [
 "gerbera.find0-42b25f3b.mp3",
@@ -1360,8 +1360,8 @@
 "A gerbera daisy is big and brightly colored. A plain daisy is white with a yellow button."
 ],
 "gerbera.vs.zinnia": [
-"gerbera.vs.zinnia-987413c6.mp3",
-"A gerbera daisy has a bare stem, with leaves only at the bottom. Zinnia leaves go up the stem in pairs."
+"gerbera.vs.zinnia-75379a15.mp3",
+"A gerbera daisy has lots of long, thin petals around a wide, fuzzy middle. Zinnia petals are wider and rounder, and many zinnias have tiny yellow stars in the middle."
 ],
 "hyacinth.find0": [
 "hyacinth.find0-3ad222c0.mp3",
@@ -1396,8 +1396,8 @@
 "A hyacinth is short and fat, with star-shaped flowers. A snapdragon is taller, with puffy dragon mouths."
 ],
 "hyacinth.vs.delphinium": [
-"hyacinth.vs.delphinium-20e49842.mp3",
-"A hyacinth is short and blooms in early spring. A delphinium is tall and thin."
+"hyacinth.vs.delphinium-c039dd41.mp3",
+"A hyacinth is a short, fat spike of stars, with tips that curl back. A delphinium is a tall, thin tower of open flowers, often with a small eye in each."
 ],
 "lily.find0": [
 "lily.find0-1660e4fa.mp3",
@@ -1516,8 +1516,8 @@
 "Dogwoods grow wild in Southern woods. Birds eat their red berries in the fall."
 ],
 "dogwood.vs.magnolia": [
-"dogwood.vs.magnolia-c2dc2693.mp3",
-"A dogwood flower is small, with four notched petals. A magnolia flower is as wide as a plate."
+"dogwood.vs.magnolia-af9cd1ec.mp3",
+"A dogwood flower has just four petals, with a little notch at each tip. A magnolia flower has more petals, big and smooth, like bowls."
 ],
 "butterfly-weed.find0": [
 "butterfly-weed.find0-538aa7f5.mp3",
@@ -1724,8 +1724,8 @@
 "Delphinium flowers are open and flat, with a little eye. Salvia flowers are skinny tubes."
 ],
 "delphinium.vs.hyacinth": [
-"delphinium.vs.hyacinth-dc245024.mp3",
-"A delphinium is tall and thin. A hyacinth is short and blooms in early spring."
+"delphinium.vs.hyacinth-71ebfaf9.mp3",
+"A delphinium is a tall, thin tower of open flowers, often with a small eye in each. A hyacinth is a short, fat spike of stars, with tips that curl back."
 ],
 "mandevilla.find0": [
 "mandevilla.find0-fd33986c.mp3",
@@ -1764,16 +1764,16 @@
 "It comes from the warm forests of South America, so it loves our hot summers."
 ],
 "mandevilla.vs.petunia": [
-"mandevilla.vs.petunia-03438bb2.mp3",
-"A mandevilla is a vine with thick, shiny leaves. Petunia leaves are soft, fuzzy, and a little sticky."
+"mandevilla.vs.petunia-f0b78244.mp3",
+"A mandevilla has five petals that twist a little, and thick, shiny leaves. A petunia is one soft, round funnel, with all its petals joined."
 ],
 "mandevilla.vs.hibiscus": [
 "mandevilla.vs.hibiscus-819e03b7.mp3",
 "A hibiscus has a long pole in the middle. A mandevilla has no pole."
 ],
 "mandevilla.vs.morning-glory": [
-"mandevilla.vs.morning-glory-f000cab2.mp3",
-"Mandevilla leaves are shiny ovals. Morning glory leaves are often shaped like hearts."
+"mandevilla.vs.morning-glory-b5a492cb.mp3",
+"A mandevilla has five petals that twist a little, and shiny oval leaves. A morning glory is one round trumpet, with a star shape on it."
 ],
 "moss-rose.find0": [
 "moss-rose.find0-3af6b27c.mp3",
@@ -1820,8 +1820,8 @@
 "The flowers open in the sun and close up on cloudy days and at night."
 ],
 "moss-rose.vs.rose": [
-"moss-rose.vs.rose-22efc13d.mp3",
-"A moss rose is tiny, with plump, juicy leaves. A rose grows on a bush with thorns."
+"moss-rose.vs.rose-eb845c65.mp3",
+"A moss rose is an open little cup, with skinny, plump leaves. A rose has swirly petals and flat leaves."
 ],
 "cosmos.find0": [
 "cosmos.find0-48a61702.mp3",
@@ -1888,12 +1888,12 @@
 "The flowers open in the morning and close by the afternoon."
 ],
 "morning-glory.vs.petunia": [
-"morning-glory.vs.petunia-4e032d35.mp3",
-"A morning glory grows on a twisting vine. A petunia grows in a bushy clump, with fuzzy leaves."
+"morning-glory.vs.petunia-2874c835.mp3",
+"A morning glory is smooth and round, with a pale middle and a star shape on it. Petunia edges are soft and wavy, and many have thin dark lines inside."
 ],
 "morning-glory.vs.mandevilla": [
-"morning-glory.vs.mandevilla-d8bd2dc2.mp3",
-"Morning glory leaves are often shaped like hearts. Mandevilla leaves are shiny ovals."
+"morning-glory.vs.mandevilla-bf53dd8a.mp3",
+"A morning glory is one round trumpet, with a star shape on it. A mandevilla has five petals that twist a little, and shiny oval leaves."
 ],
 "honeysuckle.find0": [
 "honeysuckle.find0-a13812d4.mp3",
@@ -2004,8 +2004,8 @@
 "One plant can have hundreds of flowers at once."
 ],
 "million-bells.vs.petunia": [
-"million-bells.vs.petunia-96fa8a97.mp3",
-"Million bells look like baby petunias. They are tiny. Petunias are bigger, with sticky leaves."
+"million-bells.vs.petunia-10d3de1e.mp3",
+"Many million bells have a bright yellow throat. A petunia is bigger, and its throat is not so yellow."
 ],
 "cineraria.find0": [
 "cineraria.find0-aeaa99a9.mp3",
@@ -2046,5 +2046,89 @@
 "cineraria.vs.daisy": [
 "cineraria.vs.daisy-59fef229.mp3",
 "Cineraria flowers are blue, purple, or pink with a dark middle. A daisy is white with a yellow button."
+],
+"geranium.more.hydrangea": [
+"geranium.more.hydrangea-a906c9f8.mp3",
+"Look at the plant, too. A geranium ball sits on a thin stem. A hydrangea is a big woody bush."
+],
+"impatiens.more.vinca": [
+"impatiens.more.vinca-94af8906.mp3",
+"Look around, too. Impatiens love shade, and vincas love sun."
+],
+"camellia.more.rose": [
+"camellia.more.rose-7a7ffd13.mp3",
+"Look at the stem, too. Roses have thorns. Camellias have none."
+],
+"camellia.more.gardenia": [
+"camellia.more.gardenia-c757989d.mp3",
+"Use your nose, too! Gardenias smell very sweet. Most camellias hardly smell at all."
+],
+"rose.more.gardenia": [
+"rose.more.gardenia-01da567d.mp3",
+"Look at the stem, too. Roses have thorns. Gardenias have none."
+],
+"gardenia.more.magnolia": [
+"gardenia.more.magnolia-3322545a.mp3",
+"Size helps most. A gardenia fits in your hand and grows on a bush. A magnolia is as wide as a plate and grows on a big tree."
+],
+"lantana.more.hydrangea": [
+"lantana.more.hydrangea-2350400c.mp3",
+"Size helps, too. A lantana bunch is as small as a coin. A hydrangea ball is bigger than your hand."
+],
+"crape-myrtle.more.hydrangea": [
+"crape-myrtle.more.hydrangea-657f27cb.mp3",
+"Look at the plant, too. A crape myrtle is a tree with smooth, peeling bark. A hydrangea is a bush."
+],
+"salvia.more.lavender": [
+"salvia.more.lavender-c6fcb1e6.mp3",
+"Use your nose, too! Lavender has a famous sweet smell."
+],
+"peony.more.rose": [
+"peony.more.rose-dfad9597.mp3",
+"Look at the stem, too. Roses have thorns. Peonies have none."
+],
+"peony.more.camellia": [
+"peony.more.camellia-f664fda4.mp3",
+"The time of year helps, too. Camellias bloom when it is cool. Peonies bloom in late spring."
+],
+"dahlia.more.zinnia": [
+"dahlia.more.zinnia-3c67f8b2.mp3",
+"Look at the leaves, too. Dahlia leaves have saw-tooth edges. Zinnia leaves are smooth ovals, in pairs."
+],
+"dahlia.more.mum": [
+"dahlia.more.mum-0c2c0312.mp3",
+"Look at the plant, too. Mums grow in a low, round mound."
+],
+"gerbera.more.zinnia": [
+"gerbera.more.zinnia-3539c87f.mp3",
+"Look at the stem, too. Gerbera stems are bare. Zinnia leaves go up the stem in pairs."
+],
+"hyacinth.more.delphinium": [
+"hyacinth.more.delphinium-77bfdb78.mp3",
+"The time of year helps, too. Hyacinths bloom in early spring, before delphiniums."
+],
+"dogwood.more.magnolia": [
+"dogwood.more.magnolia-8ac71100.mp3",
+"Size helps, too. A dogwood flower is about as wide as your palm. A magnolia flower is as wide as a plate."
+],
+"mandevilla.more.petunia": [
+"mandevilla.more.petunia-d1aec708.mp3",
+"Look at the plant, too. A mandevilla climbs like a vine. Petunia leaves are soft, fuzzy, and a little sticky."
+],
+"mandevilla.more.morning-glory": [
+"mandevilla.more.morning-glory-140879e9.mp3",
+"Look at the leaves, too. Morning glory leaves are often shaped like hearts."
+],
+"moss-rose.more.rose": [
+"moss-rose.more.rose-73cfd5c9.mp3",
+"Size helps, too. A moss rose stays low on the ground. A rose grows on a bush with thorns."
+],
+"morning-glory.more.petunia": [
+"morning-glory.more.petunia-faa56036.mp3",
+"Look at the plant, too. A morning glory is a twisting vine, often with leaves like hearts. A petunia is a bushy clump."
+],
+"million-bells.more.petunia": [
+"million-bells.more.petunia-01743a9d.mp3",
+"Size is the best clue. A million bells flower is about as big as a quarter. Most petunias are much bigger."
 ]
 }

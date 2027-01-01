@@ -14,8 +14,9 @@ Pick a player, then a place on the map. The place played last is always on top. 
 
 - **Find It**: hear a name, tap the right photo. **Name It**: see a photo, pick the name.
 - **Match Up**: pair two different pictures of the same thing, photos and cartoons mixed.
-- **Tricky Twins**: sort two lookalikes, starting with the pairs each child mixes up. A hint shows
-  the cartoons and says how they differ; hinted answers are practice and don't count.
+- **Tricky Twins**: sort two lookalikes, starting with the pairs each child mixes up. The pictures are ones
+  where the difference can be seen. A hint shows the cartoons and says how they differ, asking again brings
+  another clue, and hinted answers are practice and don't count. The dice bring a different pair.
 - **Field Guide**: photos, every common name, how to spot it, and how it differs from its lookalikes. All of it is read aloud.
 
 Every flower grows from seed to sprout to bud to bloom. A bloom takes four right first tries on at least three

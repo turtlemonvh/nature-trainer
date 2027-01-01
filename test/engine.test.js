@@ -85,7 +85,7 @@ test('animals are asked for among their own kind, so the name never gives the an
 });
 test('lookalikes are sure to come: one after the first right answer, then two', () => {
   for (const place of PACKS) { const pack = open(place);
-    for (const x of pack.items) { const looks = pack.items.filter(y => x.twins[y.id] || y.twins[x.id]).map(y => y.id);
+    for (const x of pack.items) { const looks = pack.items.filter(y => (x.twins[y.id] || y.twins[x.id]) && !E.unfair(pack, x.id, y.id)).map(y => y.id);
       for (const box of [1, 2, 4]) for (let s = 1; s < 9; s++) {
         const p = newProfile('A', 'rose', true); p.facts[x.id] = { ...E.fact(p, x.id), met: true, box };
         const c = E.choices(p, pack, x.id, rng(s * 31)); assert.ok(c.filter(y => looks.includes(y)).length >= Math.min(box, 2, looks.length), `${x.id}: ${c}`);
@@ -142,5 +142,30 @@ for (const place of PACKS) test(`${place}: every entry has text, a cartoon, enou
     const keys = ['is', 'meet', 'spot', 'intro', 'fact', ...[x.name, ...x.aka].flatMap((_, i) => ['find' + i, 'name' + i]), ...Object.keys(x.twins).map(t => 'vs.' + t)];
     for (const k of keys) assert.ok(exists(dir + 'audio/' + audio[x.id + '.' + k]?.[0]), x.id + '.' + k);
     for (const t in x.twins) assert.ok(pack.byId[t], t);
+  }
+});
+for (const place of PACKS) test(`${place}: pairs point at real lookalikes, photos and spoken lines`, () => {
+  const pack = open(place), photos = read(`packs/${place}/photos.json`), audio = read(`packs/${place}/audio/index.json`);
+  for (const [key, p] of Object.entries(pack.pairs || {})) {
+    const [a, b] = key.split('|'); assert.ok(pack.byId[a].twins[b], key);
+    for (const [id, list] of Object.entries(p.show || {})) { assert.ok(list.length >= 3 && [a, b].includes(id), key); for (const n of list) assert.ok(photos[id].some(f => f.file.endsWith(`/${n}.webp`)), `${id} ${n}`); }
+    if (p.close) assert.deepEqual(Object.keys(p.close), [a, b], key);
+    if (p.more) assert.equal(audio[`${a}.more.${b}`]?.[1], p.more, key);
+  }
+});
+test('pairs a picture cannot settle are never asked about', () => {
+  const pack = open('herps'), p = newProfile('A', 'rose', true), pairs = Object.keys(pack.pairs).filter(k => pack.pairs[k].guideOnly).map(k => k.split('|'));
+  assert.ok(pairs.length);
+  for (const [a, b] of pairs) { p.mix[a] = { [b]: 9 }; p.facts[a] = { ...E.fact(p, a), met: true, box: 3 }; p.facts[b] = { ...E.fact(p, b), met: true, box: 3 }; }
+  for (let s = 1; s < 80; s++) for (const [a, b] of pairs) {
+    assert.ok(!E.choices(p, pack, a, rng(s)).includes(b)); assert.ok(!E.choices(p, pack, b, rng(s)).includes(a));
+    assert.ok(!E.unfair(pack, ...E.choosePair(p, pack, rng(s))));
+  }
+});
+test('rolling the dice shows every pair once before any comes back', () => {
+  for (const place of PACKS) { const pack = open(place), p = newProfile('A', 'rose', true), seen = [], keys = new Set(), r = rng(7), id = ([a, b]) => [a, b].sort().join('|');
+    const total = new Set(pack.items.flatMap(x => Object.keys(x.twins).filter(t => !E.unfair(pack, x.id, t)).map(t => id([x.id, t])))).size;
+    for (let i = 0; i < total; i++) { const c = E.choosePair(p, pack, r, seen); seen.push(c); keys.add(id(c)); }
+    assert.equal(keys.size, total, place); assert.notEqual(id(E.choosePair(p, pack, r, seen)), id(seen.at(-1)));
   }
 });

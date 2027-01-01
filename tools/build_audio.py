@@ -38,6 +38,10 @@ def lines(pack):
         yield f"{i['id']}.fact", i["fact"]
         for t, tip in i["twins"].items():
             yield f"{i['id']}.vs.{t}", tip
+    for pair, p in pack.get("pairs", {}).items():  # more help for the closest pairs
+        if "more" in p:
+            a, b = pair.split("|")
+            yield f"{a}.more.{b}", p["more"]
 
 
 def spoken(text):
