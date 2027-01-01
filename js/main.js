@@ -5,7 +5,7 @@ import { head, plant, butterfly, dragonfly } from './cartoon.js';
 import { HABITAT, TIME, scene, map as drawMap, abroad } from './places.js';
 import { MONTH, SPOT, calendar, spotScene } from './blooms.js';
 
-const VERSION = '0.9.0', PLACES = ['flowers', 'herps', 'birds']; // in the order a new gardener sees them
+const VERSION = '0.9.1', PLACES = ['flowers', 'herps', 'birds']; // in the order a new gardener sees them
 const packs = {}; // place id -> its pack, with byId, photos and base
 const app = document.getElementById('app'), live = document.getElementById('live');
 let db = load(), me = null, back = null;
@@ -197,6 +197,7 @@ async function quiz(kind) {
           const twin = item(id).twins[o] || item(o).twins[id];
           foot.replaceChildren(h('p', { class: 'hint' }, speaker(tip, 'Hear the hint'), kind === 'name' && !twin ? h('span', { class: 'mini', html: head(o) }) : null,
             h('span', null, kind === 'find' ? [`That's ${the(o)}. `, twin || [h('b', null, cap(x.name) + ': '), x.spot]] : ['Not this time. ', twin || [h('b', null, cap(item(o).name) + ': '), item(o).spot]])));
+          foot.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
           live.textContent = kind === 'find' ? `That is ${the(o)}. Try again.` : 'Not this time. Try again.'; return;
         }
         over = true; b.classList.add('yes'); grid.classList.add('over'); if (kind === 'find') b.append(h('span', { class: 'cap' }, cap(x.name) + (x.aka.length ? ' · ' + cap(x.aka[0]) : '')));
@@ -205,7 +206,7 @@ async function quiz(kind) {
         if (big) petals();
         foot.replaceChildren(h('div', { class: 'grow' }, h('span', { class: big || r.grew ? 'pop' : '', html: plant(id, E.stage(F(id))) }), r.butterfly ? h('span', { class: 'fly', html: visitor() }) : null,
           h('p', null, r.bloomed ? W('won') : r.butterfly ? W('visitor') : r.grew ? W('grew') : 'Yes! ' + cap(x.name) + '.')), h('button', { class: 'btn', onclick: () => fin() }, me.reads ? 'Next' : icon('tick')));
-        live.textContent = 'Correct. ' + x.name;
+        live.textContent = 'Correct. ' + x.name; foot.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         let gone = false; const fin = () => { if (!gone && sid === screenId) { gone = true; done(r); } };
         await Promise.all([A.say(r.bloomed ? [ui('bloom')] : r.butterfly ? [ui('butterfly')] : [praise(), id + '.name0']), wait(big ? 2600 : 1500)]);
         await wait(250); fin();

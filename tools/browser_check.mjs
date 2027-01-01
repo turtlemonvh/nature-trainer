@@ -25,6 +25,8 @@ async function fits(p, name) { // no sideways scrolling, plus a screenshot if as
   if (shots) await p.screenshot({ path: path.join(shots, name + '.png') });
   ok(over <= 0, `${name} is ${over}px too wide`);
 }
+// Something the player needs next must be on the screen without them scrolling (the game may scroll to it).
+const inView = (p, sel, what) => p.waitForFunction(s => { const e = document.querySelector(s); if (!e) return false; const r = e.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }, sel, { timeout: 1200 }).catch(() => { throw new Error(what + ' is off the screen'); });
 const PACKS = ['flowers', 'herps', 'birds'];
 async function join(p, reads = true, place = 'flowers') {
   await p.click('.gardener.add'); await p.fill('#nm', 'Test'); if (!reads) await p.click('.seg button:last-child');
@@ -48,10 +50,10 @@ async function round(p, kind, pack) {
     if (!asked++) {
       await fits(p, pre + kind + '-question');
       const wrong = await p.$$eval('.quiz [data-id]', (e, id) => e.map(x => x.dataset.id).find(x => x !== id), id);
-      await p.click(`.quiz [data-id="${wrong}"]`); await p.waitForSelector('.after .hint'); await fits(p, pre + kind + '-miss');
+      await p.click(`.quiz [data-id="${wrong}"]`); await p.waitForSelector('.after .hint'); await inView(p, '.after .hint', 'the hint'); await fits(p, pre + kind + '-miss');
       ok((await prog(p, pack.id)).mix[id]?.[wrong] === 1, 'the mix-up was not saved');
     }
-    await p.click(`.quiz [data-id="${id}"]`); await p.waitForSelector('.after .grow'); if (asked === 1) await fits(p, pre + kind + '-right');
+    await p.click(`.quiz [data-id="${id}"]`); await p.waitForSelector('.after .grow'); if (asked === 1) { await inView(p, '.after .btn', 'the Next button'); await fits(p, pre + kind + '-right'); }
     await p.click('.after .btn', { timeout: 3000 }).catch(() => {}); // it also moves on by itself
   }
   await fits(p, pre + kind + '-results');
@@ -62,6 +64,8 @@ async function round(p, kind, pack) {
 const checks = {
   find: { view: PHONE, run: async (p, pack) => { await join(p); await fits(p, 'garden'); return round(p, 'find', pack); } },
   name: { view: TABLET, run: async (p, pack) => { await join(p, false); await fits(p, 'garden-tablet'); return round(p, 'name', pack); } },
+  ...Object.fromEntries([['tall', { width: 412, height: 843 }], ['phone', { width: 390, height: 700 }], ['small', SMALL]].map(([n, view]) => ['herps-name-' + n, { view, run: async (p, _, packs) => { await join(p, true, 'herps'); return round(p, 'name', packs.herps); } }])),
+  'find-small': { view: SMALL, run: async (p, pack) => { await join(p); return round(p, 'find', pack); } },
   match: { view: PHONE, run: async p => {
     await join(p, false); await p.click('.m-match'); await p.waitForSelector('.flip');
     const spots = {}; (await p.$$eval('.flip .up small', e => e.map(x => x.textContent))).forEach((n, i) => (spots[n] ||= []).push(i));
@@ -153,7 +157,7 @@ const checks = {
       const right = ids.filter(i => [...homes[i].most, ...(homes[i].far || [])].includes(at)); ok(right.length, `nobody lives in ${at}`);
       for (const i of [...(n ? [] : ids.filter(i => !right.includes(i))), ...right]) { await p.click(`.lives [data-id="${i}"]`); await p.waitForSelector('.after .hint'); if (!n && !(await p.$('.pics.over'))) await fits(p, place + '-lives-miss'); if (await p.$('.pics.over')) break; }
       if (!(await p.$('.pics.over'))) for (const i of ids) { if (await p.$('.pics.over')) break; await p.click(`.lives [data-id="${i}"]`); }
-      if (!n++) await fits(p, place + '-lives-right'); await p.click('.after .btn');
+      if (!n++) await fits(p, place + '-lives-right'); await inView(p, '.after .btn', 'the Next button'); await p.click('.after .btn');
     }
     await fits(p, place + '-lives-results'); ok(JSON.stringify((await prog(p, place)).facts || {}) === before, 'this game should not change what an animal has learned'); return `${n} questions`;
   } }])),
@@ -165,7 +169,7 @@ const checks = {
       await p.waitForFunction(() => [...document.querySelectorAll('.lives .pic img')].every(i => i.naturalWidth)); await fits(p, name + (n ? '-' + n : ''));
       const wrong = ids.filter(i => !blooms[i].most.includes(month)); if (!n) { await p.click(`.lives [data-id="${wrong[0]}"]`); await p.waitForSelector('.after .hint'); ok(await p.locator('.year .most').count() === blooms[wrong[0]].most.length, 'the calendar should show when the wrong one blooms'); await fits(p, name + '-miss'); }
       for (const i of [...ids.filter(i => !wrong.includes(i)), ...wrong]) { if (await p.$('.pics.over')) break; await p.click(`.lives [data-id="${i}"]`); }
-      if (!n++) await fits(p, name + '-right'); await p.click('.after .btn');
+      if (!n++) await fits(p, name + '-right'); await inView(p, '.after .btn', 'the Next button'); await p.click('.after .btn');
     }
     await fits(p, name + '-results'); ok(await facts() === before, 'this game should not change what a flower has learned'); return `${n} questions`;
   } }])),

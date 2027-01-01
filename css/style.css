@@ -189,3 +189,7 @@ dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin: 0; }
 .homecard .year { grid-template-columns: repeat(6, 1fr); padding: 14px 14px 0; } .pink i { background: var(--pink); } .pink .some { background: #f7bfd9; }
 .spot .homemap:has(.year) { background: var(--paper); }
 .like .extra { grid-column: 1 / -1; }
+
+/* on a phone, the right answer stays and the others fold away, so Next is on the screen */
+@media (max-width: 640px) { .words.over .wordrow:not(:has(.yes)) { display: none; } }
+.after { scroll-margin-bottom: 14px; }
